@@ -1,0 +1,13 @@
+Welcome to the SADISS Wiki!
+
+SADISS is a web-based application developed in the research project ‘The Choir & the Sound System’ at [Anton Bruckner University](https://www.bruckneruni.at/) (Linz, Austria.) that bundles smartphones into monumental yet intricate sound systems or choirs.
+
+‘SADISS’ stands for and enables socially aggregated, digitally integrated sound systems to make possible two different forms of portable seas of sound:
+
+a massively multi-channel sound system for re-synthesizing compositions right in the middle of the gathering of listeners using their smartphones’ loudspeakers.
+facilitating ad hoc choirs of human singers, individually guided via headphones
+The sound system facilitates the creation of portable, crowd-sized seas of sound opening wholly new fields for composers and artists to explore.
+
+In this Wiki we collect information about the system, its potential uses and some links to related projects and context.
+
+The best place to start learning about SADISS might be [here](https://wiki.sadiss.net/Project_Description).
