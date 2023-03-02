@@ -1,0 +1,80 @@
+This article does not reflect the current state of SADISS and needs to be updated.
+
+SADISS is programmed to transmit audio instruction data to the participating phones (subsequently called clients) to make them work as a multi-channel sound system. This article describes the process of creating audio instruction data.
+
+It is not audio files that are sent to the clients, but To achieve that goal, SADISS does not display whole audiofiles on each phone but distributes different parts of the soundfile to different phones. To do so the the soundfiles are analysed into partials and the information retreived from that is sent to registered clients (Smartphones, tablets, laptops) in order to resynthesize the spectral information in sync.
+
+Why partials?
+
+If you analyse complex sounds, you ll find them to be composed of many simple periodic waves, like sine waves. Each wave with a certain amplitude and frequency and duration. Like it is done in the Fourier Analysis.  A partial is one of the sine waves of which a complex tone is composed and these partials are distributed to n-phones depending how many there are registered in the audience. And as different partials are resythsized by different phones the spectral sound can unfold into a sea of sound.
+
+see→ The workflow for Audio
+
+The resynthesis is produced in the phone itself and you can choose the form of the wave (sine, square, saw or triangle) you want the soundfile to be reproduced which has a significant influence on the sound.
+
+
+
+Midi tracks
+
+You can also produce Midi compositions and display them on the phones, also following a certain prodecure-
+
+→ see The workflow for Midi at the end of the page
+
+
+
+The workflow for Audio
+
+To distribute partials to smartphones it is necessary to create a text file containing the partials of the musical track we developed for a performance. 
+
+SPEAR is one of the work environments that we have decided to implement for achieving this goal. An alternative is to work with MIDI files and the MAX / MSP patch. Read more at the end of the page.
+
+What is SPEAR?
+
+SPEAR is an application for audio analysis, editing and synthesis. The analysis procedure (which is based on the traditional McAulay-Quatieri technique) attempts to represent a sound with many individual sinusoidal tracks (partials), each corresponding to a single sinusoidal wave with time varying frequency and amplitude.
+
+You can download Spear [here](https://www.klingbeil.com/spear/downloads/).
+
+How to  create a .txt file (Instructions for macOS)
+
+Once the software is launched, it is necessary to click on open to analyze the file that interests us.
+
+
+
+Very complex audio files have many partials and to be able to reduce them you can follow the instructions below:
+
+
+
+
+
+Partials can be selected below the amplitude threshold or duration. 
+
+The selected partials can be deleted with "Clear".
+
+
+
+To export a text file it is necessary to select it in the following way:
+
+
+
+The file is then ready to be exported. By clicking on "Export" the file will be directly saved on your desktop. 
+
+The file will look like this:
+
+
+
+
+
+
+
+The workflow for Midi
+
+Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with LOGIC. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
+
+Track can only contain Midi note events (i.e. NoteOns & NoteOffs). The maximum number of Note Events per Track is approx. 6000.
+Make sure each track is strictly monophonic (no overlaps of notes)!
+Make sure your first track reallyis track no. 1 (top-track in your DAW)
+Export all Midi Track from your session to one single Midi file [format 1]. Please refer to the documentation of your DAW on details how this is done.
+Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  Save the midi file after dropping in the max patch with the extension .txt.The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to:You can set an ADSR envelope which will be applied as volume envelope to all note events.Since this format is identical to what Spear (https://www.klingbeil.com/spear/) uses when exporting .sdif information as “Text - Partials” you can use Spear to check if all went OK.
+
+
+Fig. 1: Interface of the Midi2Sadiss.app
