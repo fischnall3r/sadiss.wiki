@@ -10,4 +10,4 @@ The sound system facilitates the creation of portable, crowd-sized seas of sound
 
 In this Wiki we collect information about the system, its potential uses and some links to related projects and context.
 
-The best place to start learning about SADISS might be [here](https://github.com/wildyeast/sadiss/wiki/Project_Description).
+The best place to start learning about SADISS might be [here](https://github.com/wildyeast/sadiss/wiki/Project+Description).
