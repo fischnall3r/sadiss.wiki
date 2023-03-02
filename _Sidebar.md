@@ -11,7 +11,7 @@ Learn how to set up your own performances on your instance.
 * [[ Choir mode instructions ]]
 
 ### Research notes
-Our collection of similar projects developed in the research phase.
+A list of similar projects gathered during the research phase.
 * [[ Auditive scores ]]
 * [[ Mobile phones as musical instruments ]]
 * [[ Participatory practice and audience engagement ]]
