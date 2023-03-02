@@ -1,4 +1,5 @@
-Structure of the SADISS network
+This article does not reflect the current state of SADISS and needs to be updated.
+
 
 Technology used
 server
