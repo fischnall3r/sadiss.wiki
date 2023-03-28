@@ -1,4 +1,4 @@
-This article does not reflect the current state of SADISS and needs to be updated.
+# The sound system mode of SADISS
 
 SADISS is programmed to transmit audio instruction data to the participating phones (subsequently called clients) to make them work as a multi-channel sound system. This article describes the process of creating audio instruction data.
 
@@ -22,7 +22,7 @@ You can also produce Midi compositions and display them on the phones, also foll
 
 
 
-The workflow for Audio
+## The workflow for Audio
 
 To distribute partials to smartphones it is necessary to create a text file containing the partials of the musical track we developed for a performance. 
 
@@ -70,7 +70,7 @@ The file will look like this:
 
 
 
-The workflow for Midi
+## The workflow for Midi
 
 Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with LOGIC. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
 
