@@ -1,10 +1,19 @@
 This article does not reflect the current state of SADISS and needs to be updated.
+# Structure of the SADISS network:
 
-
-Technology used
+## Technology used
 server
+
+***
+
 clients
+
+***
+
 sync-server
+
+***
+
 
 Structure of a SADISS performance
 Every piece to be played back via SADISS need to be fully prepared beforehand.
