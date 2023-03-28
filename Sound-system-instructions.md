@@ -22,7 +22,7 @@ You can also produce Midi compositions and display them on the phones, also foll
 
 
 
-## The workflow for Audio
+### The workflow for Audio
 
 To distribute partials to smartphones it is necessary to create a text file containing the partials of the musical track we developed for a performance. 
 
