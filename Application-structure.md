@@ -20,18 +20,15 @@ Every piece to be played back via SADISS need to be fully prepared beforehand.
 It is helpful to think of SADISS tracks as the equivalent of scores for orchestral or choir compositions or the script to a given play.
 
 Track need to be uploaded
-
 ADD information on track structure and setting
+choir / partials / tts (and rate)
+and synthesis waveform
 
-choir / partials / tts
+Upload partials file and TTS files if part of the track.
 
-Performance are played back
 
-ADD information on performance structure an options
 
- 
-
-Audio synthesis
+## Audio synthesis
 It is important to understand that the SADISS server does not distribute audio-files but rather information about what frequencies the individual clients registered (Smartphones, tablets, laptops) shall synthesize.
 
 This information is uploaded to the SADISS server structured in a specific format in .txt files. 
