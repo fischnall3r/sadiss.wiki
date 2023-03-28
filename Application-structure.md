@@ -37,8 +37,3 @@ It is important to understand that the SADISS server does not distribute audio-f
 This information is uploaded to the SADISS server structured in a specific format in .txt files. 
 This format we borrowed from a classic tool for the analysis and re-synthesis of audio called Spear.
 
-A very basic SADISS synthesis track containing one single, very short partial looks like this:
-
- 
-
-Text-to-speech synthesis
