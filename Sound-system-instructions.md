@@ -4,7 +4,7 @@ SADISS is programmed to transmit audio instruction data to the participating pho
 
 It is not audio files that are sent to the clients, but To achieve that goal, SADISS does not display whole audiofiles on each phone but distributes different parts of the soundfile to different phones. To do so the the soundfiles are analysed into partials and the information retreived from that is sent to registered clients (Smartphones, tablets, laptops) in order to resynthesize the spectral information in sync.
 
-Why partials?
+### Why partials?
 
 If you analyse complex sounds, you ll find them to be composed of many simple periodic waves, like sine waves. Each wave with a certain amplitude and frequency and duration. Like it is done in the Fourier Analysis.  A partial is one of the sine waves of which a complex tone is composed and these partials are distributed to n-phones depending how many there are registered in the audience. And as different partials are resythsized by different phones the spectral sound can unfold into a sea of sound.
 
@@ -28,7 +28,7 @@ To distribute partials to smartphones it is necessary to create a text file cont
 
 SPEAR is one of the work environments that we have decided to implement for achieving this goal. An alternative is to work with MIDI files and the MAX / MSP patch. Read more at the end of the page.
 
-# What is SPEAR?
+### What is SPEAR?
 
 SPEAR is an application for audio analysis, editing and synthesis. The analysis procedure (which is based on the traditional McAulay-Quatieri technique) attempts to represent a sound with many individual sinusoidal tracks (partials), each corresponding to a single sinusoidal wave with time varying frequency and amplitude.
 
