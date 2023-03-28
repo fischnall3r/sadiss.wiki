@@ -28,13 +28,13 @@ To distribute partials to smartphones it is necessary to create a text file cont
 
 SPEAR is one of the work environments that we have decided to implement for achieving this goal. An alternative is to work with MIDI files and the MAX / MSP patch. Read more at the end of the page.
 
-What is SPEAR?
+# What is SPEAR?
 
 SPEAR is an application for audio analysis, editing and synthesis. The analysis procedure (which is based on the traditional McAulay-Quatieri technique) attempts to represent a sound with many individual sinusoidal tracks (partials), each corresponding to a single sinusoidal wave with time varying frequency and amplitude.
 
 You can download Spear [here](https://www.klingbeil.com/spear/downloads/).
 
-How to  create a .txt file (Instructions for macOS)
+# How to  create a .txt file (Instructions for macOS)
 
 Once the software is launched, it is necessary to click on open to analyze the file that interests us.
 
