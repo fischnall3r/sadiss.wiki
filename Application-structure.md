@@ -1,4 +1,3 @@
-This article does not reflect the current state of SADISS and needs to be updated.
 # Structure of the SADISS network:
 
 ## Technology used
