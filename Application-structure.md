@@ -15,7 +15,7 @@ sync-server
 ***
 
 
-Structure of a SADISS performance
+# Structure of a SADISS performance
 Every piece to be played back via SADISS need to be fully prepared beforehand.
 It is helpful to think of SADISS tracks as the equivalent of scores for orchestral or choir compositions or the script to a given play.
 
