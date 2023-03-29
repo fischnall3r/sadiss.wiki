@@ -20,30 +20,31 @@ This solution is fitting very well also for the purpose of organizing TTS Events
 For the integration of TTS with the use of REAPER, we thankfully collected all required scripts and extensions and bundled them into a SADISS REAPER TTS Script Pack, that is ready to use. Keep in mind to look for updated versions in the given resources. It also includeds a REAPER template.
 [Download SADISS REAPER TTS Script Pack >](https://wiki.sadiss.net/sadiss_reaper_tts_scriptpack_.zip)
  
-Installing and usage how to:
-Install Reaper latest version
+### Installing and usage how to:
+
+**Install Reaper latest version**
 Resource: https://www.reaper.fm/download.php
  
-Search for Reaper resources in Reaper:
+**Search for Reaper resources in Reaper:**
 Options/show Reaper resource path 
 for installing scripts and extensions
  
-Install the appropriate 
+**Install the appropriate **
 SWS Extensions 
 for your system
 Resource: https://sws-extension.org/
  
-Install script
+**Install script**
 js_ReaScriptAPI 
 by Julian Sander
 copy the appropriate file for your system to REAPER's /UserPlugins directory
 Resource: https://forum.cockos.com/showthread.php?t=212174
  
-Install script:
+**Install script:**
 HeDa_X-Raym_Export selection as SRT subtitles with offset.lua 
 copy the appropriate file to REAPER's /Scripts directory
  
-To load a script within Reaper: 
+**To load a script within Reaper: **
 Open Actions/Show Action List
 Hit „New action“ then select the lua script you like to load selecting „Load script“ (in this case: HeDa_X-Raym_Export selection as SRT subtitles with offset.lua)
 Reaper will then set a reference to the location of the script file.
