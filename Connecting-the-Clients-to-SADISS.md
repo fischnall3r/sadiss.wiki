@@ -32,7 +32,6 @@ Press the 'Register' Button
 
 To quit a performance close the app.
 
-### Important!!
 ### It is necessary to not switch the clients in the background mode manually for a stable connection during a performance.
 ### For iPhones it is also necessary to turn on the ring mode.
 
