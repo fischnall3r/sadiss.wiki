@@ -30,7 +30,10 @@ Press the 'Register' Button
 
 <img width="223" alt="Sadiss_client3" src="https://user-images.githubusercontent.com/110396179/228642278-dedf63a1-a4f3-423f-aab5-138c31c0cfef.png">
 
+To quit a performance close the app.
 
+### Important!!
+### It is necessary to not switch the clients in the background mode manually for a stable connection during a performance.
 
 
 
