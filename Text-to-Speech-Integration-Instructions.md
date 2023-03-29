@@ -22,7 +22,9 @@ This solution is fitting very well also for the purpose of organizing TTS Events
 ### SADISS REAPER TTS Script Pack
 For the integration of TTS with the use of REAPER, we thankfully collected all required scripts and extensions and bundled them into a SADISS REAPER TTS Script Pack, that is ready to use. Keep in mind to look for updated versions in the given resources. It also includeds a REAPER template.
 
-[Download SADISS REAPER TTS Script Pack >](https://wiki.sadiss.net/sadiss_reaper_tts_scriptpack_.zip)
+
+[Download SADISS REAPER TTS Script Pack >](https://github.com/wildyeast/sadiss/files/11102155/sadiss_reaper_tts_scriptpack_.zip)
+
  
 ### Installing and usage how to:
 
