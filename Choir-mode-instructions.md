@@ -16,7 +16,7 @@ In it 4 voices are playing back one partial each (partials 1 - 4).
 <img width="609" alt="Bildschirm­foto 2023-03-29 um 18 22 00" src="https://user-images.githubusercontent.com/110396179/228604547-39ab3ade-5832-4a4b-bfa7-cf3860f8c0c0.png">
 
 
-### The workflow:
+## The workflow:
 Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with LOGIG. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
 Track can only contain Midi note events (i.e. NoteOns & NoteOffs). The maximum number of Note Events per Track is approx. 6000.
 Make sure each track is strictly monophonic (no overlaps of notes)!
