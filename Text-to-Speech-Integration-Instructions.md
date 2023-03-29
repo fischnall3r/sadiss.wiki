@@ -14,6 +14,7 @@ Please take also a look at their great work, there are plenty of sripts for exte
 The idea is basically using text items as content containers, that can later be exported as SRT files with the correct timeline position. There is also an option to import SRT files for further editing. 
 This solution is fitting very well also for the purpose of organizing TTS Events when working with SADISS in REAPER.
 
+<img width="1179" alt="reaper_tts_srt" src="https://user-images.githubusercontent.com/110396179/228571487-c83366ef-a5d8-4315-b601-40ad10b1f3e3.png">
 
 
 ### SADISS REAPER TTS Script Pack
