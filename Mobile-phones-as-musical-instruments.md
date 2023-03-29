@@ -1,4 +1,4 @@
-Historical overview: 
+## Historical overview: 
  
 
 Golan Lewin - Dialtones (A Telesymphony) 2001
@@ -11,7 +11,7 @@ https://www.fondation-langlois.org/html/e/page.php?NumPage=229
 
  
 
-Ligna & Jens Röhm – Wählt die Signale 2003
+**Ligna & Jens Röhm** – Wählt die Signale 2003
 The art group Ligna and Jens Röhm created an installation performance called “Wählt die Signale” (German for “Dial the Signals”). The performance used 144 mobile phones that were arranged in an installation space. People called the publicized phone numbers and the resulting piece was broadcasted over radio. Unlike Levin’s piece, the compositional concept is aleatoric—the randomness of the calling participants is an intended part of the concept (Behrendt 2005).[[2]](https://wiki.sadiss.net/en/context/artworks#_ftn2)
 
 https://www.ligna.org/2003/05/waehlt-die-signale-ein-radiokonzert-fuer-144-mobiltelefone/
@@ -20,13 +20,13 @@ https://www.fsk-hh.org/blog/torstenm/2010/05/28/in_erinnerung_an_jens_roehm_waeh
 
  
 
-Atau Tanaka    -           Malleable Mobile Music 2004 & Net_Dérive      2009
+**Atau Tanaka **   -           Malleable Mobile Music 2004 & Net_Dérive      2009
 A project called Malleable Mobile Music (Tanaka 2004:154–56) explored the ability to turn passive networked music sharing into an active endeavor. Tanaka’s installation piece Net_Dérive (Tanaka and Gemeinboeck 2009) took this performance concept further. The installation consisted of two settings: one taking place in a gallery with large-scale video projections, and the other, using mobile phones embedded in scarves, in the streets of the city. Through headphones, participants heard instructions guiding them through the city, while the phones took pictures and recorded sounds of the environment.
 Through GPS and wireless communication, their position and informationwere traced and displayed in the gallery space where the visuals and sounds changed with the choices made by the moving audience (Tanaka and Gemeinboeck 2006:26–30). [[3]](https://wiki.sadiss.net/en/context/artworks#_ftn3)
 
  
 
-Ge Wang (Smule) - Sonic Lighter [[4]](https://wiki.sadiss.net/en/context/artworks#_ftn4)
+**Ge Wang (Smule)** - Sonic Lighter [[4]](https://wiki.sadiss.net/en/context/artworks#_ftn4)
 Our first sonic artifact, Sonic Lighter, is not a musical instrument (in fact, it is barely audible). Nonetheless, it is a fitting starting point in that it is somehow expressive, leverages computer audio for expressive physical interactions, and presents a unique wide-area social mechanism. It also serves as a foundation for later experiments.
 At first glance, the Sonic Lighter is a fairly “standard” virtual lighter for the iPhone (there were dozens in the iPhone’s App Store when the app was launched), whose animated flame responds to tilt via accelerometer and multi-touch (simulating the effect of running one’s fingers through a candle flame). What differentiates Sonic Lighter are its sonic and social features.
 A simple aesthetic statement is expressed in allowing the virtual flame to “scorch” the side of the iPhone when tilted too far, as if to say the device actually is a lighter, rather than merely simulating one. This shifts from a purely virtual mentality to one that recognizes physicality, a metaphor that is extended by two sonic (and perhaps more poetic) gestures.
@@ -44,21 +44,21 @@ https://www.youtube.com/watch?v=S1LRPQ-zgXk
 
  
 
-Ge Wang - Ocarina
+**Ge Wang - Ocarina**
 Ocarina transforms the iPhone into an expressive wind instrument, while adding a somewhat “voyeuristic” social music feature that allows users to listen to one another play around the world (Figure 20.1, Figure 20.3). Designed and built in only six weeks, Ocarina was first released for iPhone in November of 2008, where it became a #1 application in the United States, United Kingdom, and twenty other countries. At the time of this writing, Ocarina has been downloaded to more than ten million devices worldwide, and its users have listened to each other in over forty million sessions.[[6]](https://wiki.sadiss.net/en/context/artworks#_ftn6)
 
 https://www.youtube.com/watch?v=tERtCiAvdfQ
 
  
 
-Essl & Wang    Mobile Phone Orchestra        2008
+**Essl & Wang**    Mobile Phone Orchestra        2008
 First Performance: 2008 in Stanford
 
 Original Repertoire: p. 460 ff.[[7]](https://wiki.sadiss.net/en/context/artworks#_ftn7)
 
  
 
-RJDJ
+**RJDJ**
 https://en.wikipedia.org/wiki/RjDj
 
 http://hearapp.io/
@@ -70,7 +70,7 @@ http://hearapp.io/
 More recent projects:
  
 
-Garth Paine     Future Perfect (2018)
+**Garth Paine**     Future Perfect (2018)
 Commissioned by IRCAM and ZKM, Premiered December 7, 2018 at ZKM in the InSonic Festival. 
 
 Future Perfect is composed for high Order Ambisonic playback (7th order), the ActiveLisetner frameworks for music spatialization and performance on audience smartphones, and a VR Film. Below is a short documentary about Future Perfect, produced by ZKM
@@ -81,12 +81,12 @@ https://www.youtube.com/watch?v=KNcBCRY8R1c
 
  
 
-Bruno Gola                  BRUTO                         (2020)
+**Bruno Gola**                  BRUTO                         (2020)
 Participatory audio play, 4 channels + smartphones 
 
  
 
-Giuliano Obici             Screen Utopia             (2020)
+**Giuliano Obici **            Screen Utopia             (2020)
 Audiovisual installation with screen wall, subwoofer 
 
  
