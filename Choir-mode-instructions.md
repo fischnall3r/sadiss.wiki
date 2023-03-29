@@ -10,9 +10,9 @@ The individual clients need to register with a specific partial_id to the perfor
 In the tracklist of the ‘performance’ tab (https://sadiss.net/api/performances/), the checkbox ‘Choir mode’ needs to be checked.
 The format of a Sadiss track file for ‘choir mode’:
 A quick example you can find below.
-In it 4 voices are playing back one partial each (partials 0 - 3). Given each partial needs to contain the entire information to be played via one client, it needs to span the entire track, only scaling volume down to 0.000001 to become inaudible.
-Please make sure that your partial numbering start from ‘0’ and then goes up one step each.
+In it 4 voices are playing back one partial each (partials 1 - 4). 
 
+<img width="609" alt="Bildschirm­foto 2023-03-29 um 18 22 00" src="https://user-images.githubusercontent.com/110396179/228604547-39ab3ade-5832-4a4b-bfa7-cf3860f8c0c0.png">
 
 
 ### The workflow:
