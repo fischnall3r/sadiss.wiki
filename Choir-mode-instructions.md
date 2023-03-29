@@ -1,5 +1,3 @@
-This article does not reflect the current state of SADISS and needs to be updated.
-
 # The ‘Choir’ mode of Sadiss:
 
 In contrast to the ‘sound system’ mode, in the ‘choir’ mode SADISS distributes one single partial to each individual registered client.
