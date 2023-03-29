@@ -7,7 +7,9 @@ Using SRT as an interface to TTS integration allows a wide range of options work
  
 ## Organizing TTS events with REAPER
 Reaper is a DAW (Digital Audio Workstation) software that is capable of providing a timeline based audio production workflow, including multitrack recording in midi and audio format. Also it is possible to customize Reaper via the script language ReaScript for modifying and extending its functionality.
+
 Reaper offers a perfect integration when working with SADISS from a compositional perspective and is able to provide the organization of all relevant timeline based events. REAPER is also providing all required formats for exporting data for the SADISS workflow.
+
 Raymond Radet (X-Raym, https://www.extremraym.com/en/) has published a solution for using Reaper as a subtitle editor on the base of Text Items, ReaScript and the SRT protocol. The script is based on a script from Hector Corcin (HeDa, https://reaper.hector-corcin.com/).
 [https://www.extremraym.com/en/reaper-v5-text-items/ ](https://www.extremraym.com/en/reaper-v5-text-items/)
 Please take also a look at their great work, there are plenty of sripts for extending Reaper in diverse directions.
