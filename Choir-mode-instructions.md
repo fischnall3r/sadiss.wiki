@@ -5,7 +5,7 @@ This article does not reflect the current state of SADISS and needs to be update
 In contrast to the ‘sound system’ mode, in the ‘choir’ mode SADISS distributes one single partial to each individual registered client.
 
 For this to work, the following things need to be in place:
-The SADISS track to be played back in choir mode need to be structured in a very specific way. (It is not enough simply to export an .sdif file from [Spear](https://www.klingbeil.com/) in ‘Text - Partials’ format.) See details below.
+The SADISS track to be played back in choir mode need to be structured in a very specific way. (It is not enough simply to export an .sdif file from [Spear](https://www.klingbeil.com/) in ‘Text - Resampled Frames’ format.) See details below.
 The individual clients need to register with a specific partial_id to the performance (to make this easier, you can create different QR Codes for each of the files voice in https://sadiss.net/api/performances/
 In the tracklist of the ‘performance’ tab (https://sadiss.net/api/performances/), the checkbox ‘Choir mode’ needs to be checked.
 The format of a Sadiss track file for ‘choir mode’:
