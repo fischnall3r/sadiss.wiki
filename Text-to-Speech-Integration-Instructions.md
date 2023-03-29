@@ -76,6 +76,8 @@ Another option of organizing TTS Events in a timeline is to work with software f
 DaVinici Resolve is a software product by Black Magic Design and offers a typical workflow for timeline based video and movie production. Therefore it is capable of creating Subtitle tracks out of the box.
 https://www.blackmagicdesign.com/at/products/davinciresolve/
 
+<img width="1265" alt="davinci_resolve_pro_tts_srt" src="https://user-images.githubusercontent.com/110396179/228577098-ea3ea571-a3b8-4d27-805a-0ce853364248.png">
+
 
 [Download SADISS DaVinci TTS Template >](https://wiki.sadiss.net/sadiss_davinci_tts_template.zip)
  
