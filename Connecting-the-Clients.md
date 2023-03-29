@@ -7,6 +7,12 @@ For connecting the clients to a performance it is necessary to equip each client
 ## License
 SADISS is released under the GNU Affero General Public License ([AGPL](LICENSE)). It allows anyone to freely download, modify, run and distribute the software. Any distribution must ship its source code to the user. If you run a modified version of SADISS on a server, your server must allow users to download the source code corresponding to the modified version.
 
+After installing the app on the clients open the app.
+
+Depending on the Mode of the Track or performance (Soundsystem / Choir) create a QR code corresponding to the track you want to perform via the Web Application on the server by pressing 'Create QR Code' button. This QR code contains the information needed for connecting the Clients via the Client App to the dedicated track or performance through the SADISS server.
+
+
+
 
 
 
