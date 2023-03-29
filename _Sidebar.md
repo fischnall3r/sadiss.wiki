@@ -9,6 +9,7 @@ Learn what SADISS actually is and how its components work together.
 Learn how to set up your own performances on your instance.
 * [[ Sound system instructions ]]
 * [[ Choir mode instructions ]]
+* [[ Choir mode instructions ]]
 
 ### Research notes
 A list of similar projects gathered during the research phase.
