@@ -1,3 +1,6 @@
+Text-to-Speech integration can be used either in Soundsystem Mode or in Choir Mode. 
+The kind of mode selected in the track panel determines the use of TTS.
+
 # Text-to-Speech integration using timeline based software via SRT protocol
 
 Secure Reliable Transport (SRT) is an open source video transport protocol developed originally by Haivision. 
