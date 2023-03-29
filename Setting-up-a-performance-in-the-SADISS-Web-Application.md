@@ -1,6 +1,6 @@
 If you want to perform with Sadiss you have to set up a performance (in soundsystem mod or choir mode) with your uploaded tracks on the Sadiss Server. Here´s how to proceed:
 
-### Upload a thrack via track upload dialog.
+## Upload a track via track upload dialog
 
 In the SADISS Web Application which is the interface to the SADISS Server:
 Click on the 'Upload new Track’ button
