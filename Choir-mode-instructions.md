@@ -7,7 +7,7 @@ In contrast to the ‘sound system’ mode, in the ‘choir’ mode SADISS distr
 For this to work, the following things need to be in place:
 The SADISS track to be played back in choir mode need to be structured in a very specific way. (It is not enough simply to export an .sdif file from [Spear](https://www.klingbeil.com/) in ‘Text - Resampled Frames’ format.) See details below.
 The individual clients need to register with a specific partial_id to the performance (to make this easier, you can create different QR Codes for each of the files voice via the Sadiss "Performers Interface" web-application.
-In the create track panel, the checkbox ‘Choir mode’ needs to be checked.
+In the create track panel, the checkbox ‘Choir’ needs to be checked.
 
 ## The format of a Sadiss track file for ‘choir mode’:
 A quick example you can find below.
