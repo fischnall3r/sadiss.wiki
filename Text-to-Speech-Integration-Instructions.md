@@ -24,16 +24,19 @@ For the integration of TTS with the use of REAPER, we thankfully collected all r
 
 **Install Reaper latest version**
 Resource: https://www.reaper.fm/download.php
+
  
 **Search for Reaper resources in Reaper:**
 Options/show Reaper resource path 
 for installing scripts and extensions
+
  
 **Install the appropriate**
 
 SWS Extensions 
 for your system
 Resource: https://sws-extension.org/
+
  
 **Install script**
 
@@ -41,17 +44,20 @@ js_ReaScriptAPI
 by Julian Sander
 copy the appropriate file for your system to REAPER's /UserPlugins directory
 Resource: https://forum.cockos.com/showthread.php?t=212174
+
  
 **Install script:**
 
 HeDa_X-Raym_Export selection as SRT subtitles with offset.lua 
 copy the appropriate file to REAPER's /Scripts directory
+
  
 **To load a script within Reaper:**
 
 Open Actions/Show Action List
 Hit „New action“ then select the lua script you like to load selecting „Load script“ (in this case: HeDa_X-Raym_Export selection as SRT subtitles with offset.lua)
 Reaper will then set a reference to the location of the script file.
+
  
 ### Using the SRT export Script:
 In Reaper select a track of a specific language (like shown in the template) and export to SRT:
