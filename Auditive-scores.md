@@ -1,7 +1,7 @@
 
-ELABORATE AUDIO SCORES: CONCEPTS, AFFORDANCES AND TOOLS 
+# ELABORATE AUDIO SCORES: CONCEPTS, AFFORDANCES AND TOOLS 
 
-Sandeep Bhagwati
+### Sandeep Bhagwati
 
 Examples:
 
@@ -13,7 +13,7 @@ http://matralab.hexagram.ca/projects/villanelles-de-voyelles/
 
  
 
-Sophie Castonguay
+### Sophie Castonguay
 
 Le Souffleur is a performance for six performers with headphones. With MAX/MSP control of voice instructions to each headphone.
 
