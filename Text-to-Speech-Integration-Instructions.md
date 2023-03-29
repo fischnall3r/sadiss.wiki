@@ -62,4 +62,23 @@ DaVinici Resolve is a software product by Black Magic Design and offers a typica
 https://www.blackmagicdesign.com/at/products/davinciresolve/
 
 
+[Download SADISS DaVinci TTS Template >](https://wiki.sadiss.net/sadiss_davinci_tts_template.zip)
+ 
+Installation and usage how to:
+Download DaVinci Resolve Free Version
+https://www.blackmagicdesign.com/products/davinciresolve
+ 
+Subtitles 
+Create:
+In edit view, Right click on Tracks
+Ad Subtitle Track
+Place Subtitle Items
+ 
+Import SRT (Subtitles):
+Pull SRT file to Media Pool per drag and drop
+Then place file into timeline per drag and drop
+ 
+Export SRT (Subtitles):
+File/Export/Subtitle
+
 
