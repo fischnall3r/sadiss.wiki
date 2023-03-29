@@ -20,7 +20,7 @@ https://www.fsk-hh.org/blog/torstenm/2010/05/28/in_erinnerung_an_jens_roehm_waeh
 
  
 
-**Atau Tanaka **   -           Malleable Mobile Music 2004 & Net_Dérive      2009
+**Atau Tanaka**   -           Malleable Mobile Music 2004 & Net_Dérive      2009
 A project called Malleable Mobile Music (Tanaka 2004:154–56) explored the ability to turn passive networked music sharing into an active endeavor. Tanaka’s installation piece Net_Dérive (Tanaka and Gemeinboeck 2009) took this performance concept further. The installation consisted of two settings: one taking place in a gallery with large-scale video projections, and the other, using mobile phones embedded in scarves, in the streets of the city. Through headphones, participants heard instructions guiding them through the city, while the phones took pictures and recorded sounds of the environment.
 Through GPS and wireless communication, their position and informationwere traced and displayed in the gallery space where the visuals and sounds changed with the choices made by the moving audience (Tanaka and Gemeinboeck 2006:26–30). [[3]](https://wiki.sadiss.net/en/context/artworks#_ftn3)
 
