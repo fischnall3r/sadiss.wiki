@@ -11,8 +11,7 @@ Learn how to set up your own performances on your instance.
 * [[ Choir mode instructions ]]
 * [[ Text To Speech Integration Instructions ]]
 * [[ Setting up a performance in the SADISS Web Application ]]
-
-
+* [[ Connecting the Clients to SADISS ]]
 
 ### Research notes
 A list of similar projects gathered during the research phase.
