@@ -34,7 +34,7 @@ SPEAR is an application for audio analysis, editing and synthesis. The analysis 
 
 You can download Spear [here](https://www.klingbeil.com/spear/downloads/).
 
-## How to  create a .txt file (Instructions for macOS)
+### How to  create a .txt file (Instructions for macOS)
 
 Once the software is launched, it is necessary to click on open to analyze the file that interests us.
 
