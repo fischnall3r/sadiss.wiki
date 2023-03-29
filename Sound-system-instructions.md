@@ -53,7 +53,8 @@ The selected partials can be deleted with "Clear".
 ![image](https://user-images.githubusercontent.com/32699708/222523216-12e8a456-845e-471e-8b48-0fb1638f0ce6.png)
 
 
-To export a text file it is necessary to select it in the following way:
+To export a text file it is necessary to select it in the following way: 
+File/Export Format>/Text Resampled Frames
 
 <img width="583" alt="sadiss_spear_export_set" src="https://user-images.githubusercontent.com/110396179/228585819-8688072d-58ba-4b64-854b-858d0950f90f.png">
 
