@@ -14,3 +14,6 @@ Click on the 'Upload new Track’ button
 3. Upload your partials file .txt  (see the respective wiki pages for information on this)
 4. Optionally you can upload Text to Speech (TTS) .srt files in different languages. 
 5. Save the track
+
+
+When ready to play the track, press play button.
