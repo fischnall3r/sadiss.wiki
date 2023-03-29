@@ -40,7 +40,6 @@ Once the software is launched, it is necessary to click on open to analyze the f
 
 ![image](https://user-images.githubusercontent.com/32699708/222522965-09624cc1-5367-4d62-82df-c241eb549068.png)
 
-
 Very complex audio files have many partials and to be able to reduce them you can follow the instructions below:
 
 ![image](https://user-images.githubusercontent.com/32699708/222523028-0c520ca6-54ba-4256-b955-24a799de2eb4.png)
