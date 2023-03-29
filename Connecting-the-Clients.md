@@ -13,7 +13,9 @@ After installing the app on the clients open the app on the each client or tell 
 
 Depending on the Mode of the Track or performance (Soundsystem / Choir) create a QR code corresponding to the track you want to perform via the Web Application on the server by pressing 'Create QR Code' button. This QR code contains the information needed for connecting the Clients via the Client App to the dedicated track or performance through the SADISS server.
 
-Provide the QR code if in Soundsystem mode or the QR codes if in choir mode for every participant to connect easily to the SADISS server via WIFI or Mobile Data.
+<img width="753" alt="Sadiss_Generate_QR_Codes" src="https://user-images.githubusercontent.com/110396179/228641632-25063a9d-f3a9-46be-a66e-bf5be84e8bdc.png">
+
+Provide the QR code if for Soundsystem mode or the QR codes if for choir mode for every participant to connect easily to the SADISS server via WIFI or Mobile Data.
 
 This is done using the Client App.
 
