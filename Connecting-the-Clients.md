@@ -15,6 +15,17 @@ Depending on the Mode of the Track or performance (Soundsystem / Choir) create a
 
 Provide the QR code if in Soundsystem mode or the QR codes if in choir mode for every participant to connect easily to the SADISS server via WIFI or Mobile Data.
 
+This is done using the Client App.
+
+Scann the QR code with your phone/pad
+After connection to the performance (Server)
+Press the 'Register' Button
+
+
+
+
+
+
 
 
 
