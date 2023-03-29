@@ -12,5 +12,5 @@ Click on the 'Upload new Track’ button
 1. Fill in the Form.
 2. When using choir mode check the 'choir' box.
 3. Upload your partials file .txt  (see the respective wiki pages for information on this)
-4. Optionally you can upload Text to Speech (TTS) .srt files. 
+4. Optionally you can upload Text to Speech (TTS) .srt files in different languages. 
 5. Save the track
