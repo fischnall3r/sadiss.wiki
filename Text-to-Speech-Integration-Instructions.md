@@ -56,3 +56,10 @@ IMPORTANT: Before running the script the timeline cursor should be set to the st
 
 
 
+## Organizing TTS events with DaVinici Resolve Pro
+Another option of organizing TTS Events in a timeline is to work with software for video and movie production. In this domain using the SRT protocol and also subtiteling in general is mostly implemented in all different kinds of software like DaVinci Resolve, Premiere Pro or specific subtiteling tools like Aegisub.
+DaVinici Resolve is a software product by Black Magic Design and offers a typical workflow for timeline based video and movie production. Therefore it is capable of creating Subtitle tracks out of the box.
+https://www.blackmagicdesign.com/at/products/davinciresolve/
+
+
+
