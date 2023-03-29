@@ -1,5 +1,5 @@
 Text-to-Speech integration can be used either in Soundsystem Mode or in Choir Mode. 
-The kind of mode selected in the track panel determines the use of TTS.
+The kind of mode selected in the track panel determines the use of TTS. The File Format we chose for its ubiquity and interface options is the very common SRT format. 
 
 # Text-to-Speech integration using timeline based software via SRT protocol
 
