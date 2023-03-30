@@ -15,7 +15,7 @@ Depending on the Mode of the Track or performance (Soundsystem / Choir) create a
 
 <img width="753" alt="Sadiss_Generate_QR_Codes" src="https://user-images.githubusercontent.com/110396179/228641632-25063a9d-f3a9-46be-a66e-bf5be84e8bdc.png">
 
-Provide the QR code for Soundsystem mode or the QR codes for choir mode to every participant for connecting easily to the SADISS server via WIFI or Mobile Data.
+Provide the QR code for Soundsystem mode or the QR codes for choir mode to every participant for connecting easily to the SADISS server via WIFI or Mobile Data. In choir mode you have to provide a QR code per 'voice'.
 
 This is done using the Client App.
 
