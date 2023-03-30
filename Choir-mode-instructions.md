@@ -18,8 +18,8 @@ In it 4 voices are playing back one partial each (partials 1 - 4).
 Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with LOGIG. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
 Track can only contain Midi note events (i.e. NoteOns & NoteOffs). The maximum number of Note Events per Track is approx. 6000.
 Make sure each track is strictly monophonic (no overlaps of notes)!
-Make sure your first track reallyis track no. 1 (top-track in your DAW)
-Export all Midi Track from your session to one single Midi file [format 1]. Please refer to the documentation of your DAW on details how this is done.
+Make sure your first track really is track no. 1 (top-track in your DAW)
+Export all Midi Tracks from your session to one single Midi file [format 1]. Please refer to the documentation of your DAW on details how this is done.
 Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  Save the midi file after dropping in the max patch with the extension .txt.
 The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to:
 You can set an ADSR envelope which will be applied as volume envelope to all note events.
