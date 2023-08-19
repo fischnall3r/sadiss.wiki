@@ -1,6 +1,6 @@
 # # What is SADISS ?
 
-SADISS stands for socially aggregated, digitally integrated sound system.
+SADISS stands for _socially aggregated, digitally integrated sound system_.
 It  is a web-based application developed in the research project ‘The Choir & the Sound System’ at Anton Bruckner university (Linz, Austria) that bundles smartphones into monumental yet intricate sound systems or choirs.
 
 Following a client-sever model, the SADISS server distributes information about sounds or text to be synthesized to the smartphones/clients currently registered, which then synthesize sound or speech accordingly.
