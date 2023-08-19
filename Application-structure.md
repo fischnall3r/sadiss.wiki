@@ -47,7 +47,7 @@ For most performances a simple scanning of the QR will take users into 'register
 ## Performance interface
 SADISS distinguishes between **tracks** and **performances**.
 
-###Tracks
+### Tracks
 Tracks contain the information on partials and and Text-To-Speech synthesis.
 To create a new track you will have to upload a .txt file containing the partials to be synthesised by the clients as well as the SRT-files for the Text-To-Speech synthesis.
 It is possible for a track to contain only partial- or TTS-information.
@@ -76,32 +76,3 @@ The **QR codes** to be scanned using the SADISS client apps are to be generated 
 
 ## sync-server
 Many thanks to the people of [Motion Corporation](https://www.motioncorporation.com/main) for letting use use their brilliant timing.
-
-***
-
-
-## Structure of a SADISS performance
-Every piece to be played back via SADISS need to be fully prepared beforehand.
-It is helpful to think of SADISS tracks as the equivalent of scores for orchestral or choir compositions or the script to a given play.
-
-Track need to be uploaded
-
-ADD information on track structure and setting
-
-choir / partials / tts (and rate)
-
-and synthesis waveform
-
-Upload partials file and TTS files if part of the track.
-
-
-
-## Audio synthesis
-It is important to understand that the SADISS server does not distribute audio-files but rather information about what frequencies the individual client apps registered shall synthesize on the smartphones they are running on.
-
-##Text-To-Speech Synthesis
-
-
-This information is uploaded to the SADISS server structured in a specific format in .txt files. 
-This format we borrowed from a classic tool for the analysis and re-synthesis of audio called Spear.
-
