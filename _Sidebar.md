@@ -2,7 +2,7 @@
 
 ### The Basics
 Learn what SADISS actually is and how its components work together.
-* [[ Overview ]]
+* [[ Overview ‐ What is SADISS? ]]
 * [[ Application structure ]]
 * [[ Performance structure ]]
 
