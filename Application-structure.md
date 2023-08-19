@@ -45,12 +45,12 @@ In case the particular performance requests user input regarding the selection o
 For most performances a simple scanning of the QR will take users into 'registered' mode.
 
 ## Performance interface
-SADISS distinguishes between 'tracks' and performances.
+SADISS distinguishes between **tracks** and **performances**.
 
 ###Tracks
 Tracks contain the information on partials and and Text-To-Speech synthesis.
 To create a new track you will have to upload a .txt file containing the partials to be synthesised by the clients as well as the SRT-files for the Text-To-Speech synthesis.
-It is possible for a track to contain only partials or TTS information.
+It is possible for a track to contain only partial- or TTS-information.
  
 
 In the track dialogue you will also be able to set the waveform to use for synthesis. The following waveforms are available:
@@ -63,13 +63,14 @@ More information on how to create track:
 How to create and edit partial files : **here**
 How to create SRT files: **here**
 
+In **choir mode**, you will have to upload partial- and SRT-files for each voice individually. For choir tracks containing more than one language, for each voice a seperate SRT file for each language will have to be uploaded.
 
 The tracks are then arranged in **performances**. 
 
-###Performances
+### Performances
 From within a performance tracks can be started, stopped or looped.
 
-###QR-Codes
+### QR-Codes
 SADISS uses information encoded in QR-Codes to link a client's app to a specific performance.
 The **QR codes** to be scanned using the SADISS client apps are to be generated from within the 'performance' page of the performance interface.
 
