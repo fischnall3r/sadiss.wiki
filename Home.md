@@ -3,9 +3,9 @@
 
 Welcome to the SADISS Wiki!
 
-SADISS is a web-based application developed at [Anton Bruckner University](https://www.bruckneruni.at/) (Linz, Austria) that bundles smartphones into monumental yet intricate sound systems or choirs.
+SADISS stands for **_socially aggregated, digitally integrated sound system_**.
 
-‘SADISS’ stands for and enables **__socially aggregated, digitally integrated sound systems__**
+It  is a web-based application that bundles smartphones into monumental yet intricate sound systems or choirs. It is developed at [Institute for Composition, Conducting & Computer music](https://www.bruckneruni.at/en/institutes/composition-conducting-and-computer-music) of the Anton Bruckner University (Linz, Austria). The project's homepage you can find here: [sadiss.net](https://sadiss.net)
 
 It aims at making possible portable seas of sound and as well as ad-hoc ensembles and choirs allowing for the creation of:
 
