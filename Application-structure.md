@@ -61,7 +61,7 @@ In the track dialogue you will also be able to set the waveform to use for synth
 
 More information on how to create track:
 
-How to create and edit partial files : [here](Sound system instructions)
+How to create and edit partial files : [here][[Sound system instructions]]
 
 How to create SRT files: **here**
 
