@@ -26,9 +26,9 @@ Structure of SADISS in sound system mode:
 ## The Choir:
 
 Example:
-For a performance 40 people show up. Again, they register their phones to the performance about to take place via QR codes. This time there are 4 different QR codes available linking to 4 different voices within this performance.
-With 10 audience members having scanned each QR code, we have just created four sub-groups (or voices) of 10 members each potential enabling us to have the group of people sing 4-part harmonies and/or perform different actions while doing so.
-Using headphones, the audience turned (co-)performers listen to pitches to sing/hum and (via text-to-speech synthesis) spoken instructions they follow.
+For a performance 40 people show up. Again, they register their phones to the performance about to take place via different QR codes. For each individual of the preformance's four different voices  there is an individual QR code available.
+
+With 10 audience members having scanned each QR code, we have just created four sub-groups (or voices) of 10 members each. Using headphones, the audience turned (co-)performers listen to pitches to sing/hum and (via text-to-speech synthesis) spoken instructions they follow. This potentially enables us to have the group of people sing 4-part harmonies and/or perform different actions while doing so.
 
 For each SADISS voice an individual QR code is created:
 
