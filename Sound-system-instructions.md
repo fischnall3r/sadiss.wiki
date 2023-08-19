@@ -83,7 +83,7 @@ Export all Midi Track from your session to one single Midi file [format 1]. Plea
 
 Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  Save the midi file after dropping in the max patch with the extension .txt.The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to:You can set an ADSR envelope which will be applied as volume envelope to all note events.
 
-The format of the output file is identical to what [Spear] (https://www.klingbeil.com/spear/) uses when exporting .sdif information as “Text Partials” you can use Spear to import the information and re-export using the 'Export As..' setting 'Text Re-Sampled Frames'.
+The format of the output file is identical to what [Spear](https://www.klingbeil.com/spear/) uses when exporting .sdif information as “Text Partials” you can use Spear to import the information and re-export using the 'Export As..' setting 'Text Re-Sampled Frames'.
 This should give you a file you can upload to a SADISS track.
 
 ![image](https://user-images.githubusercontent.com/32699708/222523280-1fd404e1-896a-4200-902f-607c26969f42.png)
