@@ -60,7 +60,9 @@ In the track dialogue you will also be able to set the waveform to use for synth
 * triangle
 
 More information on how to create track:
+
 How to create and edit partial files : **here**
+
 How to create SRT files: **here**
 
 In **choir mode**, you will have to upload partial- and SRT-files for each voice individually. For choir tracks containing more than one language, for each voice a seperate SRT file for each language will have to be uploaded.
