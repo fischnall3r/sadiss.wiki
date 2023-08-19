@@ -4,8 +4,7 @@ The kind of mode selected in the track panel on the server in the sadiss web app
 # Text-to-Speech integration using timeline based software via SRT protocol
 
 Secure Reliable Transport (SRT) is an open source video transport protocol developed originally by Haivision. 
-SRT is widely used for subtitling applications mainly in the video and movie production domain and is an also an interface format that allows easy interchange between common software tools for subtitling.
-[https://www.srtalliance.org https://www.haivision.com/products/srt-secure-reliable-transport/ ](https://www.srtalliance.org https://www.haivision.com/products/srt-secure-reliable-transport/)[https://en.wikipedia.org/wiki/Secure_Reliable_Transport ](https://en.wikipedia.org/wiki/Secure_Reliable_Transport)
+[SRT](https://en.wikipedia.org/wiki/Secure_Reliable_Transport) is widely used for subtitling applications mainly in the video and movie production domain and is an also an interface format that allows easy interchange between common software tools for subtitling.
 Using SRT as an interface to TTS integration allows a wide range of options working with timeline based software.
  
 ## Organizing TTS events with REAPER
