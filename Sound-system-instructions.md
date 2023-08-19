@@ -16,7 +16,9 @@ The resynthesis is produced in the phone itself and you can choose the form of t
 
 ### Midi tracks
 
-You can also produce Midi compositions and display them on the phones, also following a certain prodecure-
+You can also produce Midi compositions and display them on the phones, also following a certain prodecure.
+
+At the moment the Midi workflow is FAR from smooth and only recommended for those knowing their way around
 
 → see **The workflow for Midi at the end of the page**
 
@@ -79,10 +81,12 @@ Make sure each track is strictly monophonic (no overlaps of notes)!
 Make sure your first track reallyis track no. 1 (top-track in your DAW)
 Export all Midi Track from your session to one single Midi file [format 1]. Please refer to the documentation of your DAW on details how this is done.
 
-Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  Save the midi file after dropping in the max patch with the extension .txt.The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to:You can set an ADSR envelope which will be applied as volume envelope to all note events.Since this format is identical to what Spear (https://www.klingbeil.com/spear/) uses when exporting .sdif information as “Text Resampled Frames” you can use Spear to check if all went OK.
+Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  Save the midi file after dropping in the max patch with the extension .txt.The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to:You can set an ADSR envelope which will be applied as volume envelope to all note events.
+
+The format of the output file is identical to what [Spear] (https://www.klingbeil.com/spear/) uses when exporting .sdif information as “Text Partials” you can use Spear to import the information and re-export using the 'Export As..' setting 'Text Re-Sampled Frames'.
+This should give you a file you can upload to a SADISS track.
 
 ![image](https://user-images.githubusercontent.com/32699708/222523280-1fd404e1-896a-4200-902f-607c26969f42.png)
-
 
 
 Fig. 1: Interface of the Midi2Sadiss.app
