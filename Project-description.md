@@ -11,7 +11,7 @@ Structure of SADISS' architecture:
 <img width="800" alt="Overview_StructureSadiss" src="https://github.com/wildyeast/sadiss/assets/110396146/727af865-1ed5-4be2-9b2c-5bffd05094ee">
 
 
-There are two basic ways of working with SADISS, one we refer to the **Sound System** mode, the other the **Choir** mode:
+There are two basic ways of working with SADISS, one we refer to the as **Sound System** mode, the other one as the **Choir** mode:
 
 ## The Sound System:
 
