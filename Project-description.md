@@ -39,4 +39,4 @@ For each SADISS voice an individual QR code is created:
 <img width="600" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
 
 
-While SADISS builds on one central approach, that is bundling of smartphones into orchestras by distributing different partials and text-to-speech items to be synthesized, quite a lot of different use cases can be imagined.
+While SADISS builds on one central approach, that is bundling of smartphones into orchestras by distributing different partials and text-to-speech items to be synthesized, quite a lot of different use cases ranging from music to theatre and public intervetion can be imagined.
