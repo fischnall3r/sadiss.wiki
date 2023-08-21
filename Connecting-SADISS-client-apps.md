@@ -43,7 +43,7 @@ In case you run into problems trying to make Samsung Android phones synthesize s
 
 ### Expert mode
 
-Use expert mode 
+Expert mode is a (still somewhat experimental) feature we introduced to manually reduce differences in latencies between individual phones to increase tightness in timing. Click here to learn more about it.
 
 ## Important notes on running the app
 
@@ -55,13 +55,15 @@ Use expert mode
 
 ### iPhones
 For iPhones it is also necessary to turn on the ring mode.
-To quit the app on iPhones with a homebutton: double-click the homebutton to see all active apps, then close SADISS by swiping it up.
-On iPhones without homebuttons, display all apps by slowly swiping up from the very bottom of your screen. This will display all running apps; swipe up 'SADISS' to close the app
-<img width="1230" alt="Screenshot 2023-08-21 at 11 03 55" src="https://github.com/wildyeast/sadiss/assets/110396146/815887a6-ba60-4e1f-9a21-3cf135e43edc">
+
+<img width="600" alt="iPhone ring mode" src="https://github.com/wildyeast/sadiss/assets/110396146/815887a6-ba60-4e1f-9a21-3cf135e43edc">
+
+To quit the app on iPhones with a homebutton: double-click the homebutton to see all active apps, then close SADISS by swiping it up. On iPhones without homebuttons, display all apps by slowly swiping up from the very bottom of your screen. This will display all running apps; swipe up 'SADISS' to close the app.
 
 ### Android
 To ensure no other sounds disturb the performance, you can mute system sounds. Sadiss sounds will still get through.
-![Screenshot_20230818_113436_One UI Home](https://github.com/wildyeast/sadiss/assets/110396146/e4569f9f-954e-4500-9432-13c868f3b4cf)
+
+<img width="400" alt="mute Android system sounds" src="https://github.com/wildyeast/sadiss/assets/110396146/e4569f9f-954e-4500-9432-13c868f3b4cf">
 
 ## Example 
 **XXXX **of the information that should be displayed to the audience to ensure a somewhat smooth onboarding process for a SADISS based performance.
