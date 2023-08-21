@@ -79,5 +79,7 @@ SADISS QR-Codes contain information on:
 * If Choir: number & indiv. names of voices
 * Expert mode YES/NO
 
+More on the generation of [QR-Codes](https://github.com/wildyeast/sadiss/wiki/Creating-QR-Codes) within SADISS.[QR Codes](https://github.com/wildyeast/sadiss/wiki/Creating-QR-Codes)
+
 ## sync-server
 Many thanks to the people of [Motion Corporation](https://www.motioncorporation.com/main) for letting use use their brilliant timing.
