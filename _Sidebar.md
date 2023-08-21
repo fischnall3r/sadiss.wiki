@@ -4,7 +4,6 @@
 Learn what SADISS actually is and how its components work together.
 * [[ Overview ‐ What is SADISS? ]]
 * [[ Application structure ]]
-* [[ Sound System Mode ]]
 * [[ Performance structure ]]
 * [[ Known Issues ]]
 
