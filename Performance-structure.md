@@ -1,25 +1,18 @@
 It is helpful to think of SADISS tracks as the equivalent of **scores** for orchestral or choir compositions or the **script** to a given play. This is why every track needs to be fully prepared beforehand.
 
+SADISS **tracks** are organised in **Performances**, they can be started, stopped and looped from within the performance interface.
+
 ## Tracks
+SADISS track be set to work as Sound System tracks (default) or as Choirs. 
 
-ADD THE FOLLOWING:
+### Sound System Mode
+In sound system mode all registered clients are interpreted as equal members of one big synthesizer orchestra, wokring together to synthesize one score. The server's basic task is to distribute all partials to be synthesised to all clients registered. This means that each registered client synthesises and individual part of the overall score thus contributing to the spatial sea of sound.
 
-information on track structure and setting
-Track need to be uploaded
-choir / partials / tts (and rate)
-and synthesis waveform
-Upload partials file and TTS files if part of the track.
+In Sound System mode there can only be ONE single Text-To-Speech stream (uploaded to the track in .SRT format), which is synthesised by all registered clients in synchronicity. Given that each client might use a different voice to 'speak', there will be variations in timing and sound between the individual phones.
 
-###  Audio synthesis
-This information is uploaded to the SADISS server structured in a specific format in .txt files. 
-This format we borrowed from a classic tool for the analysis and re-synthesis of audio called [Spear](https://www.klingbeil.com/spear/).
-
-Learn more about how to prepare these partial tracks here: [Sound system instructions](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions)
-
-
-### Text-To-Speech Synthesis
+### Choir Mode
 
 Learn more about how to prepare these partial tracks here: [Text To Speech Integration Instructions](https://github.com/wildyeast/sadiss/wiki/Text-to-Speech-Integration-Instructions)
 
 ## Performances
-Track need to be uploaded
+### Generating QR Codes
