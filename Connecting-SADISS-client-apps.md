@@ -13,18 +13,22 @@ After installing the app on the clients open the app on the each client or tell 
 
 Depending on the Mode of the Track (Soundsystem / Choir) create a QR code or QR codes corresponding to the track you want to perform via the Web Application on the server by pressing 'Create QR Code' button. This QR code contains the information needed for connecting the Clients via the Client App to the dedicated track and the performance through the SADISS server.
 
-<img width="400" alt="Sadiss_Generate_QR_Codes" src="https://user-images.githubusercontent.com/110396179/228641632-25063a9d-f3a9-46be-a66e-bf5be84e8bdc.png">
+<img width="600" alt="Sadiss_Generate_QR_Codes" src="https://user-images.githubusercontent.com/110396179/228641632-25063a9d-f3a9-46be-a66e-bf5be84e8bdc.png">
 
-Provide the QR code for Soundsystem mode or the QR codes for choir mode to every participant for connecting easily to the SADISS server via WIFI or Mobile Data. In choir mode you have to provide a QR code per 'voice' and client (depending on the number of voices in your piece).
+Provide the QR code for Soundsystem mode or the QR codes for choir mode to every participant for connecting easily to the SADISS server via WIFI or Mobile Data. 
+
+If you want to perform SADISS tracks set to 'choir mode' in a performance, you will have to generate QR codes for each 'voice'.
 
 This is done using the Client App via a QR code scanner.
 
-Tap 'SCAN QR CODE' and scan a QR code generated on the server's 'performance' interface to register your client in a SADISS performance 
-<img width="753" alt="Sadiss_Generate_QR_Codes" src="https://github.com/wildyeast/sadiss/assets/110396146/96373004-2c04-4e80-acec-a16b1f9f9331">
+Tap 'SCAN QR CODE' and scan a QR code generated on the server's 'performance' interface to register your client in a SADISS performance:
+
+<img width="400" alt="Screen_01" src="https://github.com/wildyeast/sadiss/assets/110396146/96373004-2c04-4e80-acec-a16b1f9f9331">
 
 In case the performance does not require 'Expert mode' for tighter timing nor a selection of language by the user, your client should look like this now:
 
-![Client_Registered_Screen](https://github.com/wildyeast/sadiss/assets/110396146/5227ceb6-71b8-4de4-b747-08e973798e40)
+<img width="400" alt="Screen_02" src="https://github.com/wildyeast/sadiss/assets/110396146/5227ceb6-71b8-4de4-b747-08e973798e40">
+
 
 ### Multi-Language
 
