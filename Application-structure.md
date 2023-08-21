@@ -45,7 +45,7 @@ In case the particular performance requests user input regarding the selection o
 For most performances a simple scanning of the QR will take users into 'registered' mode.
 
 ## Performance interface
-SADISS distinguishes between **tracks** and **performances**.
+SADISS distinguishes between **tracks** and **performances**, where performances contain tracks.
 
 ### Tracks
 Tracks contain the information on partials and and Text-To-Speech synthesis.
