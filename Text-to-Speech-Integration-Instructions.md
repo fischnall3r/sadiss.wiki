@@ -102,4 +102,6 @@ Then place file into timeline per drag and drop
 Export SRT (Subtitles):
 File/Export/Subtitle
 
-
+## Know issues re. Multi-Language Text-To-Speech synthesis:
+In case you run into problems trying to make Samsung Android phones synthesize speech in a language different from English (e.g. the TTS voice speaks Spanish with a ridiculous English accent), you will need to set the language synthesis engine to Google's engine.
+**To do this**
