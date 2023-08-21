@@ -1,4 +1,4 @@
-Expert mode is a (somewhat experimental) option to decrease timing variations in-between individual phones running the SADISS client.
+Expert mode is a (somewhat experimental) option to decrease timing variations in-between individual phones running SADISS clients.
 
 The problem:
 Smartphones, depending on their age, quality, etc. come with very different audio latencies. (we measured differences of up to 350 ms(!))
