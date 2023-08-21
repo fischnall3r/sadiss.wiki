@@ -17,9 +17,9 @@ In choir mode stable relations between a specific voice and the client app are e
 
 A helpful way to think of it might be: 
 
-Instead of scanning the QR-codes for the play 'Romeo & Juliet' you scan the code for 'Juliet', which in turn makes your phone only speak Juliet's lines, perfectly in sync with the lines spoken by your neighbour's phone, which was used to scan the 'Romeo' QR-Code.
+Instead of scanning the QR-codes for the play 'Romeo & Juliet' you scan the code for 'Juliet', which in turn makes your phone only speak Juliet's lines, beautifully in sync with the lines spoken by your neighbour's phone, which was used to scan the 'Romeo' QR-Code.
 
-Given that SADISS can to this trick not only for two speaking roles, but for many more, to whom it can also deliver audio cues via partial synthesis, it becomes clear that it opens up quite some space for theatrical and musical experimentation.
+Given that SADISS can to this trick not only for two speaking roles, but for many more, to which it can also deliver audio cues via partial synthesis, it becomes clear that it opens up quite some space for theatrical and musical experimentation. Also, keep in mind, that Juliet might have chosen 'Greek' as her language, while Romeo chose 'Spanish'.
 
 ## Performances
 A SADISS Performance is a collection of SADISS track. From within a performance these tracks can be started, looped and stopped by the user.
@@ -30,4 +30,5 @@ Every 1 second it distributes data on the partials to be distributed to all curr
 
 TTS-data (basically short sequences of text) is distributed in similar manner. Once a text sequence is received by a client app it immediately start synthesising it. This means that the time resolution for TTS sequences to start currently is 1 second.
 
-### Generating QR Codes
+### QR-Codes
+QR-Codes establish the link between client and performance, or to be more precise; between client app and its role within a specific SADISS performance. More on [creating QR Codes](https://github.com/wildyeast/sadiss/wiki/Creating-QR-Codes).
