@@ -14,6 +14,7 @@ Learn how to set up your own performances on your instance.
 * [[ Text To Speech Integration Instructions ]]
 * [[ Setting up a performance in the SADISS Web Application ]]
 * [[ Connecting SADISS client apps ]]
+* [[ Expert mode ]]
 
 ### The SADISS Server
 Learn how to set up your own server
