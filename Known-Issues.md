@@ -4,4 +4,4 @@
 
 ## Multi-language Text-To-Speech Synthesis
 
-## No. of partials
+## Max no. of partials
