@@ -16,6 +16,7 @@ Learn how to set up your own performances on your instance.
 * [[ Connecting SADISS client apps ]]
 
 ### The SADISS Server
+Learn how to set up your own server
 * [[ Setting Up a SADISS server ]]
 
 ### Research notes
