@@ -1,21 +1,28 @@
 # The ‘Choir’ mode of Sadiss:
 
-In contrast to the ‘sound system’ mode, in the ‘choir’ mode SADISS distributes one single partial to each individual registered client.
+‘choir’ mode establishes stable relationships between partial & TTS voice and individual client (determined by QR scanned):
 
+<img width="400" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
+
+For **audio** this means that in choir mode SADISS distributes one single partial to each individual registered client.
+
+For **Text-To-Speech synthesis** this means that individual .SRT text tracks a distributed to the different voices of the choir.
+
+## Audio in CHOIR mode
 For this to work, the following things need to be in place:
 The SADISS track to be played back in choir mode need to be structured in a very specific way. (It is not enough simply to export an .sdif file from [Spear](https://www.klingbeil.com/) in ‘Text - Resampled Frames’ format.) See details below.
 The individual clients need to register with a specific partial_id to the performance (to make this easier, you can create different QR Codes for each of the files voice via the Sadiss "Performers Interface" web-application.
 In the create track panel, the checkbox ‘Choir’ needs to be checked.
 
-## The format of a Sadiss track file for ‘choir mode’:
+### The format of a Sadiss track file for ‘choir mode’:
 A quick example you can find below.
 In it 4 voices are playing back one partial each (partials 1 - 4). 
 
 <img width="609" alt="Bildschirm­foto 2023-03-29 um 18 22 00" src="https://user-images.githubusercontent.com/110396179/228604547-39ab3ade-5832-4a4b-bfa7-cf3860f8c0c0.png">
 
 
-## The workflow:
-Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with LOGIG. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
+### The workflow for the creation of a partial file suitable for CHOIR mode:
+Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with Apple LOGIC. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
 Track can only contain Midi note events (i.e. NoteOns & NoteOffs). The maximum number of Note Events per Track is approx. 6000.
 Make sure each track is strictly monophonic (no overlaps of notes)!
 Make sure your first track really is track no. 1 (top-track in your DAW)
@@ -33,3 +40,7 @@ Text-To-Speech Synthesis in choir mode:
 Choir mode supports the intergration of Text-To-Speech Synthesis. 
 To cater for the different voices available, the .json files need to contain specific information on which voice of the choir is to speak.
 Information on how to use TTS in sound system and choir mode you can find [here](https://wiki.sadiss.net/text-to-speech).
+
+## Text-To-Speech Synthesis in CHOIR mode
+
+For choir mode you will have to prepare individual .SRT files for each voice of the choir. The content of these different files will need to be co-ordinated to each other. You can use Reaper or DaVinci Resolve to assist you in the creation of such 'polyphonic' set of .SRT files (e.g. one SRT containing only Juliet's, the other containing only Romeo's lines).
