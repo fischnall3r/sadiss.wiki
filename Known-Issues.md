@@ -31,4 +31,4 @@ In case after tapping 'SCAN QR-CODE' you do not see the camera image appearing o
 
 You can change the app permissions by going to: Android system setting > Apps > permissions
 
-Try to avoid situation where participants are asked to scan QR-codes from screen. Especially for some older, cheaper phones this does not work well at all.
+**ALSO:** Try to avoid situation where participants are asked to scan QR-codes from screen. Especially for some older, cheaper phones this does not work well at all slowing the whole process down considerably.
