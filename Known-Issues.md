@@ -2,7 +2,7 @@
 Considering that in real-life situation we are dealing with an enormous number of different hardware/OS combinations in smartphones, integrating large numbers of participants into SADISS will always remain a challenge.
 One of these challenges clearly regards timing, especially differences in latencies between different smartphones.
 
-In case you missed it, please read our [fair warning](https://github.com/wildyeast/sadiss/wiki/Overview-%E2%80%90-What-is-SADISS%3F#fair-warning). In case you are looking for a solution of exact resynthesis of a given sound over smartphones, SADISS might not be the tool for you. But even the fact that SADISS clients might be spread out through a large venue renders the idea hyper-exact timing of the different partials highly theoretical anyway.
+In case you missed it, please re-visit our [fair warning](https://github.com/wildyeast/sadiss/wiki/Overview-%E2%80%90-What-is-SADISS%3F#fair-warning). In case you are looking for a solution of exact resynthesis of a given sound over smartphones, SADISS might not be the tool for you. But even the fact that SADISS clients might be spread out through a large venue renders the idea hyper-exact timing of the different partials highly theoretical anyway.
 
 To cater for tighter timing needs, we introduced [[Expert mode | Expert mode]]. We recommend it only for fairly controlled settings that include ample time for rehearsals with a somewhat defined ensemble.
 
