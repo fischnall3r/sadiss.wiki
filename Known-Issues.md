@@ -6,6 +6,9 @@ In case you missed it, please re-visit our [fair warning](https://github.com/wil
 
 To cater for tighter timing needs, we introduced [[Expert mode | Expert mode]]. We recommend it only for fairly controlled settings that include ample time for rehearsals with a somewhat defined ensemble.
 
+### 2 Second delay from clicking 'Start' to hearing sound
+There is a 2 second delay between hitting the #play' button on the server's performance interface to audio coming from the registered SADISS clients.
+
 ## File Size limitations
 SADISS has been tested with partial-files containing a maximum of 100.000 partials and a filesize of approx. 50Mb.
 
