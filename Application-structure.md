@@ -53,13 +53,7 @@ To create a new track you will have to upload a .txt file containing the partial
 It is possible for a track to contain only partial- or TTS-information.
  
 
-In the track dialogue you will also be able to set the waveform to use for synthesis. The following waveforms are available:
-* sine
-* square
-* saw
-* triangle
-
-More information on how to create track:
+In the track dialogue you will also be able to set the waveform to use for synthesis. The following waveforms are available: sine, square, saw, triangle
 
 How to create and edit partial files : [[Sound system instructions]]
 
