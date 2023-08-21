@@ -8,11 +8,14 @@ Learn what SADISS actually is and how its components work together.
 * [[ Known Issues ]]
 * [[ Licence ]]
 
-### Setting up a performance
-Learn how to set up your own performances on your instance.
+### Preparing data for SADISS tracks
+Learn how to prepare audio/TTS data for SADISS tracks.
 * [[ Sound system instructions ]]
 * [[ Choir mode instructions ]]
 * [[ Text To Speech Integration Instructions ]]
+
+### Setting up performances
+Learn how to create your own tracks & performances
 * [[ Setting up a performance in the SADISS Web Application ]]
 * [[ Connecting SADISS client apps ]]
 * [[ Expert mode ]]
