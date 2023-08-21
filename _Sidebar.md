@@ -15,6 +15,9 @@ Learn how to set up your own performances on your instance.
 * [[ Setting up a performance in the SADISS Web Application ]]
 * [[ Connecting SADISS client apps ]]
 
+### The SADISS Server
+* [[ Setting Up a SADISS server ]]
+
 ### Research notes
 A list of similar projects gathered during the research phase.
 * [[ Auditive scores ]]
