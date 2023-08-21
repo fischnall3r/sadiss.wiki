@@ -20,7 +20,8 @@ Provide the QR code for Soundsystem mode or the QR codes for choir mode to every
 This is done using the Client App via a QR code scanner.
 
 Tap 'SCAN QR CODE' and scan a QR code generated on the server's 'performance' interface to register your client in a SADISS performance 
-![Client_StartScreen](https://github.com/wildyeast/sadiss/assets/110396146/96373004-2c04-4e80-acec-a16b1f9f9331|width=10px)
+![Client_StartScreen](https://github.com/wildyeast/sadiss/assets/110396146/96373004-2c04-4e80-acec-a16b1f9f9331)
+<img src="https://github.com/wildyeast/sadiss/assets/110396146/96373004-2c04-4e80-acec-a16b1f9f9331" width="100" height="10">
 
 In case the performance does not require 'Expert mode' for tighter timing nor a selection of language by the user, your client should look like this now:
 
