@@ -16,6 +16,7 @@ Learn how to prepare audio/TTS data for SADISS tracks.
 
 ### Setting up performances
 Learn how to create your own tracks & performances
+* [[ Creating tracks ]]
 * [[ Setting up a performance in the SADISS Web Application ]]
 * [[ Connecting SADISS client apps ]]
 * [[ Expert mode ]]
