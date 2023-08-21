@@ -30,11 +30,11 @@ With 10 audience members having scanned each QR code, we have just created four 
 
 For each SADISS voice an individual QR code is created:
 
-<img width="600" alt="Choir_QR-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fd518b48-57f4-45c9-a19e-624a8360d84f">
+<img width="400" alt="Choir_QR-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fd518b48-57f4-45c9-a19e-624a8360d84f">
 
 ‘choir’ mode establishes a stable relationship between partial ID and client ID (determined by QR scanned):
 
-<img width="600" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
+<img width="400" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
 
 
 While SADISS builds on one central approach, that is bundling of smartphones into orchestras by distributing different partials and text-to-speech items to be synthesized, quite a lot of different use cases ranging from music to theatre and public intervetion can be imagined.
