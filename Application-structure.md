@@ -10,7 +10,7 @@ SADISS makes use of the [Motion Corporation](https://www.motioncorporation.com/m
 
 ## Server
 To run your own SADISS performances you will either have to have access to an existing installation of the SADISS server or to run your own server.
-Information on how to setup your own SADISS sever you can find **here**.
+Information on how to setup your own SADISS sever you can find [here](https://github.com/wildyeast/sadiss/wiki/Setting-Up-a-SADISS-server).
 
 During a SADISS performance the server keeps track of the clients registered and dynamically distributes information on the partials and text snippets to be distributed by the clients.
 
