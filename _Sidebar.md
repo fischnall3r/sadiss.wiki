@@ -20,6 +20,7 @@ Learn how to create your own tracks & performances
 * [[ Setting up a performance ]]
 * [[ Creating QR Codes ]]
 * [[ Connecting SADISS client apps ]]
+* [[ Onboarding an audience ]]
 * [[ Expert mode ]]
 
 ### The SADISS Server
