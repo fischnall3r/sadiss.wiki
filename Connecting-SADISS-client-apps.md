@@ -34,6 +34,8 @@ Please refer to XXXXXXXX to learn how this is done.
 
 The language options must be included in the tracks as well as the QR-codes.
 
+In case you run into problems trying to make Samsung Android phones synthesize speech in a language different from English (e.g. the TTS voice speaks Spanish with a ridiculous English accent), you will need to set the language synthesis engine to Google's engine.
+**To do this**
 
 ### Expert mode
 
@@ -56,9 +58,6 @@ On iPhones without homebuttons, display all apps by slowly swiping up from the v
 ### Android
 To ensure no other sounds disturb the performance, you can mute system sounds. Sadiss sounds will still get through.
 ![Screenshot_20230818_113436_One UI Home](https://github.com/wildyeast/sadiss/assets/110396146/e4569f9f-954e-4500-9432-13c868f3b4cf)
-
-In case you run into problems trying to make Samsung Android phones synthesize speech in a language different from English (e.g. the TTS voice speaks Spanish with a ridiculous English accent), you will need to set the language synthesis engine to Google's engine.
-**To do this**
 
 ## Example 
 **XXXX **of the information that should be displayed to the audience to ensure a somewhat smooth onboarding process for a SADISS based performance.
