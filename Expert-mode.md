@@ -7,7 +7,11 @@ Since we did not find a reliable way of automatically detecting these difference
 
 We only recommend the use of expert mode for highly controlled situations like smallish ensembles or choirs, that depend on tight timing and do have structured rehearsal time.
 
-Include the option of 'Expert mode' during the creation of the QR-code(s)
+Include the option of 'Expert mode' during the creation of the QR-code(s) by setting the option during the creation dialogue.
+Scanning this QR-Codes, the SADISS client will display the following screen:
+
+![Client_ExpertMode](https://github.com/wildyeast/sadiss/assets/110396146/3e750d64-5d32-443c-a2d0-9f87798ad79e)
+
 
 You will have to start/loop a clicking track from the SADISS server to manually synchronise the different client.
 
