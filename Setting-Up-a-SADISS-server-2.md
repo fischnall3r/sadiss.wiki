@@ -1,1 +1,0 @@
-Unfortunately we do not have the ressources to provide SADISS accounts for everybody interested in learning more about our system.
