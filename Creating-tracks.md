@@ -8,12 +8,12 @@ Once you navigated to the 'Tracks' pane, click 'Add Track' (on the right) and th
  
 <img width="600" alt="AddTrack" src="https://github.com/wildyeast/sadiss/assets/110396146/a2f25ac5-d695-4779-b235-5e8ea95e76b6">
 
+## SOUND SYSTEM tracks:
 To create a SOUND SYSTEM track simply give the track a name, upload a partials file and a .SRT-file (or just one of the two) and you are basically done.
 
 For multi-lingual tracks that allow participants to choose from a set of languages, you will have to define the languages available by typing in the appropriate language codes and upload the required number of .SRT files, one for each language.
 
-## Choir tracks:
-
+## CHOIR tracks:
 If you tick the CHOIR option the dialogue will add additional fields (one fr each voice) to upload SRT files to. For a 4 voice CHOIR track it would like like this:
 
 <img width="600" alt="AddTrackChoir" src="https://github.com/wildyeast/sadiss/assets/110396146/d4e36cea-4a0a-4dc3-9736-3f64a9f1a2e0">
