@@ -43,4 +43,6 @@ Information on how to use TTS in sound system and choir mode you can find [here]
 
 ## Text-To-Speech Synthesis in CHOIR mode
 
-For choir mode you will have to prepare individual .SRT files for each voice of the choir. The content of these different files will need to be co-ordinated to each other. You can use Reaper or DaVinci Resolve to assist you in the creation of such 'polyphonic' set of .SRT files (e.g. one SRT containing only Juliet's, the other containing only Romeo's lines).
+For choir mode you will have to prepare individual .SRT files for each voice of the choir. The content of these different files will need to be co-ordinated to each other. You can use Reaper or DaVinci Resolve to assist you in the creation of such 'polyphonic' set of .SRT files (e.g. one SRT containing only Juliet's, the other containing only Romeo's lines). In case you want to give your participants a choice of languages to perform in, you will have to provide a full set of .SRT files for each language.
+
+Please go to the [Text To Speech Integration Instructions](https://github.com/wildyeast/sadiss/wiki/Text-to-Speech-Integration-Instructions) to learn more about how to generate .SRT files.
