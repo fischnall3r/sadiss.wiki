@@ -1,5 +1,6 @@
-Text-to-Speech integration is possible either in Soundsystem Mode or in Choir Mode. 
-The kind of mode selected in the track panel on the server in the sadiss web application determines the use of TTS. The file format we chose for its ubiquity and interface options is the very common SRT format. 
+Text-to-Speech integration is possible either in SOUND SYSTEM or CHOIR mode.
+
+Text to be synthesized by the SADISS clients needs to be uploaded to SADISS tracks in .SRT-format. 
 
 # Text-to-Speech integration using timeline based software via SRT protocol
 
