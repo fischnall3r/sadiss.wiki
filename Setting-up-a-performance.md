@@ -2,18 +2,12 @@ If you want to perform with Sadiss you have to set up a performance (in soundsys
 
 ## Upload a track via track upload dialog
 
-In the SADISS Web Application which is the interface to the SADISS Server:
+In the performance interface choose performances:
+<img width="600" alt="performance_interface_home" src="https://github.com/wildyeast/sadiss/assets/110396146/7c6a29d9-9103-4b0e-bdd2-d41aa8489b07">
 
-Click on the 'Upload new Track’ button
+Then select an existing performance to edit or create a new one
+<img width="600" alt="performances" src="https://github.com/wildyeast/sadiss/assets/110396146/180c1e80-60d2-4fd0-8cc1-89041cf0cd58">
 
-<img width="755" alt="sadiss_web_app_server_track_upload" src="https://user-images.githubusercontent.com/110396179/228629868-5ad126ae-9fbf-4552-9330-0bbd57a4eb3e.png">
+To add tracks, navigate the the 'Tracks' section of the performance interface, go to the track you want to add to your performance and add it by clicking on the '+' on the right side.
 
-
-1. Fill in the Form.
-2. When using choir mode check the 'choir' box.
-3. Upload your partials file .txt  (see the respective wiki pages for information on this)
-4. Optionally you can upload Text to Speech (TTS) .srt files in different languages. 
-5. Upload the track
-
-
-When ready to play the track, press play button.
+## Starting/Looping tracks
