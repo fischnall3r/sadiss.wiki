@@ -65,12 +65,19 @@ In **choir mode**, you will have to upload partial- and SRT-files for each voice
 SADISS **tracks** are arranged in **performances**. 
 
 ### Performances
-A SADISS performance is a collection of tracks, which can be can be started, stopped or looped from within it.
-The SADISS clients are linked to a specific performance via the QR-code(s) scanned at the venue. The QR-codes are generated from within the performance interface.
+A SADISS performance is a collection of tracks, which can be can be started, stopped or looped from within it. The SADISS clients are linked to a specific performance via the QR-code(s) scanned at the venue.
 
 ### QR-Codes
 SADISS uses information encoded in QR-Codes to link a client's app to a specific performance.
 The **QR codes** to be scanned using the SADISS client apps are to be generated from within the 'performance' page of the performance interface.
+
+SADISS QR-Codes contain information on:
+* Name of the performance
+* Choir YES/NO
+* TTS languages availabe (to be selected by user)
+* TTS default language
+* If Choir: number & indiv. names of voices
+* Expert mode YES/NO
 
 ## sync-server
 Many thanks to the people of [Motion Corporation](https://www.motioncorporation.com/main) for letting use use their brilliant timing.
