@@ -50,7 +50,7 @@ Expert mode is a (still somewhat experimental) feature we introduced to manually
 * Do not switch off the screen
 * Keep SADISS app in foreground
 * Make sure volume is turned up
-* To quit a performance or to re-register using a different QR-codes you will have to actively close the app. (see below for instruction on how to do so)
+* To quit a performance or to re-register using a different QR-codes you will have to actively close the app.
 
 
 ### iPhones
