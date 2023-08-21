@@ -5,7 +5,7 @@ Learn what SADISS actually is and how its components work together.
 * [[ Overview ‐ What is SADISS? ]]
 * [[ Application structure ]]
 * [[ Performance structure ]]
-
+* [[ Known Issues ]]
 
 ### Setting up a performance
 Learn how to set up your own performances on your instance.
