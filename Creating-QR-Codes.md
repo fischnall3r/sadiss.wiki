@@ -13,6 +13,8 @@ In SOUND SYSTEM mode you will only have to define the set of languages and defin
 
 ## Choir:
 
+Given CHOIR mode requires the generation of multiple QR-codes to link the different voice of the track to different client apps, a bit more information is required here:
+
 <img width="400" alt="QR-Code_4voiceChoir" src="https://github.com/wildyeast/sadiss/assets/110396146/04b5c2c4-6731-4bc4-b6d1-811a425fe812">
 
 After naming your different voices and setting your options accordingly, click generate and the SADISS server will provide you with a .zip file containing the appropriated number of QR-codes.
