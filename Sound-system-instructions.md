@@ -67,9 +67,11 @@ File/Export Format>/Text Resampled Frames
 The file is then ready to be exported. By clicking on "Export" the file will be directly saved on your desktop. 
 
 
+The resulting .txt file, when opened in a TextEditor should a bit like this:
 
+<img width="600" alt="Recorders_example_15s_reduced_txt-screenshot" src="https://github.com/wildyeast/sadiss/assets/110396146/fd6f726d-d1ab-491c-b224-99d5c6340059">
 
-
+Check the partials-count and make sure it isn't some 6-digit number. Try to use them as efficiently as possible and reduce their nuber whenever possible.
 
 
 ## The workflow for Midi
