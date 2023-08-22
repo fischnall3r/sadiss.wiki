@@ -8,7 +8,7 @@ It is not audio files that are sent to the clients, but To achieve that goal, SA
 
 If you analyse complex sounds, you ll find them to be composed of many simple periodic waves, like sine waves. Each wave with a certain amplitude and frequency and duration. Like it is done in the Fourier Analysis.  A partial is one of the sine waves of which a complex tone is composed and these partials are distributed to n-phones depending how many there are registered in the audience. And as different partials are resythsized by different phones the spectral sound can unfold into a sea of sound.
 
-see→ [The workflow for Audio](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-audio)
+see → [The workflow for Audio](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-audio) below.
 
 The resynthesis is produced in the phone itself and you can choose the form of the wave (sine, square, saw or triangle) you want the soundfile to be reproduced which has a significant influence on the sound.
 
@@ -20,7 +20,7 @@ You can also produce Midi compositions and display them on the phones, also foll
 
 At the moment the Midi workflow is FAR from smooth and only recommended for those knowing their way around
 
-→ see **The workflow for Midi at the end of the page**
+→ see [The workflow for Midi](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-midi) at the bottom of this page.
 
 
 
