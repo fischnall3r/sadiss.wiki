@@ -35,7 +35,7 @@ You can also produce Midi compositions and diffuse them via SADISS clients. At t
 
 ## The workflow starting from an audio file:
 
-To distribute partials to smartphones it is necessary to create a text file containing the partials of the musical track we developed for a performance. 
+To distribute partials to smartphones it is necessary to create a text file containing information on the the partials of the overall intended sound of a performance. 
 
 ### SPEAR?
 SPEAR is an application for audio analysis, editing and synthesis developed by Michael Klingbeil that lends itself well to our effort.  The analysis procedure (which is based on the traditional McAulay-Quatieri technique) attempts to represent a sound with many individual sinusoidal tracks (partials), each corresponding to a single sinusoidal wave with time varying frequency and amplitude.
@@ -114,7 +114,7 @@ Make sure your _partial-count_ isn't some 6-digit number. Try to use partials as
 
 
 
-## The workflow for Midi
+## The workflow starting from Midi
 
 Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with LOGIC. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
 
@@ -131,3 +131,7 @@ This should give you a file you can upload to a SADISS track.
 ![image](https://user-images.githubusercontent.com/32699708/222523280-1fd404e1-896a-4200-902f-607c26969f42.png)
 
 Fig. 1: Interface of the Midi2Sadiss.app
+
+## Starting from something completely different
+
+It should be mentioned that you can of course generate a SADISS partial file from any other tool customisable enough to format your synthesis intructions along the lines described above.
