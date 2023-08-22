@@ -23,14 +23,9 @@ In the track's property's dialogue you can choose between the waveform to use in
 * saw
 * triangle
  
-Be aware that 'porper' resynthesis takes place only with sine wave oscillators, but it still makes sense to experiment with the other wavetables, they of course do have a significant influence on the overall resulting sound.
+Be aware that 'proper' resynthesis takes place only with sine wave oscillators, but it still makes sense to experiment with the other wavetables, they of course do have a significant influence on the overall resulting sound.
 
-
-### Midi tracks
-
-You can also produce Midi compositions and diffuse them via SADISS clients. At the moment the Midi workflow is FAR from smooth and only recommended for those knowing their way around.
-
-→ see [The workflow for Midi](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-midi) at the bottom of this page.
+You can also produce SADISS tracks starting from Midi data. At the moment the Midi workflow is FAR from smooth and only recommended for those knowing their way around. For further information on this see [The workflow for Midi](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-midi) at the bottom of this page.
 
 
 ## The workflow starting from an audio file:
@@ -47,33 +42,33 @@ You can download Spear [here](https://www.klingbeil.com/spear/downloads/).
 
 Once the software is launched, it is necessary to click on open to analyze the file that interests us.
 
-![image](https://user-images.githubusercontent.com/32699708/222522965-09624cc1-5367-4d62-82df-c241eb549068.png)
+<img width="600" src="https://user-images.githubusercontent.com/32699708/222522965-09624cc1-5367-4d62-82df-c241eb549068.png>
 
 Very complex audio files have many partials and to be able to reduce them you can follow the instructions below:
 
-![image](https://user-images.githubusercontent.com/32699708/222523028-0c520ca6-54ba-4256-b955-24a799de2eb4.png)
+<img width="600" src="https://user-images.githubusercontent.com/32699708/222523028-0c520ca6-54ba-4256-b955-24a799de2eb4.png>
 
 Partials can be selected below the amplitude threshold or duration. 
 
-![image](https://user-images.githubusercontent.com/32699708/222523114-b4738395-054a-4edb-996e-33d453a70472.png)
+<img width="600" src="https://user-images.githubusercontent.com/32699708/222523114-b4738395-054a-4edb-996e-33d453a70472.png>
 
 The selected partials can be deleted with "Clear".
 
-![image](https://user-images.githubusercontent.com/32699708/222523216-12e8a456-845e-471e-8b48-0fb1638f0ce6.png)
+<img width="600" src="https://user-images.githubusercontent.com/32699708/222523216-12e8a456-845e-471e-8b48-0fb1638f0ce6.png">
 
 
 To export a text file it is necessary to select it in the following way:
  
 File/Export Format>/Text Resampled Frames
 
-<img width="583" alt="sadiss_spear_export_set" src="https://user-images.githubusercontent.com/110396179/228585819-8688072d-58ba-4b64-854b-858d0950f90f.png">
+<img width="600" alt="sadiss_spear_export_set" src="https://user-images.githubusercontent.com/110396179/228585819-8688072d-58ba-4b64-854b-858d0950f90f.png">
 
 
 The file is then ready to be exported. By clicking on "Export" the file will be directly saved on your desktop. 
 
 The resulting .txt file, when opened in a TextEditor should look similar to this:
 
-<img width="600" alt="Recorders_example_15s_reduced_txt-screenshot" src="https://github.com/wildyeast/sadiss/assets/110396146/fd6f726d-d1ab-491c-b224-99d5c6340059">
+<img width="600" alt="Recorders_example_15s_reduced_txt-screenshot-cropped" src="https://github.com/wildyeast/sadiss/assets/110396146/8409e8b0-a2f1-4562-b0dd-d0a5dcd6d9e4">
 
 ### The format of the partial .txt file
 
