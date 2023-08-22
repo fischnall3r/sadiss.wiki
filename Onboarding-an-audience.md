@@ -35,7 +35,7 @@ After having started SADISS app on your phones, use it to scan the SADISS - Perf
 4. In the SADISS app click ‚REGISTER‘
 5. To ensure optimal functionality, don’t turn of your phone’s screen and keep the app in foreground
 
-<img width="200" alt="exampleQR-Code" src="https://github.com/wildyeast/sadiss/assets/110396146/b3e7931a-4845-49e4-8fd5-4fd8f54ce16e">
+<img width="400" alt="exampleQR-Code" src="https://github.com/wildyeast/sadiss/assets/110396146/b3e7931a-4845-49e4-8fd5-4fd8f54ce16e">
 
 Android Users:
 
