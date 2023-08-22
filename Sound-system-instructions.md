@@ -17,7 +17,13 @@ The SADISS server distributes these partials distributed to all clients currentl
 
 see → [The workflow for Audio](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-audio) below.
 
-The re-synthesis is produced in the phone itself and you can choose the form of the wave (sine, square, saw or triangle) you want the soundfile to be reproduced which has a significant influence on the sound.
+In the track's property's dialogue you can choose between the waveform to use in re-synthesis:
+* sine
+* square
+* saw
+* triangle
+ 
+Be aware that 'porper' resynthesis takes place only with sine wave oscillators, but it still makes sense to experiment with the other wavetables, they of course do have a significant influence on the overall resulting sound.
 
 
 ### Midi tracks
@@ -65,13 +71,15 @@ File/Export Format>/Text Resampled Frames
 
 The file is then ready to be exported. By clicking on "Export" the file will be directly saved on your desktop. 
 
-
 The resulting .txt file, when opened in a TextEditor should look similar to this:
 
 <img width="600" alt="Recorders_example_15s_reduced_txt-screenshot" src="https://github.com/wildyeast/sadiss/assets/110396146/fd6f726d-d1ab-491c-b224-99d5c6340059">
 
 Check the partials-count and make sure it isn't some 6-digit number. Try to use them as efficiently as possible and reduce their nuber whenever possible.
 
+### The format of the partial .txt file
+
+As you can see, the .txt file contains
 
 ## The workflow for Midi
 
