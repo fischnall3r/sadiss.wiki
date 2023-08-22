@@ -6,7 +6,7 @@ For connecting the clients to a performance it is necessary to equip each client
 
 After installing the app on the clients open the app on the each client or tell participants to proceed in that way.
 
-## Setting up the Clients for a Performance
+## Clients to a SADISS Performance
 
 The SADISS clients running on the participants smartphones are registered in a specific performance by scanning QR codes. You can read here about how to generate these [[ QR-Codes | Creating QR Codes ]].
 
@@ -18,6 +18,9 @@ In case the performance does not require 'Expert mode' for tighter timing nor a 
 
 <img width="400" alt="Screen_02" src="https://github.com/wildyeast/sadiss/assets/110396146/5227ceb6-71b8-4de4-b747-08e973798e40">
 
+In case, for whatever reason the SADISS client app looses connection to the server, it will display the following screen. To reconnect, simply tap REJOIN.
+
+<img width="400" src="https://github.com/wildyeast/sadiss/assets/110396146/ddbc82e1-3c2e-48f2-9142-d8c8f870b9e7">
 
 ### Multi-Language
 
