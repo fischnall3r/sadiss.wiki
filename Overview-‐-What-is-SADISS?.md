@@ -2,7 +2,7 @@ SADISS stands for _socially aggregated, digitally integrated sound system_.
 
 It  is a web-based application that bundles smartphones into monumental yet intricate sound systems or choirs/ensembles. It is developed at [Institute for Composition, Conducting & Computer music](https://www.bruckneruni.at/en/institutes/composition-conducting-and-computer-music) of the Anton Bruckner University (Linz, Austria). The project's homepage you can find here: [sadiss.net](https://sadiss.net)
 
-Following a client-sever model, the SADISS server distributes information about sounds or text to be synthesized to the smartphones/clients currently registered, which in turn synthesize sound or speech accordingly.
+Following a client-sever model, the SADISS server distributes information about sounds or text to be synthesized to the smartphones/clients currently registered, which in turn synthesize sound or speech accordingly. Clients connect to the server via the Internet, they do not have to be on the same Wifi, Subnet, etc.
 
 
 Structure of SADISS' architecture:
