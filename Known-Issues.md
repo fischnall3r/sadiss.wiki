@@ -29,7 +29,7 @@ It is always a good idea though to reduce the number of partials as much as poss
 * Make sure you display all information on how to join SADISS in a structured way.
 * Try to incorporate the onboarding process into the performance
 
-## scanning of QR does not work
+## In case scanning of QR does not work
 In case after tapping 'SCAN QR-CODE' you do not see the camera image appearing on screen, check if the SADISS client app has the permission to use the camera. (Some audience members deny use of the camera after the app's first start without even thinking or noticing.)
 
 You can change the app permissions by going to: Android system setting > Apps > permissions
