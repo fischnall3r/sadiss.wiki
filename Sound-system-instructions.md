@@ -68,7 +68,7 @@ The file is then ready to be exported. By clicking on "Export" the file will be 
 
 The resulting .txt file, when opened in a TextEditor should look similar to this:
 
-<img width="600" alt="Recorders_example_15s_reduced_txt-screenshot-cropped" src="https://github.com/wildyeast/sadiss/assets/110396146/8409e8b0-a2f1-4562-b0dd-d0a5dcd6d9e4">
+<img width="600" alt="Recorders_example_15s_reduced_txt-screenshot-cropped" src="https://github.com/wildyeast/sadiss/assets/110396146/982672da-72bc-4f0c-b5a2-cc23ead4e61d">
 
 ### The format of the partial .txt file
 
