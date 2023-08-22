@@ -24,7 +24,7 @@ Given that SADISS can to this trick not only for two speaking roles, but for man
 ## Performances
 A SADISS Performance is a collection of SADISS track. From within a performance these tracks can be started, looped and stopped by the user.
 
-Speaking in a very rough way, the server runs a performance in the following way:
+Roughly speaking the server runs a performance in the following way:
 
 Every 1 second it distributes data on the partials to be distributed to all currently registered clients. The maximum number of partials synthesized by one client at a time is 16. The data for each partial consists of frequency/amplitude values for every 10ms.
 
