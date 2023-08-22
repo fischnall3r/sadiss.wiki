@@ -2,9 +2,9 @@
 
 We found it to be of greatest importance to provide clearly structured information as well as ample time to onboard audience memebers wanting to participate in SADISS.
 
-Printing out and displaying the information at the venue might not be enough, actively talking to people has proven helpful in motivating them to join the communal effort.
+Printing out and displaying the information at the venue might not be enough, actively talking to people has proven helpful in motivating them to join the communal effort and assisting them to da so.
 
-We found the following text printed out and displayed all over the venue to be quite helpful.
+The following text, printed out and displayed all over the venue, proved to be quite helpful.
 
 
 ***
@@ -38,6 +38,7 @@ After having started SADISS app on your phones, use it to scan the SADISS - Perf
 <img width="400" alt="exampleQR-Code" src="https://github.com/wildyeast/sadiss/assets/110396146/b3e7931a-4845-49e4-8fd5-4fd8f54ce16e">
 
 ***
+
 
 **iPhone Users:**
 For iPhones it is also necessary to turn on the ring mode.
