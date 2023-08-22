@@ -61,7 +61,7 @@ To export a text file it is necessary to select it in the following way:
  
 File/Export Format>/Text Resampled Frames
 
-<img width="600" alt="sadiss_spear_export_set" src="https://user-images.githubusercontent.com/110396179/228585819-8688072d-58ba-4b64-854b-858d0950f90f.png">
+<img width="300" alt="sadiss_spear_export_set" src="https://user-images.githubusercontent.com/110396179/228585819-8688072d-58ba-4b64-854b-858d0950f90f.png">
 
 
 The file is then ready to be exported. By clicking on "Export" the file will be directly saved on your desktop. 
