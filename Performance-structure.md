@@ -22,7 +22,7 @@ Instead of scanning the QR-codes for the play 'Romeo & Juliet' you scan the code
 Given that SADISS can to this trick not only for two speaking roles, but for many more, to which it can also deliver audio cues via partial synthesis, it becomes clear that it opens up quite some space for theatrical and musical experimentation. Also, keep in mind, that Juliet might have chosen 'Greek' as her language, while Romeo chose 'Spanish'.
 
 ## Performances
-A SADISS Performance is a collection of SADISS track. From within a performance these tracks can be started, looped and stopped by the user.
+A SADISS Performance is a collection of SADISS tracks. From within a performance these tracks can be started, looped and stopped by the user.
 
 Roughly speaking the server runs a performance in the following way:
 
