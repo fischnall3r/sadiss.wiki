@@ -27,6 +27,8 @@ SADISS in Apple App Store
 
 After having started SADISS app on your phones, use it to scan the SADISS - Performance QR Code.
 
+***
+
 **STEP 2 - USE THE SADISS APP TO JOIN TONIGHT'S PERFORMANCE**
 
 1. Start the app SADISS on your smartphone 
