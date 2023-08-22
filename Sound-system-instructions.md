@@ -33,7 +33,7 @@ You can also produce Midi compositions and diffuse them via SADISS clients. At t
 → see [The workflow for Midi](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-midi) at the bottom of this page.
 
 
-## The workflow for Audio
+## The workflow starting from an audio file:
 
 To distribute partials to smartphones it is necessary to create a text file containing the partials of the musical track we developed for a performance. 
 
@@ -75,11 +75,44 @@ The resulting .txt file, when opened in a TextEditor should look similar to this
 
 <img width="600" alt="Recorders_example_15s_reduced_txt-screenshot" src="https://github.com/wildyeast/sadiss/assets/110396146/fd6f726d-d1ab-491c-b224-99d5c6340059">
 
-Check the partials-count and make sure it isn't some 6-digit number. Try to use them as efficiently as possible and reduce their nuber whenever possible.
-
 ### The format of the partial .txt file
 
-As you can see, the .txt file contains
+As you can see, file's first four lines contains information about its own format (_par-text-frame-format_), its data's format (_point-type index frequency amplitude_) as well as the amount of data it contains.
+
+> par-text-frame-format
+
+> point-type index frequency amplitude
+
+> partials-count 805
+
+> frame-count 1530
+
+> frame-data
+
+> 0.000000 1 0 1567.367432 0.000391
+
+> 0.010000 1 0 1566.510986 0.001300
+
+> ...
+
+> 0.060000 11 7 1183.429321 0.000136 9 1523.599976 0.000295 0 1564.631226 0.037555 6 1619.834961 0.000094 8 3132.582764 0.001810 4 4691.210938 0.000976 10 5126.549805 0.000084 3 6256.780762 0.000936 2 7836.891113 0.000326 5 9382.001953 0.000554 1 10947.683594 0.000976
+
+> ...
+
+_Partials-count_ tells you the overall numer of partials 805 that will need to be synthesis in the entire file. The _frame-count_ of _1530_ tells you that this will be over 1530 10ms-frames.
+
+Each of the lines below the line _frame-data_ contain the data of one frame.
+
+Frames consist of a _timestamp_ (starting at 0.000000), the _number of active partials_ in this frame and triplets of _frame-ID, frequency & amplitude_.
+
+This specific files first frame contains information about 1 single partial (ID: _0_) with an initial frequency of _1567.367432_ hz and an intital amplitude of _0.000391_.
+
+The frame with timestamp _0.060000_ already contains 11 partials.
+
+**ATTENTION:**
+Make sure your _partial-count_ isn't some 6-digit number. Try to use partials as efficiently as possible and reduce their number whenever possible.
+
+
 
 ## The workflow for Midi
 
