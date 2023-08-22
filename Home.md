@@ -12,4 +12,6 @@ It aims at making possible portable seas of sound and as well as ad-hoc ensemble
 * massively multi-channel sound systems for re-synthesizing compositions right in the middle of the gathering of listeners using their smartphones’ loudspeakers
 * facilitating ad hoc theatre performances and choirs of human singers, guided individually via headphones.
 
-The sound system facilitates the creation of portable, crowd-sized seas of sound opening wholly new fields for composers and artists to explore. In this Wiki we collect information about the system, its potential uses and some links to related projects and context. The best place to start learning about SADISS might be: [Overview ‐ What is SADISS?](https://github.com/wildyeast/sadiss/wiki/Overview-%E2%80%90-What-is-SADISS%3F).
+The sound system facilitates the creation of portable, crowd-sized seas of sound opening wholly new fields for composers and artists to explore. In this Wiki we collect information about the system, its potential uses and some links to related projects and context. 
+
+The best place to start learning about SADISS might be: [Overview ‐ What is SADISS?](https://github.com/wildyeast/sadiss/wiki/Overview-%E2%80%90-What-is-SADISS%3F).
