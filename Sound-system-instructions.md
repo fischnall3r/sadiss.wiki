@@ -42,15 +42,15 @@ You can download Spear [here](https://www.klingbeil.com/spear/downloads/).
 
 Once the software is launched, it is necessary to click on open to analyze the file that interests us.
 
-<img width="600" src="https://user-images.githubusercontent.com/32699708/222522965-09624cc1-5367-4d62-82df-c241eb549068.png>
+<img width="600" src="https://user-images.githubusercontent.com/32699708/222522965-09624cc1-5367-4d62-82df-c241eb549068.png">
 
 Very complex audio files have many partials and to be able to reduce them you can follow the instructions below:
 
-<img width="600" src="https://user-images.githubusercontent.com/32699708/222523028-0c520ca6-54ba-4256-b955-24a799de2eb4.png>
+<img width="600" src="https://user-images.githubusercontent.com/32699708/222523028-0c520ca6-54ba-4256-b955-24a799de2eb4.png">
 
 Partials can be selected below the amplitude threshold or duration. 
 
-<img width="600" src="https://user-images.githubusercontent.com/32699708/222523114-b4738395-054a-4edb-996e-33d453a70472.png>
+<img width="600" src="https://user-images.githubusercontent.com/32699708/222523114-b4738395-054a-4edb-996e-33d453a70472.png">
 
 The selected partials can be deleted with "Clear".
 
