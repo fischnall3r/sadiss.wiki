@@ -22,13 +22,10 @@ In case the performance does not require 'Expert mode' for tighter timing nor a 
 ### Multi-Language
 
 It is possible to set up track/performances containing information for multiple languages.
+These language options must be included in the QR-Codes (triggering, if necessary the 'select language' dialogue in the client app) and in the individual tracks contained in the performance.
 
-Please refer to XXXXXXXX to learn how this is done.
+In case you run into problems trying to make Samsung Android phones to properly synthesize speech in a language different from English (e.g. the TTS voice speaks Spanish with a ridiculous English accent), you will need to set the language synthesis engine to Google's Speech engine. For details on how to do this, see [here](https://github.com/wildyeast/sadiss/wiki/Known-Issues#multi-language-text-to-speech-synthesis).
 
-The language options must be included in the tracks as well as the QR-codes.
-
-In case you run into problems trying to make Samsung Android phones synthesize speech in a language different from English (e.g. the TTS voice speaks Spanish with a ridiculous English accent), you will need to set the language synthesis engine to Google's engine.
-**To do this**
 
 ### Expert mode
 
