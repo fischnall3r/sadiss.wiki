@@ -54,9 +54,6 @@ To ensure no other sounds disturb the performance, you can mute system sounds. S
 
 <img width="400" alt="mute Android system sounds" src="https://github.com/wildyeast/sadiss/assets/110396146/e4569f9f-954e-4500-9432-13c868f3b4cf">
 
-## Example 
-**XXXX **of the information that should be displayed to the audience to ensure a somewhat smooth onboarding process for a SADISS based performance.
-
 
 
 
