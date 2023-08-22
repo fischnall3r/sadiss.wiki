@@ -20,7 +20,7 @@ General Management > Text-to-speech output -> select 'Speech Services by Google'
 
 
 ## Max no. of partials
-Right now the number of partials to be synthesised by an individual client is limited to 16. This we do in a attempt not to overload the elderly phones registered. While testing a track with very small numbers of phones registered (1 or 2 ..) this might audibly limit the spectrum synthesised.
+Right now the number of partials to be synthesised by an individual client at any given time is limited to 16. This we do in a attempt not to overload the elderly phones registered. While testing a track with very small numbers of phones registered (1 or 2 ..) this might audibly limit the spectrum synthesised.
 
 It is always a good idea though to reduce the number of partials as much as possible.
 
