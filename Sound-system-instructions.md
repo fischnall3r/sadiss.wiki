@@ -1,4 +1,4 @@
-SADISS distributes instruction data regarding audio synthesis to its registered client running on smartphonesphones to make them work together as a multi-channel sound system. 
+SADISS distributes instruction data regarding audio synthesis to its registered client running on smartphones to make them work together as a multi-channel sound system. 
 
 This page describes the process of creating audio instruction data.
 
