@@ -82,4 +82,4 @@ SADISS QR-Codes contain information on:
 More on the generation of [QR-Codes](https://github.com/wildyeast/sadiss/wiki/Creating-QR-Codes) within SADISS.
 
 ## sync-server
-Many thanks to the people of [Motion Corporation](https://www.motioncorporation.com/main) for letting use use their brilliant timing.
+Many thanks to the people of [Motion Corporation](https://www.motioncorporation.com/main) for letting us use their brilliant timing.
