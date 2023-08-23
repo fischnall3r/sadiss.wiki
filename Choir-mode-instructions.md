@@ -2,15 +2,15 @@ CHOIR mode establishes stable relationships between partial & TTS voice and indi
 
 <img width="400" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
 
-For **audio** this means that in choir mode SADISS distributes one single partial to each individual registered client.
+For **audio** this means that in choir mode SADISS distributes the data of only one single partial-ID to individual registered client.
 
-For **Text-To-Speech synthesis** this means that individual .SRT text tracks a distributed to the different voices of the choir.
+For **Text-To-Speech synthesis** this means that individual .SRT text tracks are distributed to the different voices of the choir.
 
 # Audio in CHOIR mode
 For this to work, the following things need to be in place:
-The SADISS track to be played back in choir mode need to be structured in a very specific way. (It is not enough simply to export an .sdif file from [Spear](https://www.klingbeil.com/) in ‘Text - Resampled Frames’ format.) See details below.
-The individual clients need to register with a specific partial_id to the performance (to make this easier, you can create different QR Codes for each of the files voice via the Sadiss "Performers Interface" web-application.
-In the create track panel, the checkbox ‘Choir’ needs to be checked.
+The SADISS track to be played back in CHOIR mode need to be structured in a very specific way. (It is not enough simply to export an .sdif file from [Spear](https://www.klingbeil.com/) in ‘Text - Resampled Frames’ format.) See details below.
+
+The individual clients need to register with one specific voice-ID to the performance. This voice-ID is encoded in the QR-Codes of CHOIR performances. Please refer to [[Creating QR Codes]] on how this is done. CHOIR tracks need to be defined as such in the performance interface's create/edit track panel by ticking the checkbox ‘Choir’. 
 
 ## The format of a Sadiss track file for ‘choir mode’:
 A quick example you can find below.
@@ -20,14 +20,22 @@ In it 4 voices are playing back one partial each (partials 1 - 4).
 
 
 ## The workflow for the creation of a partial file suitable for CHOIR mode:
-Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with Apple LOGIC. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
-Track can only contain Midi note events (i.e. NoteOns & NoteOffs). The maximum number of Note Events per Track is approx. 6000.
-Make sure each track is strictly monophonic (no overlaps of notes)!
-Make sure your first track really is track no. 1 (top-track in your DAW)
-Export all Midi Tracks from your session to one single Midi file [format 1]. Please refer to the documentation of your DAW on details how this is done.
-Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  Save the midi file after dropping in the max patch with the extension .txt.
+Create a Midi session in any DAW capable of exporting MIDI Format 1 (we successfully tested this in Apple LOGIC and in Reaper; in e.g. Ableton Live is not possible). 
+
+1. Ensure to create one individual track for each voice of the SADISS choir planned.
+2. Each single track can contain exclusively Midi note events (i.e. NoteOns & NoteOffs). 
+3. Make sure each track is strictly monophonic (no overlaps of notes)
+4. The maximum number of Note Events per Track is approx. 6000.
+5. Make sure your first track really is track no. 1 (top-track in your DAW)
+6. Export all Midi Tracks from your session to one single Midi file [format 1]. Please refer to the documentation of your DAW on details how this is done.
+7. Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  
+8. Save the resulting file containing partial information file with the extension .txt.
+
 The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to:
+**ADD DOWNLOAD LINK**
+
 You can set an ADSR envelope which will be applied as volume envelope to all note events.
+
 Since this format is identical to what Spear (https://www.klingbeil.com/spear/) uses when exporting .sdif information as “Text - Partials” you can use Spear to check if all went OK.
 
 ![image](https://user-images.githubusercontent.com/32699708/222523280-1fd404e1-896a-4200-902f-607c26969f42.png)
