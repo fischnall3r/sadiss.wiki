@@ -27,8 +27,3 @@ Learn how to create your own tracks & performances
 Learn how to set up your own server
 * [[ Setting Up a SADISS server ]]
 
-### Research notes
-A list of similar projects gathered during the research phase.
-* [[ Auditive scores ]]
-* [[ Mobile phones as musical instruments ]]
-* [[ Participatory practice and audience engagement ]]
