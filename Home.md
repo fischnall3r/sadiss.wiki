@@ -15,3 +15,7 @@ It aims at making possible portable seas of sound and as well as ad-hoc ensemble
 The sound system facilitates the creation of portable, crowd-sized seas of sound opening wholly new fields for composers and artists to explore. In this Wiki we collect information about the system, its potential uses and some links to related projects and context. 
 
 The best place to start learning about SADISS might be: [Overview ‐ What is SADISS?](https://github.com/wildyeast/sadiss/wiki/Overview-%E2%80%90-What-is-SADISS%3F).
+
+The development of SADISS has been funded through the following programs:
+'Digitale Transformation' 2022, Bundesministerium für Kunst, Kultur, öffentlicher Dienst und Sport (Federal Ministry, Republic of Austria - Arts, Culture, Civil Service & Sport)
+‘CALL 2021 – Kunst und Kultur im digitalen Raum‘ by Land Öberösterreich, Bundesministerium für Kunst, Kultur, öffentlicher Dienst und Sport
