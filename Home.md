@@ -16,6 +16,10 @@ The sound system facilitates the creation of portable, crowd-sized seas of sound
 
 The best place to start learning about SADISS might be: [Overview ‐ What is SADISS?](https://github.com/wildyeast/sadiss/wiki/Overview-%E2%80%90-What-is-SADISS%3F).
 
+
+
+***
+
 The development of SADISS has been funded through the following programs:
 * 'Digitale Transformation' 2022, Bundesministerium für Kunst, Kultur, öffentlicher Dienst und Sport (Federal Ministry, Republic of Austria - Arts, Culture, Civil Service & Sport)
 * ‘CALL 2021 – Kunst und Kultur im digitalen Raum‘ by Land Öberösterreich, Bundesministerium für Kunst, Kultur, öffentlicher Dienst und Sport
