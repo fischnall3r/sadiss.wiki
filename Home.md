@@ -24,6 +24,7 @@ The best place to start learning about SADISS might be: [Overview ‐ What is SA
 <img width= "200" scr="https://github.com/wildyeast/sadiss/assets/110396146/d0e47b9b-c776-49f3-ba5c-452713e23a93">
 
 <img width= "200" scr="https://github.com/wildyeast/sadiss/assets/110396146/40f51fb9-40fb-4b20-8adf-bb0bc66ff927">
+![Logo_upperaustria_RGB-768x768](https://github.com/wildyeast/sadiss/assets/110396146/743e6e07-724c-46f6-9485-c7d1b4398ed6)
 
 The development of SADISS has been funded through the following programs:
 * 'Digitale Transformation' 2022, Bundesministerium für Kunst, Kultur, öffentlicher Dienst und Sport (Federal Ministry, Republic of Austria - Arts, Culture, Civil Service & Sport)
