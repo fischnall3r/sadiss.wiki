@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/32699708/222528565-4d27a906-ef96-4bb1-99f5-b665b1e1d086.png)
+<img width="200" alt="SADISS-Logo" src="https://user-images.githubusercontent.com/32699708/222528565-4d27a906-ef96-4bb1-99f5-b665b1e1d086.png">
 
 
 Welcome to the SADISS Wiki!
@@ -17,5 +17,5 @@ The sound system facilitates the creation of portable, crowd-sized seas of sound
 The best place to start learning about SADISS might be: [Overview ‐ What is SADISS?](https://github.com/wildyeast/sadiss/wiki/Overview-%E2%80%90-What-is-SADISS%3F).
 
 The development of SADISS has been funded through the following programs:
-'Digitale Transformation' 2022, Bundesministerium für Kunst, Kultur, öffentlicher Dienst und Sport (Federal Ministry, Republic of Austria - Arts, Culture, Civil Service & Sport)
-‘CALL 2021 – Kunst und Kultur im digitalen Raum‘ by Land Öberösterreich, Bundesministerium für Kunst, Kultur, öffentlicher Dienst und Sport
+* 'Digitale Transformation' 2022, Bundesministerium für Kunst, Kultur, öffentlicher Dienst und Sport (Federal Ministry, Republic of Austria - Arts, Culture, Civil Service & Sport)
+* ‘CALL 2021 – Kunst und Kultur im digitalen Raum‘ by Land Öberösterreich, Bundesministerium für Kunst, Kultur, öffentlicher Dienst und Sport
