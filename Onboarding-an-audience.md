@@ -2,7 +2,7 @@
 
 We found it to be of greatest importance to provide clearly structured information as well as ample time to onboard audience memebers wanting to participate in SADISS.
 
-Printing out and displaying the information at the venue might not be enough, actively talking to people has proven helpful in motivating them to join the communal effort and assisting them to da so.
+Printing out and displaying the information at the venue might not be enough, actively talking to people has proven helpful in motivating them to join the communal effort and assisting them to do so.
 
 The following text, printed out and displayed all over the venue, proved to be quite helpful.
 
