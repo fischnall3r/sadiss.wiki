@@ -1,4 +1,4 @@
-While we are developing the SADISS system and it would be great to get more people involved, we do not have the capacities to provide SADISS accounts for everybody interested in learning more about it. 
+It would be great to get more people involved, we do not have the capacities to provide SADISS accounts for everybody interested in learning more about it. 
 
 While we strongly encourage you to set up your own SADISS environment, please note that only individuals with a certain level of technical proficiency should attempt to install it. Installing these software components requires knowledge of system administration, server setup, and software dependencies. Familiarity with command-line interfaces, package managers, and configuring environmental variables is essential. It's important to have a solid foundation in these technical areas to ensure a successful installation and setup of these tools for your project.
 
