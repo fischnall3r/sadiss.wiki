@@ -34,5 +34,5 @@ For more detailed documentation, please refer to the [Ionic documentation](https
 
 # Can you set it up for me?
 
-We're happy to assist you in any way possible, whether it's guiding you through the setup process or taking care of the installation for you.  Please do keep in mind that our dedicated support services are available, and they do come with associated costs. Don't hesitate to reach out to us at `hello🐡lukasbindeus•com`, and we'll be glad to discuss the details with you.
+We're happy to assist you in any way possible, whether it's guiding you through the setup process or taking care of the installation for you.  Please do keep in mind that our dedicated support services do come with associated costs. Don't hesitate to reach out to us at `hello🐡lukasbindeus•com`, and we'll be glad to discuss the details with you.
 
