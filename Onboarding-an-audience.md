@@ -11,7 +11,7 @@ The following text, printed out and displayed all over the venue, proved to be q
 
 **STEP 1 - DOWNLOAD THE 'SADISS' APP**
 
-To participate in the communal diffusion of tonight’s two final piece, we would invite you to download and install our newly developed app SADISS (Socially Aggregated, Digitally Integrated Sound System) from Google Play or Apple App Store. 
+To participate in tonight's performance, we would invite you to download and install our newly developed app SADISS (Socially Aggregated, Digitally Integrated Sound System) from Google Play or Apple App Store. 
 The QR Codes leading you directly to the downloads you find below. The app is small (3,2 Mb) and does not grab any data from your device. So please join in!
 
       
