@@ -73,7 +73,6 @@ Select a filename and save.
 IMPORTANT: Before running the script the timeline cursor should be set to the start position, otherwise the offset of events that not starting at zero could be confused. And make sure that no item except the track is selected,
 
 
-
 ## Organizing TTS events with DaVinici Resolve Pro
 Another option of organizing TTS Events in a timeline is to work with software for video and movie production. In this domain using the SRT protocol and also subtiteling in general is mostly implemented in all different kinds of software like DaVinci Resolve, Premiere Pro or specific subtiteling tools like Aegisub.
 DaVinici Resolve is a software product by Black Magic Design and offers a typical workflow for timeline based video and movie production. Therefore it is capable of creating Subtitle tracks out of the box.
@@ -102,5 +101,6 @@ Export SRT (Subtitles):
 File/Export/Subtitle
 
 ## Know issues re. Multi-Language Text-To-Speech synthesis:
-In case you run into problems trying to make Samsung Android phones synthesize speech in a language different from English (e.g. the TTS voice speaks Spanish with a ridiculous English accent), you will need to set the language synthesis engine to Google's engine.
-**To do this**
+We found that Samsung Android phones sometimes synthesize non-English speech with a heavy English accent. 
+To remedy this you will have to change the language synthesis engine to Google's engine.
+See ['Known Issues'](https://github.com/wildyeast/sadiss/wiki/Known-Issues#multi-language-text-to-speech-synthesis) to learn how to do this.
