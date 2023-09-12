@@ -44,8 +44,6 @@ All major video editing softwares offer tools for editing .SRT files.
 The following section will briefly show, how this can be done in Black Magic Design's DaVinci Resolve. Its free version you can download [here](https://www.blackmagicdesign.com/products/davinciresolve).
 
 <img width="800" alt="davinci_resolve_pro_tts_srt" src="https://user-images.githubusercontent.com/110396179/228577098-ea3ea571-a3b8-4d27-805a-0ce853364248.png"> 
-
-[Download our SADISS DaVinci TTS Template Session>](https://wiki.sadiss.net/sadiss_davinci_tts_template.zip)
  
 ### Quick overview on working with subtitles in DaVinci Resolve: 
 #### Create:
@@ -60,6 +58,7 @@ The following section will briefly show, how this can be done in Black Magic Des
 #### Export SRT (Subtitles):
 1. File>Export>Subtitle
 
+To get started you may download our DaVinci Template Session for working with TTS and .SRTs in the context of SADISS [here](https://wiki.sadiss.net/sadiss_davinci_tts_template.zip).
 
 #### IMPORTANT!
 Before uploading to the SADISS server, please ensure that your .SRT-files **do not contain any formatting information**. 
