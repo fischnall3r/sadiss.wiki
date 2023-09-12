@@ -1,21 +1,20 @@
-Text-to-Speech integration is possible either in SOUND SYSTEM or CHOIR mode.
-
 Text to be synthesized by the SADISS clients needs to be uploaded to SADISS tracks in .SRT-format. 
+Text-to-Speech (TTS) integration is possible either in [SOUND SYSTEM](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions) or [CHOIR](https://github.com/wildyeast/sadiss/wiki/Choir-mode-instructions) mode.
 
-# Text-to-Speech integration using timeline based software via SRT protocol
+_Secure Reliable Transport_ (**SRT**) is an open source video transport protocol widely used for subtitling applications mainly in the video and movie production domain. It also allows for easy interchange between common software tools for subtitling. SADISS uses the .SRT format for its TTS integration to allow for a wide range of editing tools from video as well as audio contexts to be used for prepared TTS content. 
 
-Secure Reliable Transport (SRT) is an open source video transport protocol widely used for subtitling applications mainly in the video and movie production domain. It also allows for easy interchange between common software tools for subtitling. Using SRT for our TTS integration allows a wide range of options working with timeline based software such as Reaper and DaVinci Resolve.
+In the following we will briefly describe how **Reaper** and [**DaVinci Resolve**](https://github.com/wildyeast/sadiss/wiki/Text-to-Speech-Integration-Instructions/_edit#organizing-tts-events-using-davinci-resolve) can be used to create .SRT-files for use within SADISS.
  
 ## Organizing TTS events using REAPER
 Reaper is a DAW (Digital Audio Workstation) software that is capable of providing a timeline based audio production workflow, including multitrack recording in midi and audio format. Also it is possible to customize Reaper via the script language ReaScript for modifying and extending its functionality.
 
 Reaper offers a perfect integration when working with SADISS from a compositional perspective and is able to provide the organization of all relevant timeline based events. REAPER is also providing all required formats for exporting data for the SADISS workflow.
 
-Raymond Radet (X-Raym, https://www.extremraym.com/en/) has published a solution for using Reaper as a subtitle editor on the base of Text Items, ReaScript and the SRT protocol. The script is based on a script from Hector Corcin (HeDa, https://reaper.hector-corcin.com/).
+Raymond Radet ([X-Raym](https://www.extremraym.com/en/)) has published a solution for using Reaper as a subtitle editor on the base of Text Items, ReaScript and the SRT protocol. The script is based on a script from Hector Corcin ([HeDa](https://reaper.hector-corcin.com/)).
+
 [https://www.extremraym.com/en/reaper-v5-text-items/ ](https://www.extremraym.com/en/reaper-v5-text-items/)
-Please take also a look at their great work, there are plenty of sripts for extending Reaper in diverse directions.
-The idea is basically using text items as content containers, that can later be exported as SRT files with the correct timeline position. There is also an option to import SRT files for further editing. 
-This solution is fitting very well also for the purpose of organizing TTS Events when working with SADISS in REAPER.
+
+The idea behind it is to use text items as content containers, that can later be exported as SRT files with their correct timeline positions. There is also an option to import SRT files for further editing. This approach works well for organizing TTS events when working with SADISS in REAPER.
 
 <img width="800" alt="reaper_tts_srt" src="https://user-images.githubusercontent.com/110396179/228571487-c83366ef-a5d8-4315-b601-40ad10b1f3e3.png">
 
@@ -44,7 +43,7 @@ copy the appropriate file to REAPER's /Scripts directory
 
 IMPORTANT: Before running the script the timeline cursor should be set to the start position, otherwise the offset of events not starting at zero will be wrong. Also, make sure no other items but the one track to be exported are selected.
 
-## Organizing TTS events using DaVinici Resolve
+## Organizing TTS events using DaVinci Resolve
 All major video editing softwares offer tools for editing .SRT files. 
 The following section will briefly show, how this can be done in Black Magic Design's DaVinci Resolve. Its free version you can download [here](https://www.blackmagicdesign.com/products/davinciresolve).
 
