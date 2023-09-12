@@ -10,9 +10,7 @@ Reaper is a DAW (Digital Audio Workstation) software that is capable of providin
 
 Reaper offers a perfect integration when working with SADISS from a compositional perspective and is able to provide the organization of all relevant timeline based events. REAPER is also providing all required formats for exporting data for the SADISS workflow.
 
-Raymond Radet ([X-Raym](https://www.extremraym.com/en/)) has published a solution for using Reaper as a subtitle editor on the base of Text Items, ReaScript and the SRT protocol. The script is based on a script from Hector Corcin ([HeDa](https://reaper.hector-corcin.com/)).
-
-[https://www.extremraym.com/en/reaper-v5-text-items/ ](https://www.extremraym.com/en/reaper-v5-text-items/)
+Raymond Radet ([X-Raym](https://www.extremraym.com/en/)) has published a solution for using Reaper as a [subtitle editor](https://www.extremraym.com/en/reaper-v5-text-items/) on the base of Text Items, ReaScript and the SRT protocol. The script is based on a script from Hector Corcin ([HeDa](https://reaper.hector-corcin.com/)).
 
 The idea behind it is to use text items as content containers, that can later be exported as SRT files with their correct timeline positions. There is also an option to import SRT files for further editing. This approach works well for organizing TTS events when working with SADISS in REAPER.
 
