@@ -52,17 +52,26 @@ The following section will briefly show, how this can be done in Black Magic Des
 [Download our SADISS DaVinci TTS Template Session>](https://wiki.sadiss.net/sadiss_davinci_tts_template.zip)
  
 ### Quick overview on working with subtitles in DaVinci Resolve: 
-**Create:**
-In edit view, Right click on Tracks
-Ad Subtitle Track
-Place Subtitle Items
+#### Create:
+1. In edit view, Right click on Tracks
+2. Add Subtitle Track
+3. Place Subtitle Items
  
-**Import SRT (Subtitles):**
-Pull SRT file to Media Pool per drag and drop
-Then place file into timeline per drag and drop
+#### Import SRT-files:
+1. Drag & drop .SRT-file into Media Pool
+2. Drag file into timeline
  
-**Export SRT (Subtitles):**
-File/Export/Subtitle
+#### Export SRT (Subtitles):
+1. File>Export>Subtitle
+
+
+#### IMPORTANT!
+Before uploading to the SADISS server, please ensure that your .SRT-files **do not contain any formatting information**. 
+
+When opened in a text editor, your .SRT-files should look similar to this:
+
+<img width="400" alt="SRT_screenshot" src="https://github.com/wildyeast/sadiss/assets/110396146/84fc43a4-8710-410a-8f81-8a098a8a42db">
+
 
 ## Know issues re. Multi-Language Text-To-Speech synthesis:
 We found that Samsung Android phones sometimes synthesize non-English speech with a heavy English accent. 
