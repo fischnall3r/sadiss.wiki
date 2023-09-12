@@ -4,9 +4,7 @@ Text to be synthesized by the SADISS clients needs to be uploaded to SADISS trac
 
 # Text-to-Speech integration using timeline based software via SRT protocol
 
-Secure Reliable Transport (SRT) is an open source video transport protocol developed originally by Haivision. 
-SRT is widely used for subtitling applications mainly in the video and movie production domain and is an also an interface format that allows easy interchange between common software tools for subtitling.
-Using SRT as an interface to TTS integration allows a wide range of options working with timeline based software.
+Secure Reliable Transport (SRT) is an open source video transport protocol widely used for subtitling applications mainly in the video and movie production domain. It also allows for easy interchange between common software tools for subtitling. Using SRT for our TTS integration allows a wide range of options working with timeline based software such as Reaper and DaVinci Resolve.
  
 ## Organizing TTS events with REAPER
 Reaper is a DAW (Digital Audio Workstation) software that is capable of providing a timeline based audio production workflow, including multitrack recording in midi and audio format. Also it is possible to customize Reaper via the script language ReaScript for modifying and extending its functionality.
