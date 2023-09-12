@@ -17,7 +17,7 @@ Please take also a look at their great work, there are plenty of sripts for exte
 The idea is basically using text items as content containers, that can later be exported as SRT files with the correct timeline position. There is also an option to import SRT files for further editing. 
 This solution is fitting very well also for the purpose of organizing TTS Events when working with SADISS in REAPER.
 
-<img width="1179" alt="reaper_tts_srt" src="https://user-images.githubusercontent.com/110396179/228571487-c83366ef-a5d8-4315-b601-40ad10b1f3e3.png">
+<img width="800" alt="reaper_tts_srt" src="https://user-images.githubusercontent.com/110396179/228571487-c83366ef-a5d8-4315-b601-40ad10b1f3e3.png">
 
 
 ### SADISS REAPER TTS Script Pack
@@ -27,77 +27,56 @@ For the integration of TTS with the use of REAPER, we thankfully collected all r
 [Download SADISS REAPER TTS Script Pack >](https://github.com/wildyeast/sadiss/files/11102155/sadiss_reaper_tts_scriptpack_.zip)
 
  
-### Installing and usage how to:
+### Installing the necessary scripts for Reaper:
 
-**Install Reaper latest version**
-Resource: https://www.reaper.fm/download.php
+1. Install Reaper's [latest version](https://www.reaper.fm/download.php)
+ 
+2. Search for Reaper resources in Reaper: Options/'Show Reaper resource path for installing scripts and extensions'
+
+3. Install the appropriate SWS Extensions for your system -Resource: https://sws-extension.org/
 
  
-**Search for Reaper resources in Reaper:**
-Options/show Reaper resource path 
-for installing scripts and extensions
-
- 
-**Install the appropriate**
-
-SWS Extensions 
-for your system
-Resource: https://sws-extension.org/
-
- 
-**Install script**
-
-js_ReaScriptAPI 
-by Julian Sander
+4. Install script '[js_ReaScriptAPI](https://forum.cockos.com/showthread.php?t=212174)' by Julian Sander:
 copy the appropriate file for your system to REAPER's /UserPlugins directory
-Resource: https://forum.cockos.com/showthread.php?t=212174
-
  
-**Install script:**
-
-HeDa_X-Raym_Export selection as SRT subtitles with offset.lua 
+5. Install script: HeDa_X-Raym_Export selection as SRT subtitles with offset.lua 
 copy the appropriate file to REAPER's /Scripts directory
 
- 
-**To load a script within Reaper:**
-
-Open Actions/Show Action List
-Hit „New action“ then select the lua script you like to load selecting „Load script“ (in this case: HeDa_X-Raym_Export selection as SRT subtitles with offset.lua)
-Reaper will then set a reference to the location of the script file.
+6. To load the script within Reaper: Open _Actions/Show Action List_ . Select „New action“, then select the lua script _HeDa_X-Raym_Export selection as SRT subtitles with offset.lua_ . Reaper will then set a reference to the location of the script file.
 
  
-### Using the SRT export Script:
-In Reaper select a track of a specific language (like shown in the template) and export to SRT:
-Actions/show action list/Script: HeDa_X-Raym_Export selection as SRT subtitles.lua/ hit „run“
-Select a filename and save.
-IMPORTANT: Before running the script the timeline cursor should be set to the start position, otherwise the offset of events that not starting at zero could be confused. And make sure that no item except the track is selected,
+### Exporting SRT files using the script mentioned above:
 
+1. In Reaper select a track containing the text to be exported (like shown in the template) to SRT:
+2. Goto Actions > Show action list
+3. There select script _HeDa_X-Raym_Export selection as SRT subtitles.lua_
+4. In its dialogue, hit „run“
+5. Select a filename and save.
+
+IMPORTANT: Before running the script the timeline cursor should be set to the start position, otherwise the offset of events not starting at zero will be wrong. Also, make sure no other items but the one track to be exported are selected.
 
 ## Organizing TTS events with DaVinici Resolve Pro
 Another option of organizing TTS Events in a timeline is to work with software for video and movie production. In this domain using the SRT protocol and also subtiteling in general is mostly implemented in all different kinds of software like DaVinci Resolve, Premiere Pro or specific subtiteling tools like Aegisub.
-DaVinici Resolve is a software product by Black Magic Design and offers a typical workflow for timeline based video and movie production. Therefore it is capable of creating Subtitle tracks out of the box.
-https://www.blackmagicdesign.com/at/products/davinciresolve/
-
-<img width="1265" alt="davinci_resolve_pro_tts_srt" src="https://user-images.githubusercontent.com/110396179/228577098-ea3ea571-a3b8-4d27-805a-0ce853364248.png">
+[DaVinci Resolve](https://www.blackmagicdesign.com/at/products/davinciresolve/) is a software product by Black Magic Design and offers a typical workflow for timeline based video and movie production. Therefore it is capable of creating Subtitle tracks out of the box.
 
 
-[Download SADISS DaVinci TTS Template >](https://wiki.sadiss.net/sadiss_davinci_tts_template.zip)
+<img width="800" alt="davinci_resolve_pro_tts_srt" src="https://user-images.githubusercontent.com/110396179/228577098-ea3ea571-a3b8-4d27-805a-0ce853364248.png">
  
-Installation and usage how to:
-Download DaVinci Resolve Free Version
-https://www.blackmagicdesign.com/products/davinciresolve
+The free version of DaVinci Resolve you will [here](https://www.blackmagicdesign.com/products/davinciresolve). 
+
+[Download our SADISS DaVinci TTS Template Session>](https://wiki.sadiss.net/sadiss_davinci_tts_template.zip)
  
-Subtitles 
-Create:
+### Quick overview on working with subtitles in DaVinci Resolve: 
+**Create:**
 In edit view, Right click on Tracks
 Ad Subtitle Track
 Place Subtitle Items
  
-Import SRT (Subtitles):
+**Import SRT (Subtitles):**
 Pull SRT file to Media Pool per drag and drop
 Then place file into timeline per drag and drop
  
-Export SRT (Subtitles):
+**Export SRT (Subtitles):**
 File/Export/Subtitle
 
 ## Know issues re. Multi-Language Text-To-Speech synthesis:
