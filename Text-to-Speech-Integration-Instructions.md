@@ -19,7 +19,7 @@ The idea behind it is to use text items as content containers, that can later be
 ### SADISS REAPER TTS Script Pack
 For the integration of TTS with the use of REAPER, we thankfully collected all required scripts and extensions and bundled them into a SADISS REAPER TTS Script Pack, that is ready to use. Keep in mind to look for updated versions in the given resources. It also includeds a REAPER template.
 
-[Download SADISS REAPER TTS Script Pack and template>](https://github.com/wildyeast/sadiss/files/11102155/sadiss_reaper_tts_scriptpack_.zip)
+Download the necessary SADISS Reaper TTS Script Pack and a template Reaper session to start working from [here](https://github.com/wildyeast/sadiss/files/11102155/sadiss_reaper_tts_scriptpack_.zip).
 
  
 ### Installing the necessary scripts for Reaper:
@@ -33,7 +33,7 @@ copy the appropriate file to REAPER's /Scripts directory
 6. To load the script within Reaper: Open _Actions/Show Action List_ . Select „New action“, then select the lua script _HeDa_X-Raym_Export selection as SRT subtitles with offset.lua_ . Reaper will then set a reference to the location of the script file.
  
 ### Exporting SRT files using the script mentioned above:
-1. In Reaper select a track containing the text to be exported (like shown in the template) to SRT:
+1. In Reaper select a track containing the text to be exported (like shown in the template session linked to above) to SRT.
 2. Goto Actions > Show action list
 3. There select script _HeDa_X-Raym_Export selection as SRT subtitles.lua_
 4. In its dialogue, hit „run“
