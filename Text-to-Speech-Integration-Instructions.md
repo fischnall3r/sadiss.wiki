@@ -6,13 +6,11 @@ _Secure Reliable Transport_ (**SRT**) is an open source video transport protocol
 In the following we will briefly describe how **Reaper** and [**DaVinci Resolve**](https://github.com/wildyeast/sadiss/wiki/Text-to-Speech-Integration-Instructions/_edit#organizing-tts-events-using-davinci-resolve) can be used to create .SRT-files for use within SADISS.
  
 ## Organizing TTS events using REAPER
-Reaper is a DAW (Digital Audio Workstation) software that is capable of providing a timeline based audio production workflow, including multitrack recording in midi and audio format. Also it is possible to customize Reaper via the script language ReaScript for modifying and extending its functionality.
-
-Reaper offers a perfect integration when working with SADISS from a compositional perspective and is able to provide the organization of all relevant timeline based events. REAPER is also providing all required formats for exporting data for the SADISS workflow.
+[Reaper](https://www.reaper.fm/) is a Digital Audio Workstation software capable of providing a timeline based audio production workflow, including multitrack recording in midi and audio. It is possible to modify and extend Reaper's functionality using its scripting language ReaScript.
 
 Raymond Radet ([X-Raym](https://www.extremraym.com/en/)) has published a solution for using Reaper as a [subtitle editor](https://www.extremraym.com/en/reaper-v5-text-items/) on the base of Text Items, ReaScript and the SRT protocol. The script is based on a script from Hector Corcin ([HeDa](https://reaper.hector-corcin.com/)).
 
-The idea behind it is to use text items as content containers, that can later be exported as SRT files with their correct timeline positions. There is also an option to import SRT files for further editing. This approach works well for organizing TTS events when working with SADISS in REAPER.
+The idea behind it is to use text items as content containers, that can later be exported as SRT files with their correct timeline positions. There is also an option to import .SRT-files for further editing. This approach works well for organizing TTS events when working with SADISS in REAPER.
 
 <img width="800" alt="reaper_tts_srt" src="https://user-images.githubusercontent.com/110396179/228571487-c83366ef-a5d8-4315-b601-40ad10b1f3e3.png">
 
