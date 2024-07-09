@@ -14,7 +14,7 @@ There are two basic ways of working with SADISS, one we refer to the as **Sound 
 ## The Sound System:
 
 Example:
-For a concert/performance 100 people show up in the audience. Using the SADISS client app on their phones thes scan ONE single QR code displayed at the entrance to the venue  to register their phones with the SADISS server which uses the 100 smartphones as individual, synchronised synthesizers creating a massively multichannel, immersive sea of sound.
+For a concert/performance 100 people show up in the audience. Using the SADISS client app on their phones they scan ONE single QR code displayed at the entrance to the venue  to register their phones with the SADISS server which uses the 100 smartphones as individual, synchronised synthesizers creating a massively multichannel, immersive sea of sound.
 
 Using TextToSpeech synthesis, SADISS can also synthesize on (potentially multi-lingual) stream of speech.
 
