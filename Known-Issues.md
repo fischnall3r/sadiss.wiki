@@ -10,11 +10,11 @@ To cater for tighter timing needs, we introduced [[Expert mode | Expert mode]]. 
 There is a 2 second delay between hitting the #play' button on the server's performance interface to audio coming from the registered SADISS clients.
 
 ## File Size limitations
-SADISS has been tested with partial-files containing a maximum of 100.000 partials and a filesize of approx. 50Mb.
+SADISS has been tested with partial-files containing a maximum of 100.000 partials and a file size of approx. 50Mb.
 
 
 ## Multi-language Text-To-Speech Synthesis
-We found that some Samsung phones speak non-English languages with very heavy English accent. This we managed to circum-naviagte by changing the following Android system settings:
+We found that some Samsung phones speak non-English languages with very heavy English accent. This we managed to circum-navigate by changing the following Android system settings:
 
 General Management > Text-to-speech output -> select 'Speech Services by Google'
 
