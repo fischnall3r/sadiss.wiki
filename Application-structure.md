@@ -50,8 +50,8 @@ For most performances a simple scanning of the QR will take users into 'register
 SADISS distinguishes between **tracks** and **performances**, where performances contain tracks.
 
 ### Tracks
-Tracks contain the information necessary for audio and and Text-To-Speech synthesis.
-To create a new track you will have to upload a .txt file containing the partials to be synthesised by the clients as well as the .SRT-files for the Text-To-Speech synthesis.
+Tracks contain the information necessary for audio and Text-To-Speech synthesis.
+To create a new track, you will have to upload a .txt file containing the partials to be synthesised by the clients as well as the .SRT-files for the Text-To-Speech synthesis.
 It is possible for a track to contain only partial- or TTS-information.
 
 Audio synthesis can use the following waveforms: sine, square, saw, triangle
@@ -60,12 +60,12 @@ How to create and edit partial files for audio synthesis: [[Sound system instruc
 
 How to create SRT files: [Text To Speech Instructions](https://github.com/wildyeast/sadiss/wiki/Text-to-Speech-Integration-Instructions)
 
-In **choir mode**, you will have to upload partial- and SRT-files for each voice individually. For choir tracks containing more than one language, for each voice a seperate SRT file for each language will be required.
+In **choir mode**, you will have to upload partial- and SRT-files for each voice individually. For choir tracks containing more than one language, for each voice a separate SRT file for each language will be required.
 
 SADISS **tracks** are arranged in **performances**. 
 
 ### Performances
-A SADISS performance is a collection of tracks, which can be can be started, stopped or looped from within it. The SADISS clients are linked to a specific performance via the QR-code(s) scanned at the venue.
+A SADISS performance is a collection of tracks, which can be started, stopped or looped from within it. The SADISS clients are linked to a specific performance via the QR-code(s) scanned at the venue.
 
 ### QR-Codes
 SADISS uses information encoded in QR-Codes to link a client's app to a specific performance.
@@ -74,7 +74,7 @@ The **QR codes** to be scanned using the SADISS client apps are to be generated 
 SADISS QR-Codes contain information on:
 * Name of the performance
 * Choir YES/NO
-* TTS languages availabe (to be selected by user)
+* TTS languages available (to be selected by user)
 * TTS default language
 * If Choir: number & indiv. names of voices
 * Expert mode YES/NO
