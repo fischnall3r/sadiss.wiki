@@ -1,6 +1,6 @@
 # Structuring the onboarding process
 
-We found it to be of greatest importance to provide clearly structured information as well as ample time to onboard audience memebers wanting to participate in SADISS.
+We found it to be of greatest importance to provide clearly structured information as well as ample time to onboard audience members wanting to participate in SADISS.
 
 Printing out and displaying the information at the venue might not be enough, actively talking to people has proven helpful in motivating them to join the communal effort and assisting them to do so.
 
@@ -51,6 +51,6 @@ For iPhones it is also necessary to turn on the ring mode.
 To quit the app on iPhones with a homebutton: double-click the homebutton to see all active apps, then close SADISS by swiping it up. On iPhones without homebuttons, display all apps by slowly swiping up from the very bottom of your screen. This will display all running apps; swipe up 'SADISS' to close the app.
 
 **Android Users:**
-To ensure no other sounds disturb the performance, you can mute system sounds. Sadiss sounds will still get through.
+To ensure no other sounds disturb the performance, you can mute system sounds. SADISS sounds will still get through.
 
 <img width="400" alt="mute Android system sounds" src="https://github.com/wildyeast/sadiss/assets/110396146/e4569f9f-954e-4500-9432-13c868f3b4cf">
