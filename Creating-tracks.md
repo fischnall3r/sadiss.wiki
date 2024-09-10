@@ -1,6 +1,6 @@
 To create a SADISS track you will have to be logged on to your SADISS server.
 
-In the Dashbord, select 'Tracks'
+In the Dashboard, select 'Tracks'
 
 <img width="600" alt="performance_interface_home" src="https://github.com/wildyeast/sadiss/assets/110396146/24084ee0-f0e1-4a8f-a887-4bf45a7235ec">
 
@@ -14,7 +14,7 @@ To create a SOUND SYSTEM track simply give the track a name, upload a partials f
 For multi-lingual tracks that allow participants to choose from a set of languages, you will have to define the languages available by typing in the appropriate language codes and upload the required number of .SRT files, one for each language.
 
 ## CHOIR tracks:
-If you tick the CHOIR option the dialogue will add additional fields (one for each voice) to upload SRT files to. For a CHOIR track with 2 voices it would like like this:
+If you tick the CHOIR option the dialogue will add additional fields (one for each voice) to upload SRT files to. For a CHOIR track with 2 voices it would like this:
 
 <img width="600" alt="AddTrackChoir" src="https://github.com/wildyeast/sadiss/assets/110396146/d4e36cea-4a0a-4dc3-9736-3f64a9f1a2e0">
 
