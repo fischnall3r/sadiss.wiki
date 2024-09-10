@@ -1,4 +1,4 @@
-In SADISS performance interface go to the the specific performance you want to creat QR-Codes for.
+In SADISS performance interface go to the specific performance you want to create QR-Codes for.
 There, click on the icon on the right.
 
 <img width="600" alt="performances" src="https://github.com/wildyeast/sadiss/assets/110396146/180c1e80-60d2-4fd0-8cc1-89041cf0cd58">
