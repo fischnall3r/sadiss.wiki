@@ -1,4 +1,4 @@
-For connecting the clients to a performance it is necessary to equip each client with the Sadiss Client App, available for IOS and Android provided through the App Store for free.
+For connecting the clients to a performance it is necessary to equip each client with the SADISS Client App, available for IOS and Android provided through the App Store for free.
 
 ## Downloading and installing the app
 [<img src="https://user-images.githubusercontent.com/32699708/222488341-8fadcd96-553d-4a79-9f54-1e45078925ec.png" width="143" height="45">](https://apps.apple.com/at/app/sadiss-client/id1670003024?l=en)
@@ -50,7 +50,7 @@ For iPhones it is also necessary to turn on the ring mode.
 To quit the app on iPhones with a homebutton: double-click the homebutton to see all active apps, then close SADISS by swiping it up. On iPhones without homebuttons, display all apps by slowly swiping up from the very bottom of your screen. This will display all running apps; swipe up 'SADISS' to close the app.
 
 ### Android
-To ensure no other sounds disturb the performance, you can mute system sounds. Sadiss sounds will still get through.
+To ensure no other sounds disturb the performance, you can mute system sounds. SADISS sounds will still get through.
 
 <img width="400" alt="mute Android system sounds" src="https://github.com/wildyeast/sadiss/assets/110396146/e4569f9f-954e-4500-9432-13c868f3b4cf">
 
