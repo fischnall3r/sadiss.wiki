@@ -73,7 +73,7 @@ https://www.youtube.com/watch?v=tNFEB-vljS8
 
 **Martin Iddon:** Hamadryads(2010), for 5 voices and glass harmonica. 
 
-At the beginning of the performance, each singer turns on an iPod. The composer writes in the score : "The singers are each equipped with an earphone that plays a pre-recorded sequence of sine tones. 
+At the beginning of the performance, each singer turns on an iPod. The composer writes in the score: "The singers are each equipped with an earphone that plays a pre-recorded sequence of sine tones. 
 
  
 
