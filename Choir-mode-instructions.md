@@ -43,7 +43,7 @@ Since this format is identical to what Spear (https://www.klingbeil.com/spear/) 
 
 Fig. 1: Interface of the Midi2Sadiss.app
 Text-To-Speech Synthesis in choir mode:
-Choir mode supports the intergration of Text-To-Speech Synthesis. 
+Choir mode supports the integration of Text-To-Speech Synthesis. 
 To cater for the different voices available, the .json files need to contain specific information on which voice of the choir is to speak.
 Information on how to use TTS in sound system and choir mode you can find [here](https://wiki.sadiss.net/text-to-speech).
 
