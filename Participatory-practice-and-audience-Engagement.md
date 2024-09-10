@@ -10,7 +10,8 @@ A participatory culture might be defined as one where there are relatively low b
 
 Participatory practices in the performing arts goes back thousands of years to early tribal rituals and dances. The passive recipient is free to morph into an active contributor, at least if the person is lucky enough to live in a country without political or economic restrictions on access to the World Wide Web. Game researcher Jane McGonigal even speaks of an engagement economy in which it is becoming less relevant to compete just for an audience’s attention, but more and more important to harness their participation bandwidth and their individual contributions to a larger whole. She argues that, for users, the emotional payoffs of active participation are rooted in the natural human desire to join communities and contribute to something meaningful, something much larger than ourselves: the rescue of a whole virtual civilization in a video game, for example, or a piece of art.
 
-The rise of digital engagement
+The rise of digital engagement.
+
 As noted over a decade ago by Hannah Rudman, interactive online communication is becoming an increasingly common feature of cultural consumption. The use of digital technology to engage audiences is a tangible manifestation of the wider cultural economy, which is characterized in part by a growing culture of participation. 
 
 Zeynep Tufekci underlines how digital media affect the contours of the public sphere and shape new communities. Thanks to digital technologies, ordinary people have new means of broadcasting and co-creating. Co-creation is undoubtedly in vogue, and this trend has been attributed to enduring communitarian values, which have engendered a more social approach to production and consumption. Co-creation is a natural heir of cultural democracy, although it is often deployed as an attempt (cynical or genuine) to democratize existing culture.
