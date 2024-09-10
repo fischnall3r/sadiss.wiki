@@ -1,4 +1,4 @@
-If you want to perform with Sadiss you have to set up a performance (in soundsystem mod or choir mode) with your uploaded tracks on the Sadiss Server. Here´s how to proceed:
+If you want to perform with SADISS you have to set up a performance (in sound system mod or choir mode) with your uploaded tracks on the SADISS Server. Here´s how to proceed:
 
 ## Creating a performance
 
@@ -8,7 +8,7 @@ In the 'Performance' pane of the SADISS performance interface click 'Add Perform
 
 Name it and (if wanted) tick the 'public' box to make it visible to and editable for all user on you SADISS server.
 
-To add tracks to the performance, navigate the the 'Tracks' pane of the performance interface, go to the track you want to add and add it by clicking on the '+' on the right side.
+To add tracks to the performance, navigate the 'Tracks' pane of the performance interface, go to the track you want to add and add it by clicking on the '+' on the right side.
 
 <img width="600" alt="tracks_pane" src="https://github.com/wildyeast/sadiss/assets/110396146/ec8d00b2-aa86-4a04-8a81-e8a4fcf31110">
 
