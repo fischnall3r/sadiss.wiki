@@ -28,7 +28,7 @@ Roughly speaking the server runs a performance in the following way:
 
 Every 1 second it distributes data on the partials to be distributed to all currently registered clients. The maximum number of partials synthesized by one client at a time is 16. The data for each partial consists of frequency/amplitude values for every 10ms.
 
-TTS-data (basically short sequences of text) is distributed in similar manner. Once a text sequence is received by a client app it immediately start synthesising it. This means that the time resolution for TTS sequences to start currently is 1 second.
+TTS-data (basically short sequences of text) is distributed in similar manner. Once a text sequence is received by a client app it immediately starts synthesising it. This means that the time resolution for TTS sequences to start currently is 1 second.
 
 ### QR-Codes
 QR-Codes establish the link between client and performance, or to be more precise; between client app and its role within a specific SADISS performance. More on [creating QR Codes](https://github.com/wildyeast/sadiss/wiki/Creating-QR-Codes).
