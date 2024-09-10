@@ -15,7 +15,7 @@ The idea behind it is to use text items as content containers, that can later be
 <img width="800" alt="reaper_tts_srt" src="https://user-images.githubusercontent.com/110396179/228571487-c83366ef-a5d8-4315-b601-40ad10b1f3e3.png">
 
 ### SADISS REAPER TTS Script Pack
-For the integration of TTS with the use of REAPER, we thankfully collected all required scripts and extensions and bundled them into a SADISS REAPER TTS Script Pack, that is ready to use. Keep in mind to look for updated versions in the given resources. It also includeds a REAPER template.
+For the integration of TTS with the use of REAPER, we thankfully collected all required scripts and extensions and bundled them into a SADISS REAPER TTS Script Pack, that is ready to use. Keep in mind to look for updated versions in the given resources. It also includes a REAPER template.
 
 Download the necessary SADISS Reaper TTS Script Pack and a template Reaper session to start working from [here](https://github.com/wildyeast/sadiss/files/11102155/sadiss_reaper_tts_scriptpack_.zip).
 
@@ -71,5 +71,5 @@ When opened in a text editor, your .SRT-files should look similar to this:
 
 ## Know issues re. Multi-Language Text-To-Speech synthesis:
 We found that Samsung Android phones sometimes synthesize non-English speech with a heavy English accent. 
-To remedy this you will have to change the language synthesis engine to Google's engine.
+To remedy this, you will have to change the language synthesis engine to Google's engine.
 See ['Known Issues'](https://github.com/wildyeast/sadiss/wiki/Known-Issues#multi-language-text-to-speech-synthesis) to learn how to do this.
