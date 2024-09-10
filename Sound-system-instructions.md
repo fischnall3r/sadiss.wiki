@@ -11,7 +11,7 @@ There are two different ways to create instruction data for audio synthesis by t
 
 ## Why partials?
 
-If you analyse complex sounds, you ll find them to be composed of many simple periodic waves, like sine waves. Each wave with a certain amplitude and frequency and duration. Like it is done in the Fourier Analysis.  A partial is one of the sine waves of which a complex tone is composed of. 
+If you analyse complex sounds, you will find them to be composed of many simple periodic waves, like sine waves. Each wave with a certain amplitude and frequency and duration. Like it is done in the Fourier Analysis.  A partial is one of the sine waves of which a complex tone is composed of. 
 
 The SADISS server distributes these partials distributed to all clients currently register with it. And as different partials are resythsized by different phones the spectral sound can unfold into a sea of sound.
 
@@ -30,7 +30,7 @@ You can also produce SADISS tracks starting from Midi data. At the moment the Mi
 
 ## The workflow starting from an audio file:
 
-To distribute partials to smartphones it is necessary to create a text file containing information on the the partials of the overall intended sound of a performance. 
+To distribute partials to smartphones it is necessary to create a text file containing information on the partials of the overall intended sound of a performance. 
 
 ### SPEAR?
 SPEAR is an application for audio analysis, editing and synthesis developed by Michael Klingbeil that lends itself well to our effort.  The analysis procedure (which is based on the traditional McAulay-Quatieri technique) attempts to represent a sound with many individual sinusoidal tracks (partials), each corresponding to a single sinusoidal wave with time varying frequency and amplitude.
@@ -94,13 +94,13 @@ As you can see, file's first four lines contains information about its own forma
 
 > ...
 
-_Partials-count_ tells you the overall numer of partials 805 that will need to be synthesis in the entire file. The _frame-count_ of _1530_ tells you that this will be over 1530 10ms-frames.
+_Partials-count_ tells you the overall number of partials 805 that will need to be synthesis in the entire file. The _frame-count_ of _1530_ tells you that this will be over 1530 10ms-frames.
 
 Each of the lines below the line _frame-data_ contain the data of one frame.
 
 Frames consist of a _timestamp_ (starting at 0.000000), the _number of active partials_ in this frame and triplets of _frame-ID, frequency & amplitude_.
 
-This specific files first frame contains information about 1 single partial (ID: _0_) with an initial frequency of _1567.367432_ hz and an intital amplitude of _0.000391_.
+This specific files first frame contains information about 1 single partial (ID: _0_) with an initial frequency of _1567.367432_ hz and an initital amplitude of _0.000391_.
 
 The frame with timestamp _0.060000_ already contains 11 partials.
 
@@ -115,10 +115,10 @@ Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked w
 
 Track can only contain Midi note events (i.e. NoteOns & NoteOffs). The maximum number of Note Events per Track is approx. 6000.
 Make sure each track is strictly monophonic (no overlaps of notes)!
-Make sure your first track reallyis track no. 1 (top-track in your DAW)
+Make sure your first track really is a track no. 1 (top-track in your DAW)
 Export all Midi Track from your session to one single Midi file [format 1]. Please refer to the documentation of your DAW on details how this is done.
 
-Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  Save the midi file after dropping in the max patch with the extension .txt.The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to:You can set an ADSR envelope which will be applied as volume envelope to all note events.
+Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  Save the midi file after dropping in the max patch with the extension .txt. The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to: You can set an ADSR envelope which will be applied as volume envelope to all note events.
 
 The format of the output file is identical to what [Spear](https://www.klingbeil.com/spear/) uses when exporting .sdif information as “Text Partials” you can use Spear to import the information and re-export using the 'Export As..' setting 'Text Re-Sampled Frames'.
 This should give you a file you can upload to a SADISS track.
@@ -129,4 +129,4 @@ Fig. 1: Interface of the Midi2Sadiss.app
 
 ## Starting from something completely different
 
-It should be mentioned that you can of course generate a SADISS partial file from any other tool customisable enough to format your synthesis intructions along the lines described above.
+It should be mentioned that you can of course generate a SADISS partial file from any other tool customisable enough to format your synthesis instructions along the lines described above.
