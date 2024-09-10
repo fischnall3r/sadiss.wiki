@@ -2,7 +2,7 @@ SADISS stands for _socially aggregated, digitally integrated sound system_.
 
 It  is a web-based application that bundles smartphones into monumental yet intricate sound systems or choirs/ensembles. It is developed at [Institute for Composition, Conducting & Computer music](https://www.bruckneruni.at/en/institutes/composition-conducting-and-computer-music) of the Anton Bruckner University (Linz, Austria). The project's homepage you can find here: [sadiss.net](https://sadiss.net)
 
-Following a client-sever model, the SADISS server distributes information about sounds or text to be synthesized to the smartphones/clients currently registered, which in turn synthesize sound or speech accordingly. Clients connect to the server via the Internet, they do not have to be on the same Wifi, Subnet, etc.
+Following a client-server model, the SADISS server distributes information about sounds or text to be synthesized to the smartphones/clients currently registered, which in turn synthesize sound or speech accordingly. Clients connect to the server via the Internet, they do not have to be on the same WiFi, Subnet, etc.
 
 
 Structure of SADISS' architecture:
@@ -14,9 +14,9 @@ There are two basic ways of working with SADISS, one we refer to the as **Sound 
 ## The Sound System:
 
 Example:
-For a concert/performance 100 people show up in the audience. Using the SADISS client app on their phones they scan ONE single QR code displayed at the entrance to the venue  to register their phones with the SADISS server which uses the 100 smartphones as individual, synchronised synthesizers creating a massively multichannel, immersive sea of sound.
+For a concert/performance 100 people show up in the audience. Using the SADISS client app on their phones these scan ONE single QR code displayed at the entrance to the venue  to register their phones with the SADISS server which uses the 100 smartphones as individual, synchronised synthesizers creating a massively multichannel, immersive sea of sound.
 
-Using TextToSpeech synthesis, SADISS can also synthesize on (potentially multi-lingual) stream of speech.
+Using Text-To-Speech synthesis, SADISS can also synthesize on (potentially multi-lingual) stream of speech.
 
 Structure of SADISS in sound system mode:
 <img width="800" alt="SoundSystem_structure" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/4465e867-9b6b-4a5c-891e-25b334333776">
@@ -38,7 +38,7 @@ In 'choir' mode for each SADISS voice an individual QR code is created:
 <img width="400" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
 
 
-While SADISS builds on one central approach, that is bundling of smartphones into orchestras by distributing different partials and text-to-speech items to be synthesized, quite a lot of different use cases ranging from music to theatre and public intervetion can be imagined.
+While SADISS builds on one central approach, that is bundling of smartphones into orchestras by distributing different partials and text-to-speech items to be synthesized, quite a lot of different use cases ranging from music to theatre and public intervention can be imagined.
 
 
 ### FAIR WARNING
@@ -47,4 +47,4 @@ It is important to understand that the SADISS server does not distribute audio-f
 For Text-To-Speech synthesis this means that we have NO control over the actual sound of the computer voice (male, female, accent, etc.).
 For audio synthesis this means we DO NOT KNOW the volume of each phone's contribution to the overall sound of the re-synthesized spectrum, nor can we know how its' speakers actually sound (some of them sound pretty rough). Also, difference in latency might be astonishing.
 
-Hence we strongly advise novice users of SADISS NOT TO WORRY too much about phase correlation and other such minute details, but to embrace the chaotic wonders a group of people holding phones in physical space might discover.
+Hence, we strongly advise novice users of SADISS NOT TO WORRY too much about phase correlation and other such minute details, but to embrace the chaotic wonders a group of people holding phones in physical space might discover.
