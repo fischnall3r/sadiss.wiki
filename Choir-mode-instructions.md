@@ -12,7 +12,7 @@ The SADISS track to be played back in CHOIR mode need to be structured in a very
 
 The individual clients need to register with one specific voice-ID to the performance. This voice-ID is encoded in the QR-Codes of CHOIR performances. Please refer to [[Creating QR Codes]] on how this is done. CHOIR tracks need to be defined as such in the performance interface's create/edit track panel by ticking the checkbox ‘Choir’. 
 
-## The format of a Sadiss track file for ‘choir mode’:
+## The format of a SADISS track file for ‘choir mode’:
 A quick example you can find below.
 In it 4 voices are playing back one partial each (partials 1 - 4). 
 
