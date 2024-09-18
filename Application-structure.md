@@ -38,7 +38,7 @@ SADISS uses .SRT files to integrate speech synthesis. It is possible to upload d
 In choir mode utilising TTS, for each voice an individual SRT-file will need to be uploaded. For multi-lingual tracks multiple SRTs for each voice are needed.
 
 ## Client applications
-To be able to hear SADISS tracks you will need to download and install the client apps to your smartphone(s). The SADISS client app is available from [Google Play Store](https://play.google.com/store/apps/details?id=net.sadiss.app&pcampaignid=web_share) and [Apple App Store](https://apps.apple.com/es/app/sadiss-client/id1670003024?l=en).
+To be able to hear SADISS tracks you will need to download and install the client apps to your smartphone(s). The SADISS client app is available from [Google Play Store](https://play.google.com/store/apps/details?id=net.sadiss_client.app) and [Apple App Store](https://apps.apple.com/es/app/sadiss-client/id1670003024?l=en).
 
 In case you wonder: The app developer listed in the stores is '[Lukas Heinrich Bindeus](https://apps.apple.com/es/developer/lukas-heinrich-bindeus/id1669639530?l=en-GB)', not the Anton Bruckner University. This was done for purely practical reasons.
 
