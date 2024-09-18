@@ -31,8 +31,7 @@ Create a Midi session in any DAW capable of exporting MIDI Format 1 (we successf
 7. Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  
 8. Save the resulting file containing partial information file with the extension .txt.
 
-The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to:
-**ADD DOWNLOAD LINK**
+The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a [Standalone](https://cloud.bruckneruni.at/index.php/s/yPQjds2bNTLbC5B) app (OSX only).
 
 ![image](https://user-images.githubusercontent.com/32699708/222523280-1fd404e1-896a-4200-902f-607c26969f42.png)
 Fig. 1: Interface of the Midi2Sadiss.app
