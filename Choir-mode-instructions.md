@@ -34,14 +34,15 @@ Create a Midi session in any DAW capable of exporting MIDI Format 1 (we successf
 The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to:
 **ADD DOWNLOAD LINK**
 
+![image](https://user-images.githubusercontent.com/32699708/222523280-1fd404e1-896a-4200-902f-607c26969f42.png)
+Fig. 1: Interface of the Midi2Sadiss.app
 You can set an ADSR envelope which will be applied as volume envelope to all note events.
 
-Since this format is identical to what Spear (https://www.klingbeil.com/spear/) uses when exporting .sdif information as “Text - Partials” you can use Spear to check if all went OK.
+9. Open the resulting txt file in Spear (https://www.klingbeil.com/spear/) to see if all went well.
+10. Transcode your file in Spear from 'partials' to 'frame' format. To do this, set the export format to 'Text-frames' and export the data as a new text file using the 'Export' function from the 'Files' Menu.
 
-![image](https://user-images.githubusercontent.com/32699708/222523280-1fd404e1-896a-4200-902f-607c26969f42.png)
+<img width="495" alt="Screenshot 2024-09-18 at 16 07 04" src="https://github.com/user-attachments/assets/9f02aa49-6eca-4009-8eb5-20ba53014d1b">
  
-
-Fig. 1: Interface of the Midi2Sadiss.app
 Text-To-Speech Synthesis in choir mode:
 Choir mode supports the integration of Text-To-Speech Synthesis. 
 To cater for the different voices available, the .json files need to contain specific information on which voice of the choir is to speak.
