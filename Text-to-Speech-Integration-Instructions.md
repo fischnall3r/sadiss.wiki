@@ -59,7 +59,8 @@ The following section will briefly show, how this can be done in Black Magic Des
 1. File>Export>Subtitle (also available when right-clicking the header of the title-track)
 2. In the export dialogue select '_Subtitle File without Formatting (*.srt)_' as file format
 
-To get started you may download our DaVinci Template Session for working with TTS and .SRTs in the context of SADISS [here](https://wiki.sadiss.net/sadiss_davinci_tts_template.zip).
+To get started you may download our DaVinci Template Session for working with TTS and .SRTs in the context of SADISS 
+[here](https://github.com/user-attachments/files/17049532/sadiss_davinci_tts_template.zip).
 
 #### IMPORTANT!
 Before uploading to the SADISS server, please ensure that your .SRT-files **do not contain any formatting information**. 
