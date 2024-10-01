@@ -1,10 +1,10 @@
-CHOIR mode establishes stable relationships between partial & TTS voice and individual client (determined by QR scanned):
-
-<img width="400" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
+CHOIR mode establishes stable relationships between partial & TTS voice and individual client (determined by QR scanned).
 
 For **audio** this means that in choir mode SADISS distributes the data of only one single partial-ID to individual registered client.
 
 For **Text-To-Speech synthesis** this means that individual .SRT text tracks are distributed to the different voices of the choir.
+
+<img width="400" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
 
 # Audio in CHOIR mode
 For this to work, the following things need to be in place:
