@@ -15,8 +15,6 @@ If you analyse complex sounds, you will find them to be composed of many simple 
 
 The SADISS server distributes these partials to all clients currently register with it. And as different partials are resythsized by different phones the spectral sound can unfold into a sea of sound.
 
-see → [The workflow for Audio](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-audio) below.
-
 In the track's property's dialogue you can choose between the waveform to use in re-synthesis:
 * sine
 * square
