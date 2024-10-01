@@ -13,7 +13,7 @@ There are two different ways to create instruction data for audio synthesis by t
 
 If you analyse complex sounds, you will find them to be composed of many simple periodic waves, like sine waves. Each wave with a certain amplitude and frequency and duration. Like it is done in the Fourier Analysis.  A partial is one of the sine waves of which a complex tone is composed of. 
 
-The SADISS server distributes these partials distributed to all clients currently register with it. And as different partials are resythsized by different phones the spectral sound can unfold into a sea of sound.
+The SADISS server distributes these partials to all clients currently register with it. And as different partials are resythsized by different phones the spectral sound can unfold into a sea of sound.
 
 see → [The workflow for Audio](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-audio) below.
 
