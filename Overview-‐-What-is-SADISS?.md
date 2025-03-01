@@ -6,12 +6,14 @@ Following a client-server model, the SADISS server distributes information about
 
 
 Structure of SADISS' architecture:
+
 <img width="800" alt="Overview_StructureSadiss" src="https://github.com/wildyeast/sadiss/assets/110396146/727af865-1ed5-4be2-9b2c-5bffd05094ee">
 
 
-There are two basic ways of working with SADISS, one we refer to the as **Sound System mode**, the other one as the **Choir mode**:
+There are two basic ways of working with SADISS, one we refer to the as **Sound System mode**, the other one as the **Choir mode**.
 
-## The Sound System Mode:
+
+## Sound System Mode:
 
 In the sound system mode all registered clients are interpreted as equal members of one big synthesizer orchestra, working together to synthesize one score.
 
@@ -19,6 +21,7 @@ Example:
 For a concert/performance 100 people show up in the audience. Using the SADISS client app on their phones these scan ONE single QR code displayed at the entrance to the venue  to register their phones with the SADISS server which uses the 100 smartphones as individual, synchronised synthesizers creating a massively multichannel, immersive sea of sound.
 
 Structure of SADISS in sound system mode:
+
 <img width="800" alt="SoundSystem_structure" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/4465e867-9b6b-4a5c-891e-25b334333776">
 
 The server's basic task is to dynamically distribute all partials to be synthesised to clients registered. This means that each registered client synthesizes and individual parts of the overall score thus contributing to the spatial sea of sound.
@@ -40,6 +43,7 @@ Example:
 In choir mode for each SADISS voice an individual QR code is created:
 
 <img width="400" alt="Choir_QR-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fd518b48-57f4-45c9-a19e-624a8360d84f">
+
 
 Choir mode establishes stable relationships between partial & TTS voice and individual client, determined by QR scanned:
 
