@@ -9,7 +9,7 @@ Learn what SADISS actually is and how its components work together.
 
 ### Preparing data for SADISS tracks
 Learn how to prepare audio/TTS data for SADISS tracks.
-* [[ Sound system instructions ]]
+* [[ Sound system mode instructions ]]
 * [[ Choir mode instructions ]]
 * [[ Text To Speech Integration Instructions ]]
 
