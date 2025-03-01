@@ -25,7 +25,7 @@ Information on how to setup your own SADISS sever you can find [here](https://gi
 
 * **Audio Data**
 
-A SADISS audio track contains for every 10ms frequency/amplitude values for all currently active partials.
+SADISS uses .txt files to integrate audio synthesis. A SADISS audio track contains for every 10ms frequency/amplitude values for all currently active partials.
 
 An example containing the information distributed to the registered clients in the first 30ms of a track:
 
@@ -35,13 +35,17 @@ An example containing the information distributed to the registered clients in t
 
 > 0.020000 5 0 1565.874268 0.003313 4 4699.596191 0.000108 3 6270.289551 0.000134 2 7835.834961 0.000085 1 10969.394531 0.000137
 
-In **Sound system mode** this information about partials to be synthesised is distributed dynamically to all registered clients.
+In **sound system mode** this information about partials to be synthesised is distributed dynamically to all registered clients with the use of just one .txt file.
 
-In **Choir mode**, fixed relations between individual client and partial IDs are established. In order to reach fixed relations between individual client partial files cannot be simple results from audio analysis, in which each partial is numbered continuously, but organise partial information accordingly.
+In **choir mode**, fixed relations between individual client and partial IDs are established. In order to reach fixed relations between individual client partial files cannot be simple results from audio analysis, in which each partial is numbered continuously, but organise partial information accordingly.
 
-* **Text-To-Speech (TTS) Synthesis:**
+* **Text-To-Speech Synthesis (TTS)**
+
 SADISS uses .SRT files to integrate speech synthesis. It is possible to upload different .SRTs containing text in different languages to enable multi-lingual performance.
-In choir mode utilising TTS, for each voice an individual SRT-file will need to be uploaded. For multi-lingual tracks multiple SRTs for each voice are needed.
+
+In **choir mode** utilising TTS, for each voice an individual SRT-file will need to be uploaded. For multi-lingual tracks multiple SRTs for each voice are needed. 
+
+In **sound system mode** only one file is necessary. 
 
 ## Client applications
 To be able to hear SADISS tracks you will need to download and install the client apps to your smartphone(s). The SADISS client app is available from [Google Play Store](https://play.google.com/store/apps/details?id=net.sadiss_client.app) and [Apple App Store](https://apps.apple.com/es/app/sadiss-client/id1670003024?l=en).
