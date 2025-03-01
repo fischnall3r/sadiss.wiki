@@ -9,10 +9,7 @@ Structure of SADISS' architecture:
 
 <img width="800" alt="Overview_StructureSadiss" src="https://github.com/wildyeast/sadiss/assets/110396146/727af865-1ed5-4be2-9b2c-5bffd05094ee">
 
-
-
 There are two basic ways of working with SADISS, one we refer to the as **Sound System mode**, the other one as the **Choir mode**.
-
 
 ## Sound System Mode:
 
@@ -22,7 +19,6 @@ Example:
 For a concert/performance 100 people show up in the audience. Using the SADISS client app on their phones these scan ONE single QR code displayed at the entrance to the venue  to register their phones with the SADISS server which uses the 100 smartphones as individual, synchronised synthesizers creating a massively multichannel, immersive sea of sound.
 
 Structure of SADISS in sound system mode:
-
 <img width="800" alt="SoundSystem_structure" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/4465e867-9b6b-4a5c-891e-25b334333776">
 
 The server's basic task is to dynamically distribute all partials to be synthesised to clients registered. This means that each registered client synthesizes and individual parts of the overall score thus contributing to the spatial sea of sound.
