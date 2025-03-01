@@ -23,8 +23,7 @@ Structure of SADISS in sound system mode:
 
 The server's basic task is to dynamically distribute all partials to be synthesised to clients registered. This means that each registered client synthesizes and individual parts of the overall score thus contributing to the spatial sea of sound.
 
-Using Text-To-Speech synthesis, SADISS can also synthesize on stream of speech (potentially multi-lingual).
-There is only ONE single Text-To-Speech stream in Sound System mode (uploaded to the track in .SRT format), which is synthesised by all registered clients in synchronicity. Given that each client might use a different voice to 'speak', there will be variations in timing and sound between the individual phones.
+There is only ONE single Text-To-Speech stream in Sound System mode (uploaded to the track in .SRT format), which is synthesised by all registered clients in synchronicity. Given that each client might use a different voice to 'speak', there will be variations in timing and sound between the individual phones. In Sound System mode multi-language capabilities are still available.
 
 ## Choir Mode:
 
