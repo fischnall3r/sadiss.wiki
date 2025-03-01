@@ -37,7 +37,7 @@ An example containing the information distributed to the registered clients in t
 
 In **Sound system mode** this information about partials to be synthesised is distributed dynamically to all registered clients.
 
-In **Choir mode**, fixed relations between individual client and partial IDs are established. For this to work, partial files cannot be simple results from audio analysis, in which each partial is numbered continuously, but organise partial information accordingly.
+In **Choir mode**, fixed relations between individual client and partial IDs are established. In order to reach fixed relations between individual client partial files cannot be simple results from audio analysis, in which each partial is numbered continuously, but organise partial information accordingly.
 
 * **Text-To-Speech (TTS) Synthesis:**
 SADISS uses .SRT files to integrate speech synthesis. It is possible to upload different .SRTs containing text in different languages to enable multi-lingual performance.
