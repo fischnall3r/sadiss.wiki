@@ -32,6 +32,9 @@ It is always a good idea though to reduce the number of partials as much as poss
 ## In case scanning of QR-codes does not work
 In case after tapping 'SCAN QR-CODE' you do not see the camera image appearing on screen but just white, check if the SADISS client app has the permission to use the camera. (Some audience members deny use of the camera after the app's first start without even thinking or noticing.)
 
-You can change the app permissions manually by going to: Android system setting > Apps > Sadiss client > permissions
+You can change the app permissions manually: 
+
+* For Android: Android system setting > Apps > SADISS client > permissions
+* For iOS: iOS system settings > scroll down at the Apps > SADISS client > allow camera
 
 **ALSO:** Try to avoid situation where participants are asked to scan QR-codes from screen. Especially for some older, cheaper phones this does not work well at all slowing the whole process down considerably.
