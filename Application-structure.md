@@ -50,25 +50,35 @@ In **sound system mode** only one file is necessary.
 
 ## Dashboard
 
-SADISS Dashboard distinguishes between **tracks** and **performances**, where SADISS tracks can be arranged in performances. See the ‘Setting up the performance’. 
+SADISS Dashboard distinguishes between **tracks** and **performances**, where SADISS tracks can be arranged in performances. See the [Setting up the performance](https://github.com/wildyeast/sadiss/wiki/Setting-up-a-performance). 
 
 ### Tracks
+
 Tracks contain the information necessary for audio and Text-To-Speech synthesis.
-To create a new track, you will have to upload a .txt file containing the partials to be synthesised by the clients as well as the .SRT-files for the Text-To-Speech synthesis.
+
+To create a new track, you will have to upload a .txt file containing the partials to be synthesised by the clients as well as the .SRT-files for the Text-To-Speech synthesis to the SADISS Dashboard.
 It is possible for a track to contain only partial- or TTS-information.
 
-Audio synthesis can use the following waveforms: sine, square, saw, triangle
+Audio synthesis can use the following waveforms: sine, square, saw, triangle.
 
-How to create and edit partial files for audio synthesis: [[Sound system instructions]]
+How to create and edit partial .txt files for audio synthesis: [Sound system instructions](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions)
 
 How to create SRT files: [Text To Speech Instructions](https://github.com/wildyeast/sadiss/wiki/Text-to-Speech-Integration-Instructions)
 
 In **choir mode**, you will have to upload partial- and SRT-files for each voice individually. For choir tracks containing more than one language, for each voice a separate SRT file for each language will be required.
 
-SADISS **tracks** are arranged in **performances**. 
 
 ### Performances
 A SADISS performance is a collection of tracks, which can be started, stopped or looped from within it. The SADISS clients are linked to a specific performance via the QR-code(s) scanned at the venue.
+
+As an example the server runs a performance in the following way:
+
+Every 1 second it distributes data on the partials to be distributed to all currently registered clients. The maximum number of partials synthesized by one client at a time is 16. The data for each partial consists of frequency/amplitude values for every 10ms.
+
+TTS-data (basically short sequences of text) is distributed in similar manner. Once a text sequence is received by a client app it immediately starts synthesising it. This means that the time resolution for TTS sequences to start currently is 1 second.
+
+It is helpful to think of SADISS tracks as the equivalent of scores for orchestra or choir compositions or the script to a given play. This is why every track needs to be fully prepared beforehand.
+
 
 ### QR-Codes
 
