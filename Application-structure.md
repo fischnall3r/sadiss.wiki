@@ -47,17 +47,10 @@ In **choir mode** utilising TTS, for each voice an individual SRT-file will need
 
 In **sound system mode** only one file is necessary. 
 
-## Client applications
-To be able to hear SADISS tracks you will need to download and install the client apps to your smartphone(s). The SADISS client app is available from [Google Play Store](https://play.google.com/store/apps/details?id=net.sadiss_client.app) and [Apple App Store](https://apps.apple.com/es/app/sadiss-client/id1670003024?l=en).
 
-In case you wonder: The app developer listed in the stores is '[Lukas Heinrich Bindeus](https://apps.apple.com/es/developer/lukas-heinrich-bindeus/id1669639530?l=en-GB)', not the Anton Bruckner University. This was done for purely practical reasons.
+## Dashboard
 
-User interaction with the SADISS client app is very basic. Users, after starting the app, are asked to scan a QR code to register in a SADISS performance. 
-In case the particular performance requests user input regarding the selection of the language or manual sync setting ('expert mode') the user will have to set parameters accordingly.
-For most performances a simple scanning of the QR will take users into 'registered' mode.
-
-## Performance interface
-SADISS distinguishes between **tracks** and **performances**, where performances contain tracks.
+SADISS Dashboard distinguishes between **tracks** and **performances**, where SADISS tracks can be arranged in performances. See the ‘Setting up the performance’. 
 
 ### Tracks
 Tracks contain the information necessary for audio and Text-To-Speech synthesis.
@@ -78,6 +71,9 @@ SADISS **tracks** are arranged in **performances**.
 A SADISS performance is a collection of tracks, which can be started, stopped or looped from within it. The SADISS clients are linked to a specific performance via the QR-code(s) scanned at the venue.
 
 ### QR-Codes
+
+QR-Codes establish the link between client and performance, or to be more precise; between client app and its role within a specific SADISS performance.
+
 SADISS uses information encoded in QR-Codes to link a client's app to a specific performance.
 The **QR codes** to be scanned using the SADISS client apps are to be generated from within the 'performance' page of the performance interface.
 
@@ -91,5 +87,14 @@ SADISS QR-Codes contain information on:
 
 More on the generation of [QR-Codes](https://github.com/wildyeast/sadiss/wiki/Creating-QR-Codes) within SADISS.
 
-## sync-server
-Many thanks to the people of [Motion Corporation](https://www.motioncorporation.com/main) for letting us use their brilliant timing.
+
+## Client application
+
+
+To be able to hear SADISS tracks you will need to download and install the client apps to your smartphone(s). The SADISS client app is available from [Google Play Store](https://play.google.com/store/apps/details?id=net.sadiss_client.app) and [Apple App Store](https://apps.apple.com/es/app/sadiss-client/id1670003024?l=en).
+
+In case you wonder: The app developer listed in the stores is '[Lukas Heinrich Bindeus](https://apps.apple.com/es/developer/lukas-heinrich-bindeus/id1669639530?l=en-GB)', not the Anton Bruckner University. This was done for purely practical reasons.
+
+User interaction with the SADISS client app is very basic. Users, after starting the app, are asked to scan a QR code to register in a SADISS performance. 
+In case the particular performance requests user input regarding the selection of the language or manual sync setting ('expert mode') the user will have to set parameters accordingly.
+For most performances a simple scanning of the QR will take users into 'registered' mode.
