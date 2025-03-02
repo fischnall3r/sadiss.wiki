@@ -1,20 +1,23 @@
 In SADISS performance interface go to the specific performance you want to create QR-Codes for.
-There, click on the icon on the right.
+There, click on the symbol with four squares on the left.
 
-<img width="600" alt="performances" src="https://github.com/wildyeast/sadiss/assets/110396146/180c1e80-60d2-4fd0-8cc1-89041cf0cd58">
+<img width="480" alt="QR-code" src="https://github.com/user-attachments/assets/94b7f7ba-7257-49a8-a361-0e9a96be8574" />
 
-The following dialogue will appear:
+
+The following dialogue that follows will differ depending on whether it is Sound System Mode or Choir Mode you chose:
 
 ## Sound System
 
-<img width="600" alt="QR-Code_noChoir" src="https://github.com/wildyeast/sadiss/assets/110396146/83129a03-6fdf-4c6e-a4a2-18a7dd8ea91c">
+In SOUND SYSTEM mode there is only one voice, so you will only have to define the set of languages and define if you want the client apps to go into expert mode for manual timing improvement.
 
-In SOUND SYSTEM mode you will only have to define the set of languages and define if you want the client apps to go into expert mode for manual timing improvement.
+<img width="907" alt="Sound Sys QR-code" src="https://github.com/user-attachments/assets/0d2d7ca8-a773-4d4d-9335-ffa7174756c7" />
+
 
 ## Choir
 
-Given CHOIR mode requires the generation of multiple QR-codes to link the different voice of the track to different client apps, a bit more information is required here:
+Given CHOIR mode requires the generation of multiple QR-codes to link different voice of the track to different client apps, it requires the voice count and names for each voice:
 
-<img width="400" alt="QR-Code_4voiceChoir" src="https://github.com/wildyeast/sadiss/assets/110396146/04b5c2c4-6731-4bc4-b6d1-811a425fe812">
+<img width="919" alt="Choire QR-code" src="https://github.com/user-attachments/assets/96b3ad6b-ddab-417f-90fe-1d8c914ed264" />
+
 
 After naming your different voices and setting your options accordingly, click generate and the SADISS server will provide you with a .zip file containing the appropriated number of QR-codes.
