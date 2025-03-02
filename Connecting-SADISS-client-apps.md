@@ -36,7 +36,7 @@ In case you run into problems trying to make Samsung Android phones to properly 
 
 ### Expert mode
 
-Expert mode is a (still somewhat experimental) feature we introduced to manually reduce differences in latencies between individual phones to increase tightness in timing. See [[Expert mode]] learn more about it.
+Expert mode is a still somewhat experimental feature we introduced to manually reduce differences in latencies between individual phones to increase tightness in timing. See [[Expert mode]] learn more about it.
 
 ## Important notes on running the app
 
