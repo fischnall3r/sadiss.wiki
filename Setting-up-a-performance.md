@@ -1,18 +1,15 @@
-If you want to perform with SADISS you have to set up a performance (in sound system mod or choir mode) with your uploaded tracks on the SADISS Server. Here´s how to proceed:
+To start your performance with the uploaded tracks on the SADISS server, first create a performance in the 'Performance' window, located in the upper right corner of the Dashboard. Click the 'Plus' symbol at the end of the performance list to create a new performance.
 
-## Creating a performance
+<img width="914" alt="add performance" src="https://github.com/user-attachments/assets/4e766501-73a4-4ea0-b47c-e64ed5adc86a" />
 
-In the 'Performance' pane of the SADISS performance interface click 'Add Performance'
+Name the performance and click 'Add Performance.' Your new performance will be added to the bottom of the list.
 
-<img width="600" alt="addPerformance" src="https://github.com/wildyeast/sadiss/assets/110396146/9522077f-0933-4f57-8a6e-ebc6c6ac8869">
+To add tracks to your performance, open the newly created performance and click the 'Plus' symbol. This will open a list of all existing tracks on the SADISS server. You can select multiple tracks at once.
 
-Name it and (if wanted) tick the 'public' box to make it visible to and editable for all user on you SADISS server.
-
-To add tracks to the performance, navigate the 'Tracks' pane of the performance interface, go to the track you want to add and add it by clicking on the '+' on the right side.
-
-<img width="600" alt="tracks_pane" src="https://github.com/wildyeast/sadiss/assets/110396146/ec8d00b2-aa86-4a04-8a81-e8a4fcf31110">
+<img width="956" alt="add track in performance" src="https://github.com/user-attachments/assets/758b5743-2110-48bb-9b86-a341f45c144f" />
 
 The newly added track will appear at the bottom of the performance's track list.
+
 
 ## Starting/Looping tracks
 
@@ -23,3 +20,7 @@ After selecting it, depending on file size you might have to wait a bit for the 
 Once it is there you are ready to start the track.
 
 There is a 2 second delay from clicking on PLAY to actually hearing sound coming from the SADISS clients.
+
+
+<img width="1086" alt="strat stop loop" src="https://github.com/user-attachments/assets/88b8b0e8-e29e-458a-9689-e9cdf133bfab" />
+
