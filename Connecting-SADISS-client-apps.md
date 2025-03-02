@@ -1,6 +1,7 @@
-For connecting the clients to a performance it is necessary to equip each client with the SADISS Client App, available for IOS and Android provided through the App Store for free.
-
 ## Downloading and installing the app
+
+For connecting the clients to a performance it is necessary to equip each client with the SADISS Client App, available for IOS and Android provided through the App Store or Google Play for free.
+
 [<img src="https://user-images.githubusercontent.com/32699708/222488341-8fadcd96-553d-4a79-9f54-1e45078925ec.png" width="143" height="45">](https://apps.apple.com/at/app/sadiss-client/id1670003024?l=en)
 [![image](https://user-images.githubusercontent.com/32699708/222488601-df1e1887-6b0c-4b46-a53f-df8f3cf24b7c.png)](https://play.google.com/store/apps/details?id=net.sadiss_client.app)
 
