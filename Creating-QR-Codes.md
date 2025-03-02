@@ -4,7 +4,7 @@ There, click on the symbol with four squares on the left.
 <img width="480" alt="QR-code" src="https://github.com/user-attachments/assets/94b7f7ba-7257-49a8-a361-0e9a96be8574" />
 
 
-The following dialogue that follows will differ depending on whether it is Sound System Mode or Choir Mode you chose:
+The following dialogue will appear:
 
 ## Sound System
 
