@@ -5,13 +5,13 @@ There, click on the icon on the right.
 
 The following dialogue will appear:
 
-## Sound System:
+## Sound System
 
 <img width="600" alt="QR-Code_noChoir" src="https://github.com/wildyeast/sadiss/assets/110396146/83129a03-6fdf-4c6e-a4a2-18a7dd8ea91c">
 
 In SOUND SYSTEM mode you will only have to define the set of languages and define if you want the client apps to go into expert mode for manual timing improvement.
 
-## Choir:
+## Choir
 
 Given CHOIR mode requires the generation of multiple QR-codes to link the different voice of the track to different client apps, a bit more information is required here:
 
