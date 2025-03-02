@@ -1,28 +1,24 @@
-To create a SADISS track you will have to be logged on to your SADISS server.
+To create a SADISS track you will have to be logged on to your SADISS server. More information on how to create an account on the SADISS server you will find in [[Application Structure]] > Dashboard. 
 
-In the Dashboard, select 'Tracks'
+On the main window of the ‘Dashboard’ you can see information about how many users and clients are logged in. You can also see how many performances are running at that time. 
 
-<img width="600" alt="performance_interface_home" src="https://github.com/wildyeast/sadiss/assets/110396146/24084ee0-f0e1-4a8f-a887-4bf45a7235ec">
+<img width="1097" alt="performance interface dashboard" src="https://github.com/user-attachments/assets/2665c87a-597a-477a-9c66-0da44130cfc1" />
 
-Once you navigated to the 'Tracks' pane, click 'Add Track' (on the right) and the following dialogue will appear:
+In order to create a new SADISS track please refer to the upper right corner and select ‘Tracks’:
+Once you have navigated to the 'Tracks' pane, scroll down until you see the ‘Plus’ symbol. Click on it, and the following dialog will appear:
  
-<img width="600" alt="AddTrack" src="https://github.com/wildyeast/sadiss/assets/110396146/a2f25ac5-d695-4779-b235-5e8ea95e76b6">
-
-## SOUND SYSTEM tracks:
-To create a SOUND SYSTEM track simply give the track a name, upload a partials file and/or a .SRT-file and you are basically done.
-
-For multi-lingual tracks that allow participants to choose from a set of languages, you will have to define the languages available by typing in the appropriate language codes and upload the required number of .SRT files, one for each language.
-
-## CHOIR tracks:
-If you tick the CHOIR option the dialogue will add additional fields (one for each voice) to upload SRT files to. For a CHOIR track with 2 voices it would like this:
-
-<img width="600" alt="AddTrackChoir" src="https://github.com/wildyeast/sadiss/assets/110396146/d4e36cea-4a0a-4dc3-9736-3f64a9f1a2e0">
+<img width="940" alt="add track ss mode" src="https://github.com/user-attachments/assets/3ecbbca3-8a36-4aee-8d0c-78e372a185a8" />
 
 
-***
+## SOUND SYSTEM MODE tracks:
 
-When you choose multiple languages even more .SRT files will be required:
+By uploading a track, the Sound System Mode is set by default. Simply give the track a name, upload a partials file and/or a .SRT file. Optionally, you can choose whether you want your track to be publicly available, and you can also decide which waveform your partials should use and the rate at which Text-To-Speech files play.
 
-<img width="600" alt="AddTrackChoir_mult" src="https://github.com/wildyeast/sadiss/assets/110396146/8c81bf21-c4f2-4622-b0b7-28731170cccc">
+For multilingual tracks that allow participants to choose from a set of languages, you will need to define the available languages by typing in the appropriate language codes (e.g., en-US or de-DE) and upload the required number of .SRT files, one for each language.
 
 
+## CHOIR MODE tracks:
+
+If you select the CHOIR Mode option, the dialog will add additional fields, 'VoiceCount' (one for each voice), to upload SRT files to. When you choose multiple languages, even more .SRT files will be required. For a CHOIR track with 2 voices and two language options, it would look like this:
+
+<img width="697" alt="add track choir mode" src="https://github.com/user-attachments/assets/708fdada-0a17-4199-b946-694ab791298a" />
