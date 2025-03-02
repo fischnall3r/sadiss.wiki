@@ -15,13 +15,16 @@ Tap 'SCAN QR CODE' and scan a QR code generated on the server's 'performance' in
 
 <img width="400" alt="Screen_01" src="https://github.com/wildyeast/sadiss/assets/110396146/96373004-2c04-4e80-acec-a16b1f9f9331">
 
-In case the performance does not require 'Expert mode' for tighter timing nor a selection of language by the user, your client should look like this now:
+In case the performance does not require 'Expert mode' for tighter timing nor a selection of language by the user, your client's window should look like this now:
+
 
 <img width="400" alt="Screen_02" src="https://github.com/wildyeast/sadiss/assets/110396146/5227ceb6-71b8-4de4-b747-08e973798e40">
+
 
 In case, for whatever reason the SADISS client app looses connection to the server, it will display the following screen. To reconnect, simply tap REJOIN.
 
 <img width="400" src="https://github.com/wildyeast/sadiss/assets/110396146/ddbc82e1-3c2e-48f2-9142-d8c8f870b9e7">
+
 
 ### Multi-Language
 
