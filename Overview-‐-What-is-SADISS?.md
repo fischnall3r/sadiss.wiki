@@ -5,13 +5,13 @@ It  is a web-based application that bundles smartphones into monumental yet intr
 Following a client-server model, the SADISS server distributes information about sounds or text to be synthesized to the smartphones/clients currently registered, which in turn synthesize sound or speech accordingly. Clients connect to the server via the Internet, they do not have to be on the same WiFi, Subnet, etc.
 
 
-Structure of SADISS' architecture:
+Structure of SADISS' architecture
 
 <img width="800" alt="Overview_StructureSadiss" src="https://github.com/wildyeast/sadiss/assets/110396146/727af865-1ed5-4be2-9b2c-5bffd05094ee">
 
 There are two basic ways of working with SADISS, one we refer to the as **Sound System mode**, the other one as the **Choir mode**.
 
-## Sound System Mode:
+## Sound System Mode
 
 In the sound system mode all registered clients are interpreted as equal members of one big synthesizer orchestra, working together to synthesize one score.
 
@@ -25,7 +25,7 @@ The server's basic task is to dynamically distribute all partials to be synthesi
 
 There is only ONE single Text-To-Speech stream in Sound System mode (uploaded to the track in .SRT format), which is synthesised by all registered clients in synchronicity. Given that each client might use a different voice to 'speak', there will be variations in timing and sound between the individual phones. In Sound System mode multi-language capabilities are still available.
 
-## Choir Mode:
+## Choir Mode
 
 In choir mode stable relations between a specific voice and the client app are established.
 
@@ -46,7 +46,7 @@ Choir mode establishes stable relationships between partial & TTS voice and indi
 <img width="400" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
 
 
-### FAIR WARNING
+## FAIR WARNING
 It is important to understand that the SADISS server does not distribute audio-files but rather information about what frequencies and text snippets the individual client apps registered shall synthesize on the smartphones they are running on.
 
 For Text-To-Speech synthesis this means that we have NO control over the actual sound of the computer voice (male, female, accent, etc.).
