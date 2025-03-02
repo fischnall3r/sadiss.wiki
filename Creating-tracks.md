@@ -10,14 +10,14 @@ Once you have navigated to the 'Tracks' pane, scroll down until you see the ‘P
 <img width="940" alt="add track ss mode" src="https://github.com/user-attachments/assets/3ecbbca3-8a36-4aee-8d0c-78e372a185a8" />
 
 
-## SOUND SYSTEM MODE tracks
+## Sound System Mode tracks
 
 By uploading a track, the Sound System Mode is set by default. Simply give the track a name, upload a partials file and/or a .SRT file. Optionally, you can choose whether you want your track to be publicly available, and you can also decide which waveform your partials should use and the rate at which Text-To-Speech files play.
 
 For multilingual tracks that allow participants to choose from a set of languages, you will need to define the available languages by typing in the appropriate language codes (e.g., en-US or de-DE) and upload the required number of .SRT files, one for each language.
 
 
-## CHOIR MODE tracks
+## Choir Mode tracks
 
 If you select the CHOIR Mode option, the dialog will add additional fields, 'VoiceCount' (one for each voice), to upload SRT files to. When you choose multiple languages, even more .SRT files will be required. For a CHOIR track with 2 voices and two language options, it would look like this:
 
