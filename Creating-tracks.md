@@ -1,4 +1,4 @@
-To create a SADISS track you will have to be logged on to your SADISS server. More information on how to create an account on the SADISS server you will find in [[Application Structure]] > Dashboard. 
+To create a SADISS track you will have to be logged on to your SADISS server. More information on how to create an account on the SADISS server you will find in Application Structure > [Dashboard](https://github.com/wildyeast/sadiss/wiki/Application-structure#dashboard). 
 
 On the main window of the ‘Dashboard’ you can see information about how many users and clients are logged in. You can also see how many performances are running at that time. 
 
