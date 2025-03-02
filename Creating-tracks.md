@@ -22,3 +22,5 @@ For multilingual tracks that allow participants to choose from a set of language
 If you select the CHOIR Mode option, the dialog will add additional fields, 'VoiceCount' (one for each voice), to upload SRT files to. When you choose multiple languages, even more .SRT files will be required. For a CHOIR track with 2 voices and two language options, it would look like this:
 
 <img width="697" alt="add track choir mode" src="https://github.com/user-attachments/assets/708fdada-0a17-4199-b946-694ab791298a" />
+
+Your track has now been uploaded. You can find it in the 'Tracks' window located in the upper right corner of the Dashboard. To locate your recently created tracks, either scroll down or select 'My Tracks' instead of 'All Tracks' in the upper right corner. From there, you can download your tracks from the server, view all relevant information, and make any necessary edits, such as changing the name, waveform, TTS rate, or adding a comment.
