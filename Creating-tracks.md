@@ -19,7 +19,7 @@ For multilingual tracks that allow participants to choose from a set of language
 
 ## Choir Mode tracks
 
-If you select the CHOIR Mode option, the dialog will add additional fields, 'VoiceCount' (one for each voice), to upload SRT files to. When you choose multiple languages, even more .SRT files will be required. For a CHOIR track with 2 voices and two language options, it would look like this:
+If you select the CHOIR Mode option, the dialog will add additional fields, 'Voice Count' (one for each voice), to upload SRT files to. When you choose multiple languages, even more .SRT files will be required. For a CHOIR track with 2 voices and two language options, it would look like this:
 
 <img width="697" alt="add track choir mode" src="https://github.com/user-attachments/assets/708fdada-0a17-4199-b946-694ab791298a" />
 
