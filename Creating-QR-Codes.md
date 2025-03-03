@@ -6,14 +6,14 @@ There, click on the symbol with four squares on the left.
 
 The following dialogue will appear:
 
-## Sound System
+<img width="907" alt="Sound Sys QR-code" src="https://github.com/user-attachments/assets/0d2d7ca8-a773-4d4d-9335-ffa7174756c7" />
+
+### Sound System
 
 In SOUND SYSTEM mode there is only one voice, so you will only have to define the set of languages and define if you want the client apps to go into expert mode for manual timing improvement.
 
-<img width="907" alt="Sound Sys QR-code" src="https://github.com/user-attachments/assets/0d2d7ca8-a773-4d4d-9335-ffa7174756c7" />
 
-
-## Choir
+### Choir
 
 Given CHOIR mode requires the generation of multiple QR-codes to link different voice of the track to different client apps, it requires the voice count and names for each voice:
 
