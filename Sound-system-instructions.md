@@ -104,7 +104,7 @@ Make sure your _partial-count_ isn't some 6-digit number. Try to use partials as
 
 ## The workflow starting from Midi
 
-Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with LOGIC. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
+Create a Midi session in any DAW capable of exporting MIDI Format 1 (we successfully tested this in Apple LOGIC and in Reaper; in e.g. Ableton Live is not working).
 
 * Track can only contain Midi note events (i.e. NoteOns & NoteOffs). 
 * The maximum number of Note Events per Track is approx. 6000.
