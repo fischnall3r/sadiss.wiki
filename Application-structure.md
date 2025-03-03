@@ -35,7 +35,7 @@ An example containing the information distributed to the registered clients in t
 
 > 0.020000 5 0 1565.874268 0.003313 4 4699.596191 0.000108 3 6270.289551 0.000134 2 7835.834961 0.000085 1 10969.394531 0.000137
 
-In **sound system mode** this information about partials to be synthesised is distributed dynamically to all registered clients with the use of just one .txt file.
+In **sound system mode** this information about partials to be synthesised is distributed dynamically to all registered clients with the use of just one .txt file. More about  **partials** you find in ‘Sound System instructions’ > [Why partials?](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#why-partials)
 
 In **choir mode**, fixed relations between individual client and partial IDs are established. In order to reach fixed relations between individual client partial files cannot be simple results from audio analysis, in which each partial is numbered continuously, but organise partial information accordingly.
 
