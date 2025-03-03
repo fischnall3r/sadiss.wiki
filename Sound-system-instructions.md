@@ -22,7 +22,7 @@ Be aware that 'proper' resynthesis takes place only with sine wave oscillators, 
 
 ## The workflow starting from an audio file:
 
-To distribute partials to smartphones it is necessary to create a text file containing information on the partials of the overall intended sound of a performance. 
+To distribute partials to smartphones it is necessary to create a text file containing information on the partials of the overall intended sound of a performance. For this purpose we recommend to use ‘SPEAR’.
 
 ### SPEAR?
 SPEAR is an application for audio analysis, editing and synthesis developed by Michael Klingbeil that lends itself well to our effort.  The analysis procedure (which is based on the traditional McAulay-Quatieri technique) attempts to represent a sound with many individual sinusoidal tracks (partials), each corresponding to a single sinusoidal wave with time varying frequency and amplitude.
@@ -32,7 +32,7 @@ You can download Spear [here](https://www.klingbeil.com/spear/downloads/).
 
 ### How to  create a partials file in .txt-format (Instructions for macOS)
 
-Once the software is launched, it is necessary to click on open to analyze the file that interests us.
+Once the software is launched, it is necessary to click on open to analyze the audio file that interests us. It can be **ONLY .WAV format**.
 
 <img width="600" src="https://user-images.githubusercontent.com/32699708/222522965-09624cc1-5367-4d62-82df-c241eb549068.png">
 
@@ -97,6 +97,7 @@ This specific files first frame contains information about 1 single partial (ID:
 The frame with timestamp _0.060000_ already contains 11 partials.
 
 **ATTENTION:**
+
 Make sure your _partial-count_ isn't some 6-digit number. Try to use partials as efficiently as possible and reduce their number whenever possible.
 
 
@@ -105,12 +106,14 @@ Make sure your _partial-count_ isn't some 6-digit number. Try to use partials as
 
 Create a Midi session in any DAW capable of exporting MIDI Format 1 (we worked with LOGIC. Reaper works as well. In Ableton is not possible), creating an individual track for each voice of the SADISS choir planned.
 
-Track can only contain Midi note events (i.e. NoteOns & NoteOffs). The maximum number of Note Events per Track is approx. 6000.
-Make sure each track is strictly monophonic (no overlaps of notes)!
-Make sure your first track really is a track no. 1 (top-track in your DAW)
-Export all Midi Track from your session to one single Midi file [format 1]. Please refer to the documentation of your DAW on details how this is done.
-
-Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  Save the midi file after dropping in the max patch with the extension .txt. The interface of this very basic patch you can see below. To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to: You can set an ADSR envelope which will be applied as volume envelope to all note events.
+* Track can only contain Midi note events (i.e. NoteOns & NoteOffs). 
+* The maximum number of Note Events per Track is approx. 6000.
+* Make sure each track is strictly monophonic (no overlaps of notes)!
+* Make sure your first track really is a track no. 1 (top-track in your DAW)
+* Export all Midi Track from your session to one single Midi file [format 1]. Please refer to the documentation of your DAW on details how this is done.
+* Transcode this Midi file with the help of a Max-patch or the Standalone version thereof into the SADISS partial format as seen below.  
+* Save the midi file after dropping in the max patch with the extension .txt. The interface of this very basic patch you can see below. 
+To download it (either as [Max](https://cycling74.com/products/max) patches or as a Standalone app (OSX only), go to: You can set an ADSR envelope which will be applied as volume envelope to all note events.
 
 The format of the output file is identical to what [Spear](https://www.klingbeil.com/spear/) uses when exporting .sdif information as “Text Partials” you can use Spear to import the information and re-export using the 'Export As..' setting 'Text Re-Sampled Frames'.
 This should give you a file you can upload to a SADISS track.
