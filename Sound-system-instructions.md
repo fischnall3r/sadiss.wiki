@@ -32,7 +32,7 @@ You can download Spear [here](https://www.klingbeil.com/spear/downloads/).
 
 ### How to  create a partials file in .txt-format (Instructions for macOS)
 
-Once the software is launched, it is necessary to click on open to analyze the audio file that interests us. It can be **ONLY .WAV format**.
+Once the software is launched, it is necessary to click on open to analyze the audio file that interests us. It can be **only .WAV format**.
 
 <img width="600" src="https://user-images.githubusercontent.com/32699708/222522965-09624cc1-5367-4d62-82df-c241eb549068.png">
 
