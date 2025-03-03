@@ -4,7 +4,7 @@ _Secure Reliable Transport_ (**SRT**) is an open source video transport protocol
 
 SADISS uses the .SRT format for its TTS integration to allow for a wide range of editing tools from video as well as audio contexts to be used for prepared TTS content. 
 
-In the following we will briefly describe how **Reaper** and [**DaVinci Resolve**](#organizing-tts-events-using-davinci-resolve) can be used to create .SRT-files for use within SADISS.
+In the following we will briefly describe how **Reaper** and **DaVinci Resolve** can be used to create .SRT-files for use within SADISS.
  
 # Organizing TTS events using REAPER
 [Reaper](https://www.reaper.fm/) is a Digital Audio Workstation software capable of providing a timeline based audio production workflow, including multitrack recording in midi and audio. It is possible to modify and extend Reaper's functionality using its scripting language ReaScript.
