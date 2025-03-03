@@ -20,9 +20,9 @@ In the track's property's dialogue you can choose between the waveform to use in
 Be aware that 'proper' resynthesis takes place only with sine wave oscillators, but it still makes sense to experiment with the other wavetables, they of course do have a significant influence on the overall resulting sound.
 
 
-## The workflow starting from an audio file:
+## The workflow starting from an audio file
 
-To distribute partials to smartphones it is necessary to create a text file containing information on the partials of the overall intended sound of a performance. For this purpose we recommend to use ‘SPEAR’.
+To distribute partials from your audio file to smartphones it is necessary to create a text file containing information on the partials of the overall intended sound of a performance. For this purpose we recommend to use ‘SPEAR’.
 
 ### SPEAR?
 SPEAR is an application for audio analysis, editing and synthesis developed by Michael Klingbeil that lends itself well to our effort.  The analysis procedure (which is based on the traditional McAulay-Quatieri technique) attempts to represent a sound with many individual sinusoidal tracks (partials), each corresponding to a single sinusoidal wave with time varying frequency and amplitude.
@@ -32,7 +32,7 @@ You can download Spear [here](https://www.klingbeil.com/spear/downloads/).
 
 ### How to  create a partials file in .txt-format (Instructions for macOS)
 
-Once the software is launched, it is necessary to click on open to analyze the audio file that interests us. It can be **only .WAV format**.
+Once the software is launched, it is necessary to click on open to analyze the audio file that interests us. The audio file can be **only .WAV format**.
 
 <img width="600" src="https://user-images.githubusercontent.com/32699708/222522965-09624cc1-5367-4d62-82df-c241eb549068.png">
 
@@ -122,6 +122,6 @@ This should give you a file you can upload to a SADISS track.
 
 Fig. 1: Interface of the Midi2Sadiss.app
 
-## Starting from something completely different
+## Try something different
 
 It should be mentioned that you can of course generate a SADISS partial file from any other tool customisable enough to format your synthesis instructions along the lines described above.
