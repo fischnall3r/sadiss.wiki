@@ -1,11 +1,12 @@
 Text to be synthesized by the SADISS clients needs to be uploaded to SADISS tracks in .SRT-format. 
-Text-to-Speech (TTS) integration is possible either in [SOUND SYSTEM](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions) or [CHOIR](https://github.com/wildyeast/sadiss/wiki/Choir-mode-instructions) mode.
 
-_Secure Reliable Transport_ (**SRT**) is an open source video transport protocol widely used for subtitling applications mainly in the video and movie production domain. It also allows for easy interchange between common software tools for subtitling. SADISS uses the .SRT format for its TTS integration to allow for a wide range of editing tools from video as well as audio contexts to be used for prepared TTS content. 
+_Secure Reliable Transport_ (**SRT**) is an open source video transport protocol widely used for subtitling applications mainly in the video and movie production domain. It also allows for easy interchange between common software tools for subtitling. 
+
+SADISS uses the .SRT format for its TTS integration to allow for a wide range of editing tools from video as well as audio contexts to be used for prepared TTS content. 
 
 In the following we will briefly describe how **Reaper** and [**DaVinci Resolve**](#organizing-tts-events-using-davinci-resolve) can be used to create .SRT-files for use within SADISS.
  
-## Organizing TTS events using REAPER
+# Organizing TTS events using REAPER
 [Reaper](https://www.reaper.fm/) is a Digital Audio Workstation software capable of providing a timeline based audio production workflow, including multitrack recording in midi and audio. It is possible to modify and extend Reaper's functionality using its scripting language ReaScript.
 
 Raymond Radet ([X-Raym](https://www.extremraym.com/en/)) has published a solution for using Reaper as a [subtitle editor](https://www.extremraym.com/en/reaper-v5-text-items/) on the base of Text Items, ReaScript and the SRT protocol. The script is based on a script from Hector Corcin ([HeDa](https://reaper.hector-corcin.com/)).
@@ -14,7 +15,7 @@ The idea behind it is to use text items as content containers, that can later be
 
 <img width="800" alt="reaper_tts_srt" src="https://user-images.githubusercontent.com/110396179/228571487-c83366ef-a5d8-4315-b601-40ad10b1f3e3.png">
 
-### SADISS REAPER TTS Script Pack
+## SADISS REAPER TTS Script Pack
 For the integration of TTS with the use of REAPER, we thankfully collected all required scripts and extensions and bundled them into a SADISS REAPER TTS Script Pack, that is ready to use. Keep in mind to look for updated versions in the given resources. It also includes a REAPER template.
 
 Download the necessary SADISS Reaper TTS Script Pack and a template Reaper session to start working from [here](https://github.com/wildyeast/sadiss/files/11102155/sadiss_reaper_tts_scriptpack_.zip).
@@ -37,32 +38,40 @@ copy the appropriate file to REAPER's /Scripts directory
 4. In its dialogue, hit „run“
 5. Select a filename and save.
 
-IMPORTANT: Before running the script the timeline cursor should be set to the start position, otherwise the offset of events not starting at zero will be wrong. Also, make sure no other items but the one track to be exported are selected.
+**IMPORTANT!** 
 
-## Organizing TTS events using DaVinci Resolve
+Before running the script the timeline cursor should be set to the start position, otherwise the offset of events not starting at zero will be wrong. Also, make sure no other items but the one track to be exported are selected.
+
+# Organizing TTS events using DaVinci Resolve
+
 All major video editing softwares offer tools for editing .SRT files. 
+
 The following section will briefly show, how this can be done in Black Magic Design's DaVinci Resolve. Its free version you can download [here](https://www.blackmagicdesign.com/products/davinciresolve).
 
 <img width="800" alt="davinci_resolve_pro_tts_srt" src="https://user-images.githubusercontent.com/110396179/228577098-ea3ea571-a3b8-4d27-805a-0ce853364248.png"> 
  
-### Quick overview on working with subtitles in DaVinci Resolve: 
-#### Create:
+## Quick overview on working with subtitles in DaVinci Resolve
+
+### Create
 1. In edit view, Right click on Tracks
 2. Add Subtitle Track
 3. Place Subtitle Items
  
-#### Import SRT-files:
+### Import SRT-files
 1. Drag & drop .SRT-file into Media Pool
 2. Drag file into timeline
  
-#### Export SRT (Subtitles):
+### Export SRT (Subtitles)
+
 1. File>Export>Subtitle (also available when right-clicking the header of the title-track)
 2. In the export dialogue select '_Subtitle File without Formatting (*.srt)_' as file format
+
 
 To get started you may download our DaVinci Template Session for working with TTS and .SRTs in the context of SADISS 
 [here](https://github.com/user-attachments/files/17049532/sadiss_davinci_tts_template.zip).
 
-#### IMPORTANT!
+**IMPORTANT!**
+
 Before uploading to the SADISS server, please ensure that your .SRT-files **do not contain any formatting information**. 
 
 When opened in a text editor, your .SRT-files should look similar to this:
@@ -73,4 +82,6 @@ When opened in a text editor, your .SRT-files should look similar to this:
 ## Know issues re. Multi-Language Text-To-Speech synthesis:
 We found that Samsung Android phones sometimes synthesize non-English speech with a heavy English accent. 
 To remedy this, you will have to change the language synthesis engine to Google's engine.
+
+
 See ['Known Issues'](https://github.com/wildyeast/sadiss/wiki/Known-Issues#multi-language-text-to-speech-synthesis) to learn how to do this.
