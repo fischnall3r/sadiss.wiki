@@ -1,26 +1,25 @@
 CHOIR mode establishes stable relationships between partial and/or TTS voice and individual client (determined by QR scanned).
 
-For **audio** this means that in choir mode SADISS distributes the data of only one single partial-ID to individual registered client.
+For **audio synthesis** this means that in choir mode SADISS distributes the data of only one single partial-ID to individual registered client.
 
 For **Text-To-Speech synthesis** this means that individual .SRT text tracks are distributed to the different voices of the choir.
 
 <img width="400" alt="Choir_partials-phones" align="center" src="https://github.com/wildyeast/sadiss/assets/110396146/fb630d10-92ba-4ef7-a835-23580ca84628">
 
-# Audio in CHOIR mode
+## Workflow starting from an audio in Choir Mode
 
-For this to work, the following things need to be in place:
-The SADISS track to be played back in CHOIR mode needs to be structured in a very specific way.
+The SADISS track to be played back in Choir mode needs to be structured in a very specific way.
 
-The individual clients need to register with one specific voice-ID to the performance. This voice-ID is encoded in an individually generated QR-Code of CHOIR performances. Please refer to [[Creating QR Codes]] on how this is done. CHOIR tracks need to be defined as such in the performance interface's create/edit track panel by ticking the checkbox ‘Choir’. 
+The individual clients need to register with one specific voice-ID to the performance. This voice-ID is encoded in an individually generated QR-Code of CHOIR performances. CHOIR tracks need to be defined as such in the performance interface's create/edit track panel by ticking the checkbox ‘Choir’. Please refer to [[Creating QR Codes]] on how this is done. 
 
-## The format of a SADISS track file for ‘choir mode’:
-A quick example you can find below.
-In it 4 voices are playing back one partial each (partials 1 - 4). 
+### The format of a SADISS track file for Choir Mode
+
+A quick example you can find below. In it 4 voices are playing back one partial each (partials 1 - 4). 
 
 <img width="609" alt="Bildschirm­foto 2023-03-29 um 18 22 00" src="https://user-images.githubusercontent.com/110396179/228604547-39ab3ade-5832-4a4b-bfa7-cf3860f8c0c0.png">
 
 
-# The workflow starting from MIDI for CHOIR Mode
+## Workflow starting from MIDI for Choir Mode
 
 Create a Midi session in any DAW capable of exporting MIDI Format 1 (we successfully tested this in Apple LOGIC and in Reaper; in e.g. Ableton Live is not possible), creating an individual track for each voice of the SADISS choir planned.
 
@@ -47,7 +46,7 @@ You can set an ADSR envelope which will be applied as volume envelope to all not
 <img width="495" alt="Screenshot 2024-09-18 at 16 07 04" src="https://github.com/user-attachments/assets/9f02aa49-6eca-4009-8eb5-20ba53014d1b">
 
 
-# Text-To-Speech Synthesis in CHOIR mode
+## Text-To-Speech Synthesis in CHOIR mode
 
 For choir mode you will have to prepare individual .SRT files for each voice of the choir. The content of these different files will need to be co-ordinated to each other. You can use Reaper or DaVinci Resolve to assist you in the creation of such 'polyphonic' set of .SRT files (e.g. one SRT containing only Juliet's, the other containing only Romeo's lines). In case you want to give your participants a choice of languages to perform in, you will have to provide a full set of .SRT files for each language.
 
