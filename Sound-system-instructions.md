@@ -1,7 +1,3 @@
-SADISS distributes instruction data regarding audio synthesis to its registered client running on smartphones to make them work together as a multi-channel sound system. 
-
-This page describes the process of creating audio instruction data.
-
 SADISS does not deal with audio files as such. SADISS clients act as speech and audio synthesizers centrally controlled and synchronized by the SADISS server. For the audio synthesis, different components of the overall sound (referred to as _partials_) are synthesised on the individual clients. These different partials add up in mid-air to the SADISS track's overall sound in a rather spatial, physical additive synthesis process.
 
 There are two different ways to create instruction data for audio synthesis by the SADISS clients: 
@@ -13,7 +9,7 @@ There are two different ways to create instruction data for audio synthesis by t
 
 If you analyse complex sounds, you will find them to be composed of many simple periodic waves, like sine waves. Each wave with a certain amplitude and frequency and duration. Like it is done in the Fourier Analysis.  A partial is one of the sine waves of which a complex tone is composed of. 
 
-The SADISS server distributes these partials to all clients currently register with it. And as different partials are resythsized by different phones the spectral sound can unfold into a sea of sound.
+The SADISS server distributes these partials to all clients currently register with it. And as different partials are resynthesized by different phones the spectral sound can unfold into a sea of sound.
 
 In the track's property's dialogue you can choose between the waveform to use in re-synthesis:
 * sine
@@ -22,8 +18,6 @@ In the track's property's dialogue you can choose between the waveform to use in
 * triangle
  
 Be aware that 'proper' resynthesis takes place only with sine wave oscillators, but it still makes sense to experiment with the other wavetables, they of course do have a significant influence on the overall resulting sound.
-
-You can also produce SADISS tracks starting from Midi data. At the moment the Midi workflow is FAR from smooth and only recommended for those knowing their way around. For further information on this see [The workflow for Midi](https://github.com/wildyeast/sadiss/wiki/Sound-system-instructions#the-workflow-for-midi) at the bottom of this page.
 
 
 ## The workflow starting from an audio file:
