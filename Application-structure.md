@@ -3,18 +3,12 @@ SADISS consists of:
 * **Dashboard**
 * **Client application**
 
-SADISS makes use of the [Motion Corporation](https://www.motioncorporation.com/main) timing service to synchronise the smartphones running the SADISS clients.
-
 
 <img width="600" alt="Overview_StructureSadiss" src="https://github.com/wildyeast/sadiss/assets/110396146/92c17ee4-ad80-4a1d-bbb0-756031af96f9">
 
 ## Server
 
 During a SADISS performance the server keeps track of the clients registered and dynamically distributes information on the partials and text snippets to be synthesised by the clients.
-
-* **Sync-server**
-
-Many thanks to the people of [Motion Corporation](https://www.motioncorporation.com/main) for letting us use their brilliant timing.
 
 To run your own SADISS performances you will either have to have access to an existing installation of the SADISS server or to run your own server.
 Information on how to setup your own SADISS sever you can find [here](https://github.com/wildyeast/sadiss/wiki/Setting-Up-a-SADISS-server).
