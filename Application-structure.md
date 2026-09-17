@@ -3,8 +3,7 @@ SADISS consists of:
 * **Dashboard**
 * **Client application**
 
-
-<img width="600" alt="Overview_StructureSadiss" src="https://github.com/wildyeast/sadiss/assets/110396146/92c17ee4-ad80-4a1d-bbb0-756031af96f9">
+<img width="873" height="479" alt="Overview Structure SADISS" src="https://github.com/user-attachments/assets/32196210-0bf2-446b-be38-6af99517d55f" />
 
 ## Server
 
